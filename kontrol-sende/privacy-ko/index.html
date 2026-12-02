@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 – Kontrol Sende</title>
+<meta name="description" content="개인정보처리방침 – Kontrol Sende (XanApps)">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/kontrol-sende/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/kontrol-sende/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/kontrol-sende/privacy-pt/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/kontrol-sende/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/kontrol-sende/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/kontrol-sende/privacy-it/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/kontrol-sende/privacy-ja/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #a85a1c;
+    --accent-soft: #f2a660;
+    --rose: #9e5a66;
+    --rule: #e3e7eb;
+    --glow-a: rgba(242,166,96,0.28);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --panel: #1d2126;
+      --ink: #f1f3f5;
+      --muted: #a3adb5;
+      --accent: #f5b274;
+      --accent-soft: #f5b274;
+      --rose: #e3aeb6;
+      --rule: #2b3037;
+      --glow-a: rgba(245,178,116,0.12);
+      --glow-b: rgba(43,58,66,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+ .langs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+ .langs li { margin: 0; }
+ .langs li::marker { content: none; }
+ .langs a, .langs span {
+ display: inline-block; font-weight: 700; font-size: .82rem; text-decoration: none; color: var(--ink);
+ padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel);
+ }
+ .langs span { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">개인정보처리방침</p>
+    <h1>Kontrol Sende</h1>
+    <p class="tagline">체크하고, 마음 편히</p>
+    <div class="meta">
+      <p class="date">최종 업데이트: 2026년 12월 2일</p>
+    </div>
+    <ul class="langs" aria-label="다른 언어">
+      <li><a href="/kontrol-sende/gizlilik/" hreflang="tr" lang="tr">Türkçe</a></li>
+      <li><a href="/kontrol-sende/privacy/" hreflang="en" lang="en">English</a></li>
+      <li><a href="/kontrol-sende/privacy-es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/kontrol-sende/privacy-pt/" hreflang="pt" lang="pt">Português</a></li>
+      <li><a href="/kontrol-sende/privacy-de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="/kontrol-sende/privacy-fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="/kontrol-sende/privacy-it/" hreflang="it" lang="it">Italiano</a></li>
+      <li><a href="/kontrol-sende/privacy-ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><span lang="ko">한국어</span></li>
+    </ul>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>요약:</strong> 앱은 계정을 요구하지 않으며, 사용자에 관한 정보를 수집해 저희에게 보내지 않습니다. 체크리스트, 결제 기록, 인증 사진, 설정은 모두 휴대폰에만 저장됩니다. 알림은 휴대폰 자체의 알림 기능으로 예약됩니다. 앱이 인터넷에서 내려받는 것은 환율뿐입니다. 광고는 Google AdMob이 표시하며, Google은 광고를 위해 일부 기기 정보를 자체 정책에 따라 처리합니다.</p>
+    </div>
+
+    <p>이 방침은 XanApps(Gökhan Eksan)가 개발한 모바일 앱 “Kontrol Sende”(이하 “앱”)가 어떤 정보를 어떻게 사용하는지 설명합니다.</p>
+
+    <h2>기기에 저장되는 정보</h2>
+    <p>다음 정보는 기기 저장 공간에만 저장되며, 저희나 다른 서버로 전송되지 않습니다.</p>
+    <ul>
+      <li>체크리스트(기본 제공 목록과 직접 만든 목록) 및 추가하거나 삭제한 항목</li>
+      <li>어떤 항목을 언제 체크했는지, 마지막으로 확인한 시간</li>
+      <li>‘결제’에 입력한 구독과 청구서: 이름, 금액, 통화, 결제 주기와 날짜, 카테고리, 가격 변동</li>
+      <li>월 예산, ‘결제 완료’ 표시, 결제 내역</li>
+      <li>카메라로 찍은 인증 사진</li>
+      <li>테마, 언어, 진동, 소리, 알림, 홈 화면 설정 및 마지막으로 내려받은 환율</li>
+    </ul>
+    <p>앱을 삭제하면 이 정보도 함께 삭제됩니다. 휴대폰의 백업 기능(예: Android의 Google 계정 자동 백업)이 켜져 있으면 이 정보가 기기 백업에 포함될 수 있으며, 이 백업은 사용자의 계정과 설정에 따라 Google 또는 Apple이 수행합니다.</p>
+
+    <h2>카메라와 인증 사진</h2>
+    <p>항목 옆의 사진 버튼을 누르면(예: 끈 가스레인지를 찍기 위해) 앱이 카메라 권한을 요청합니다. 이 권한은 선택 사항이며, 허용하지 않아도 다른 모든 기능을 사용할 수 있습니다. 찍은 사진은 휴대폰 안의 앱 전용 폴더에만 저장되며, 갤러리에 추가되지 않고 저희나 다른 서버로 전송되지도 않습니다. 사진은 언제든지 앱에서 삭제할 수 있습니다. 앱은 마이크에 접근하지 않습니다.</p>
+    <h2>알림</h2>
+    <p>확인 알림(‘나갈 때 알림’, ‘매일 알림’)이나 결제 알림(결제일 전, 선택한 날짜와 시간)을 켜면 앱이 휴대폰에 로컬 알림을 예약합니다. 이 알림은 전적으로 기기에서 만들어지며, 알림 내용이나 체크리스트, 결제 정보는 어떤 서버로도 전송되지 않습니다. 알림 권한은 선택 사항이며, 알림은 앱 설정에서, 알림 권한은 휴대폰 설정에서 언제든지 끌 수 있습니다.</p>
+    <h2>환율</h2>
+    <p>서로 다른 통화의 결제를 하나의 통화로 합산할 수 있도록, 앱은 무료 서비스 Frankfurter(<a href="https://frankfurter.dev" target="_blank" rel="noopener">frankfurter.dev</a>)에서 유럽중앙은행 기준 환율을 최대 12시간에 한 번 내려받아 오프라인에서도 쓸 수 있게 휴대폰에 저장합니다. 이 요청에는 통화 코드만 포함되며, 금액, 구독이나 청구서 이름, 그 밖의 개인정보는 전송되지 않습니다. 요청을 전달하는 기술적 과정에서 사용자의 IP 주소가 서비스에 전달됩니다.</p>
+    <h2>내보내기(CSV / PDF)</h2>
+    <p>결제 내역을 CSV나 PDF로 내보내면 파일이 휴대폰에서 만들어지고 휴대폰의 공유 메뉴가 열립니다. 파일은 사용자가 선택한 앱이나 사람에게만 전달되며, 그 이후에는 해당 앱의 개인정보 규칙이 적용됩니다. 저희는 이 파일을 볼 수 없습니다.</p>
+    <h2>앱 업데이트</h2>
+    <p>스토어 업데이트를 기다리지 않고 작은 수정 사항을 받을 수 있도록, 앱은 실행 시 Expo의 업데이트 서버(EAS Update)에 확인 요청을 보냅니다. 이 요청에는 기술 정보만 포함됩니다: 기기 플랫폼(Android 또는 iOS), 앱 및 런타임 버전, 업데이트 채널, 앱 설치 시 무작위로 생성되는 설치 ID. 이 ID는 이름, 이메일 주소, 전화번호, 광고 ID와 연결되지 않고 사용자를 개인적으로 식별하지 않으며, 앱을 삭제 후 다시 설치하면 새 ID로 바뀝니다. 요청을 전달하는 기술적 과정에서 IP 주소도 서버에 전달됩니다. 체크리스트, 결제 정보, 설정은 포함되지 않습니다. Expo는 업데이트를 전달하고 서비스를 운영하기 위한 목적으로만 저희를 대신해 이 정보를 처리합니다.</p>
+    <h2>수집하지 않는 정보</h2>
+    <p>앱은 계정 생성을 요구하지 않습니다. 이름, 이메일 주소, 전화번호, 위치, 연락처, 은행 또는 카드 정보를 수집하지 않으며, 갤러리의 사진이나 마이크에 접근하지 않습니다. 앱은 결제를 하지 않으며, 사용자가 입력한 결제를 관리하도록 도울 뿐입니다. 저희는 자체 분석이나 추적 시스템을 운영하지 않습니다.</p>
+
+    <h2>광고(Google AdMob)</h2>
+    <p>앱은 무료이며, Google의 광고 서비스 AdMob을 통해 화면 하단에 배너 광고를 표시합니다. 광고를 표시하고 측정하기 위해 Google은 다음 정보를 수집하고 처리할 수 있습니다.</p>
+    <ul>
+      <li>기기의 광고 식별자(Android 광고 ID, 또는 허용한 경우 iOS IDFA)</li>
+      <li>IP 주소와 대략적인 위치(IP 주소로 추정한 국가/도시 수준)</li>
+      <li>기기 모델, 운영체제, 언어 등 기술 정보</li>
+      <li>광고와의 상호작용(노출 및 클릭 정보)</li>
+    </ul>
+    <p>이 데이터는 Google의 정책에 따라 Google이 직접 처리하며, 사용자를 개인적으로 식별할 수 있는 정보는 저희에게 전달되지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 서비스를 사용하는 사이트 또는 앱에서 Google이 정보를 사용하는 방법</a>을 참고하세요.</p>
+
+    <h2>동의 및 추적 권한</h2>
+    <ul>
+      <li><strong>유럽경제지역, 영국, 스위스:</strong> 이 지역의 사용자에게는 Google의 동의 관리 도구를 통해 맞춤 광고 동의 양식이 표시됩니다. 동의하지 않으면 맞춤형이 아닌 광고만 표시됩니다.</li>
+      <li><strong>iOS:</strong> 앱은 광고 식별자에 접근하기 위해 Apple의 ‘앱 추적 투명성’ 권한을 요청합니다. 거부해도 앱을 모두 사용할 수 있으며, 이 경우 덜 맞춤화된 광고가 표시됩니다.</li>
+      <li><strong>Android:</strong> 휴대폰의 설정 &gt; Google &gt; 광고(또는 개인정보 보호 &gt; 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+    </ul>
+
+    <h2>아동</h2>
+    <p>앱은 일반 사용자를 위한 것이며 만 13세 미만 아동을 대상으로 하지 않습니다. 저희는 이 연령대의 정보를 고의로 수집하지 않습니다.</p>
+    <h2>사용자의 권리</h2>
+    <p>사용자는 튀르키예 개인정보보호법 제6698호(KVKK), EU 일반개인정보보호규정(GDPR), 한국의 개인정보 보호법 등 거주지에서 적용되는 개인정보 보호 법률에 따른 권리를 가집니다. 저희는 사용자의 개인정보를 보관하지 않으므로, 앱을 삭제하면 기기의 정보를 지울 수 있습니다. 광고 데이터에 관한 요청은 Google의 개인정보 보호 도구를 이용하거나 저희에게 연락해 주세요.</p>
+    <h2>변경 사항</h2>
+    <p>이 방침은 수시로 업데이트될 수 있습니다. 최신 버전은 항상 이 페이지에 게시되며 상단의 날짜가 바뀝니다.</p>
+
+    <h2>문의</h2>
+    <p>문의 또는 요청: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>개발자: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

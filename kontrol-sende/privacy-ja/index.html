@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>プライバシーポリシー – Kontrol Sende</title>
+<meta name="description" content="プライバシーポリシー – Kontrol Sende (XanApps)">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/kontrol-sende/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/kontrol-sende/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/kontrol-sende/privacy-pt/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/kontrol-sende/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/kontrol-sende/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/kontrol-sende/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/kontrol-sende/privacy-ko/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #a85a1c;
+    --accent-soft: #f2a660;
+    --rose: #9e5a66;
+    --rule: #e3e7eb;
+    --glow-a: rgba(242,166,96,0.28);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --panel: #1d2126;
+      --ink: #f1f3f5;
+      --muted: #a3adb5;
+      --accent: #f5b274;
+      --accent-soft: #f5b274;
+      --rose: #e3aeb6;
+      --rule: #2b3037;
+      --glow-a: rgba(245,178,116,0.12);
+      --glow-b: rgba(43,58,66,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+ .langs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+ .langs li { margin: 0; }
+ .langs li::marker { content: none; }
+ .langs a, .langs span {
+ display: inline-block; font-weight: 700; font-size: .82rem; text-decoration: none; color: var(--ink);
+ padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel);
+ }
+ .langs span { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">プライバシーポリシー</p>
+    <h1>Kontrol Sende</h1>
+    <p class="tagline">チェックしたら、あとは安心</p>
+    <div class="meta">
+      <p class="date">最終更新日：2026年12月2日</p>
+    </div>
+    <ul class="langs" aria-label="他の言語">
+      <li><a href="/kontrol-sende/gizlilik/" hreflang="tr" lang="tr">Türkçe</a></li>
+      <li><a href="/kontrol-sende/privacy/" hreflang="en" lang="en">English</a></li>
+      <li><a href="/kontrol-sende/privacy-es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/kontrol-sende/privacy-pt/" hreflang="pt" lang="pt">Português</a></li>
+      <li><a href="/kontrol-sende/privacy-de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="/kontrol-sende/privacy-fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="/kontrol-sende/privacy-it/" hreflang="it" lang="it">Italiano</a></li>
+      <li><span lang="ja">日本語</span></li>
+      <li><a href="/kontrol-sende/privacy-ko/" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>概要：</strong> 本アプリはアカウント登録を必要とせず、あなたに関する情報を収集して当方に送信することはありません。チェックリスト、支払いの記録、証拠写真、設定はすべてあなたの端末内にのみ保存されます。リマインダーは端末自身の通知機能で設定されます。本アプリがインターネットからダウンロードするのは為替レートのみです。広告は Google AdMob により表示され、Google は広告のために一部の端末情報を同社のポリシーに従って処理します。</p>
+    </div>
+
+    <p>本ポリシーは、XanApps（Gökhan Eksan）が開発したモバイルアプリ「Kontrol Sende」（以下「本アプリ」）が、どのような情報をどのように利用するかを説明するものです。</p>
+
+    <h2>端末に保存される情報</h2>
+    <p>以下の情報は端末のストレージにのみ保存され、当方やその他のサーバーに送信されることはありません。</p>
+    <ul>
+      <li>チェックリスト（あらかじめ用意されたものと自分で作成したもの）と、追加・削除した項目</li>
+      <li>どの項目をいつチェックしたか、および最後にチェックした時刻</li>
+      <li>「支払い」に登録したサブスクリプションや請求：名前、金額、通貨、支払い周期と日付、カテゴリー、価格の変更</li>
+      <li>月の予算、「支払い済み」の記録、支払い履歴</li>
+      <li>カメラで撮影した証拠写真</li>
+      <li>テーマ、言語、バイブレーション、サウンド、リマインダー、ホーム画面の設定、および最後にダウンロードした為替レート</li>
+    </ul>
+    <p>本アプリを削除すると、これらの情報も削除されます。端末のバックアップ機能（例：Android の Google アカウントへの自動バックアップ）が有効な場合、これらの情報が端末のバックアップに含まれることがあります。このバックアップは、あなたのアカウントと設定に基づき Google または Apple が行います。</p>
+
+    <h2>カメラと証拠写真</h2>
+    <p>項目の横にある写真ボタンをタップすると（例：消したコンロを撮影するため）、本アプリはカメラへのアクセス許可を求めます。この許可は任意であり、許可しなくても他のすべての機能を利用できます。撮影した写真は端末内の本アプリ専用フォルダにのみ保存され、ギャラリーには追加されず、当方やその他のサーバーに送信されることもありません。写真はいつでも本アプリ内で削除できます。本アプリはマイクにアクセスしません。</p>
+    <h2>通知</h2>
+    <p>チェックのリマインダー（「外出時に通知」「毎日のリマインダー」）や支払いのリマインダー（支払日の前、指定した日と時刻）をオンにすると、本アプリは端末上にローカル通知を設定します。これらの通知は完全に端末内で作成され、通知の内容、チェックリスト、支払い情報がサーバーに送信されることはありません。通知の許可は任意です。リマインダーは本アプリの設定から、通知の許可は端末の設定から、いつでもオフにできます。</p>
+    <h2>為替レート</h2>
+    <p>異なる通貨での支払いを1つの通貨で合計できるよう、本アプリは無料サービス Frankfurter（<a href="https://frankfurter.dev" target="_blank" rel="noopener">frankfurter.dev</a>）から欧州中央銀行の参照レートをダウンロードします。ダウンロードは最大でも12時間に1回で、レートはオフラインでも使えるよう端末に保存されます。このリクエストに含まれるのは通貨コードのみで、金額、サブスクリプションや請求の名前、その他の個人情報は送信されません。リクエストを届けるための技術的な仕組みとして、あなたの IP アドレスはサービスに届きます。</p>
+    <h2>エクスポート（CSV / PDF）</h2>
+    <p>支払いを CSV または PDF でエクスポートすると、ファイルは端末内で作成され、端末の共有メニューが開きます。ファイルはあなたが選んだアプリや相手にのみ送られ、それ以降はそのアプリのプライバシールールが適用されます。当方がこのファイルを見ることはありません。</p>
+    <h2>アプリのアップデート</h2>
+    <p>ストアのアップデートを待たずに小さな修正を届けるため、本アプリは起動時に Expo のアップデートサーバー（EAS Update）へ確認リクエストを送信します。このリクエストには技術的な情報のみが含まれます：端末のプラットフォーム（Android または iOS）、アプリとランタイムのバージョン、アップデートチャンネル、本アプリのインストール時にランダムに作成されるインストール ID。この ID は氏名、メールアドレス、電話番号、広告 ID とは結び付けられておらず、あなた個人を特定するものではありません。本アプリを削除して再インストールすると新しいものに置き換わります。リクエストを届けるための技術的な仕組みとして、あなたの IP アドレスもサーバーに届きます。チェックリスト、支払い情報、設定は含まれません。Expo はアップデートを配信しサービスを運営する目的に限り、当方に代わってこれらの情報を処理します。</p>
+    <h2>当方が収集しない情報</h2>
+    <p>本アプリはアカウントの作成を求めません。氏名、メールアドレス、電話番号、位置情報、連絡先、銀行口座やカードの情報を収集せず、ギャラリー内の写真やマイクにもアクセスしません。本アプリが支払いを行うことはなく、あなたが入力した支払いの管理を手助けするだけです。当方独自の分析・追跡システムはありません。</p>
+
+    <h2>広告（Google AdMob）</h2>
+    <p>本アプリは無料で、Google の広告サービス AdMob を通じて画面下部にバナー広告を表示します。広告の表示と測定のため、Google は次の情報を収集・処理することがあります。</p>
+    <ul>
+      <li>端末の広告 ID（Android 広告 ID、または許可した場合は iOS の IDFA）</li>
+      <li>IP アドレスとおおよその位置情報（IP アドレスから推定される国・都市レベル）</li>
+      <li>端末のモデル、OS、言語などの技術情報</li>
+      <li>広告とのやり取り（表示やクリックの情報）</li>
+    </ul>
+    <p>これらのデータは Google のポリシーに従い Google によって直接処理され、あなた個人を特定する情報が当方に届くことはありません。詳しくは <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシー ポリシー</a> および <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a> をご覧ください。</p>
+
+    <h2>同意とトラッキングの許可</h2>
+    <ul>
+      <li><strong>欧州経済領域、英国、スイス：</strong> これらの地域のユーザーには、Google の同意管理ツールによりパーソナライズド広告への同意フォームが表示されます。同意しない場合は、パーソナライズされていない広告のみが表示されます。</li>
+      <li><strong>iOS：</strong> 本アプリは広告 ID にアクセスするため、Apple の「App Tracking Transparency」の許可を求めます。許可しなくても本アプリのすべての機能を利用でき、その場合はパーソナライズの度合いが低い広告が表示されます。</li>
+      <li><strong>Android：</strong> 広告 ID は、端末の 設定 &gt; Google &gt; 広告（または プライバシー &gt; 広告）からリセットまたは削除できます。</li>
+    </ul>
+
+    <h2>お子様について</h2>
+    <p>本アプリは一般の利用者を対象としており、13歳未満のお子様を対象としたものではありません。当方はこの年齢層から故意に情報を収集することはありません。</p>
+    <h2>あなたの権利</h2>
+    <p>あなたには、トルコの個人データ保護法第6698号（KVKK）、EU 一般データ保護規則（GDPR）、日本の個人情報保護法など、お住まいの地域で適用されるデータ保護法に基づく権利があります。当方はあなたの個人データを保存していないため、端末内の情報は本アプリを削除することで消去できます。広告データに関するご要望は、Google のプライバシーツールをご利用いただくか、当方までご連絡ください。</p>
+    <h2>変更について</h2>
+    <p>本ポリシーは随時更新されることがあります。最新版は常にこのページに掲載され、上部の日付が変わります。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>ご質問やご要望はこちらまで：<a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>開発者: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

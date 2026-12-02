@@ -4,8 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy – Kontrol Sende</title>
-<meta name="description" content="Kontrol Sende uygulamasının gizlilik politikası / Privacy policy for the Kontrol Sende app by XanApps.">
+<meta name="description" content="Privacy Policy – Kontrol Sende (XanApps)">
 <link rel="alternate" hreflang="tr" href="https://xanapps.com/kontrol-sende/gizlilik/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/kontrol-sende/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/kontrol-sende/privacy-pt/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/kontrol-sende/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/kontrol-sende/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/kontrol-sende/privacy-it/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/kontrol-sende/privacy-ja/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/kontrol-sende/privacy-ko/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/kontrol-sende/privacy/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -121,23 +129,42 @@
     font-size: .9rem;
     text-align: center;
   }
+ .langs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+ .langs li { margin: 0; }
+ .langs li::marker { content: none; }
+ .langs a, .langs span {
+ display: inline-block; font-weight: 700; font-size: .82rem; text-decoration: none; color: var(--ink);
+ padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel);
+ }
+ .langs span { background: var(--accent); border-color: var(--accent); color: var(--panel); }
 </style>
+
 </head>
 <body>
 <div class="wrap">
   <header>
     <p class="eyebrow">Privacy Policy</p>
-    <h1>Kontrol Sende 🗝️</h1>
+    <h1>Kontrol Sende</h1>
     <p class="tagline">Check it off, then let your mind rest</p>
     <div class="meta">
-      <p class="date">Last updated: September 29, 2026</p>
-      <a class="switch" href="/kontrol-sende/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+      <p class="date">Last updated: December 2, 2026</p>
     </div>
+    <ul class="langs" aria-label="Other languages">
+      <li><a href="/kontrol-sende/gizlilik/" hreflang="tr" lang="tr">Türkçe</a></li>
+      <li><span lang="en">English</span></li>
+      <li><a href="/kontrol-sende/privacy-es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/kontrol-sende/privacy-pt/" hreflang="pt" lang="pt">Português</a></li>
+      <li><a href="/kontrol-sende/privacy-de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="/kontrol-sende/privacy-fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="/kontrol-sende/privacy-it/" hreflang="it" lang="it">Italiano</a></li>
+      <li><a href="/kontrol-sende/privacy-ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="/kontrol-sende/privacy-ko/" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
   </header>
 
   <main>
     <div class="summary">
-      <p><strong>In short:</strong> The app doesn’t ask for an account and doesn’t collect information about you or send it to us. Your checklists, check marks and settings stay on your phone. Reminders are scheduled by your phone’s own notification system. Ads in the app are shown by Google AdMob, and Google processes some device information for advertising under its own policy.</p>
+      <p><strong>In short:</strong> The app doesn’t ask for an account and doesn’t collect information about you or send it to us. Your checklists, payment records, photo proofs and settings stay on your phone. Reminders are scheduled by your phone’s own notification system. The only thing the app downloads from the internet is exchange rates. Ads are shown by Google AdMob, and Google processes some device information for advertising under its own policy.</p>
     </div>
 
     <p>This policy explains what information the “Kontrol Sende” mobile app (the “App”), developed by XanApps (Gökhan Eksan), uses and how.</p>
@@ -145,20 +172,27 @@
     <h2>Information stored on your device</h2>
     <p>The following is stored only in your device’s storage and is never sent to us or to any other server:</p>
     <ul>
-      <li>The items in your checklists, items you add or remove, and the name of your own category</li>
-      <li>Which items you checked and when, and the time of your last full check</li>
-      <li>Your theme, language, sound effect and reminder settings</li>
+      <li>Your checklists (built-in and your own), and the items you add or remove</li>
+      <li>Which items you checked and when, and the time of your last check</li>
+      <li>Subscriptions and bills you enter in Payments: name, amount, currency, billing cycle and date, category, price changes</li>
+      <li>Your monthly budget, “paid” marks and payment history</li>
+      <li>Photo proofs you take with the camera</li>
+      <li>Your theme, language, vibration, sound, reminder and home screen settings, and the last downloaded exchange rates</li>
     </ul>
     <p>Deleting the App deletes this information. If your phone’s own backup is turned on (for example Android’s automatic backup to your Google account), this information may be included in your device backup; that backup is made by Google or Apple under your account and settings.</p>
 
+    <h2>Camera and photo proofs</h2>
+    <p>If you tap the photo button next to an item (for example to take a picture of the stove you switched off), the App asks for camera permission. This permission is optional; you can use every other feature without it. The photo is saved only in the App’s own folder on your phone; it is not added to your gallery and is never sent to us or to any other server. You can delete a photo in the App at any time. The App does not access your microphone.</p>
     <h2>Notifications</h2>
-    <p>If you turn on “Remind me when I leave” or “Daily reminder”, the App schedules local notifications on your phone about unchecked items. These notifications are created entirely on your device; neither their content nor your checklist is sent to any server. Notification permission is optional: you can turn reminders off in the App’s Settings, and notification permission off in your phone’s settings, at any time.</p>
-
+    <p>If you turn on check reminders (“Remind me when I leave”, “Daily reminder”) or payment reminders (before a payment is due, on the day and at the time you choose), the App schedules local notifications on your phone. These notifications are created entirely on your device; neither their content, your checklist nor your payment details are sent to any server. Notification permission is optional: you can turn reminders off in the App’s settings, and notification permission off in your phone’s settings, at any time.</p>
+    <h2>Exchange rates</h2>
+    <p>So that payments in different currencies can be added up in one currency, the App downloads European Central Bank reference rates from the free Frankfurter service (<a href="https://frankfurter.dev" target="_blank" rel="noopener">frankfurter.dev</a>), at most once every 12 hours, and keeps them on your phone for offline use. The request contains only currency codes; your amounts, subscription and bill names and any other personal information are not sent. Your IP address reaches the service as a technical part of delivering the request.</p>
+    <h2>Export (CSV / PDF)</h2>
+    <p>When you export your payments as CSV or PDF, the file is created on your phone and your phone’s share menu opens. The file goes only to the app or person you choose; from then on that app’s own privacy rules apply. We never see this file.</p>
     <h2>App updates</h2>
-    <p>So that small fixes can arrive without waiting for a store update, the App sends an update check to Expo’s update server (EAS Update) when it opens. This request contains only technical information: your device platform (Android or iOS), the app and runtime version, the update channel, and a random installation ID created when the App is installed. This ID is not linked to your name, email address, phone number or advertising ID, does not identify you personally, and is replaced by a new one if you delete and reinstall the App. Your IP address also reaches the server as a technical part of delivering the request. Your checklists and settings are not included. Expo processes this information on our behalf only to deliver updates and run the service.</p>
-
+    <p>So that small fixes can arrive without waiting for a store update, the App sends an update check to Expo’s update server (EAS Update) when it opens. This request contains only technical information: your device platform (Android or iOS), the app and runtime version, the update channel, and a random installation ID created when the App is installed. This ID is not linked to your name, email address, phone number or advertising ID, does not identify you personally, and is replaced by a new one if you delete and reinstall the App. Your IP address also reaches the server as a technical part of delivering the request. Your checklists, payment details and settings are not included. Expo processes this information on our behalf only to deliver updates and run the service.</p>
     <h2>Information we don’t collect</h2>
-    <p>The App doesn’t ask you to create an account. It doesn’t access or collect personal information such as your name, email address, phone number, location, contacts, photos or microphone. We have no analytics or tracking system of our own.</p>
+    <p>The App doesn’t ask you to create an account. It doesn’t collect your name, email address, phone number, location, contacts, or bank or card details, and it doesn’t access the photos in your gallery or your microphone. The App doesn’t make payments; it only helps you keep track of the payments you enter. We have no analytics or tracking system of our own.</p>
 
     <h2>Advertising (Google AdMob)</h2>
     <p>The App is free and shows a banner ad at the bottom of the screen through Google’s advertising service, AdMob. To show and measure ads, Google may collect and process:</p>
@@ -179,10 +213,8 @@
 
     <h2>Children</h2>
     <p>The App is intended for a general audience and is not directed at children under 13. We do not knowingly collect information from this age group.</p>
-
     <h2>Your rights</h2>
-    <p>You have rights under Turkey’s Personal Data Protection Law No. 6698 (KVKK) and, where applicable, the EU General Data Protection Regulation (GDPR). Since we don’t store your personal data, you can remove the information on your device by deleting the App. For requests about advertising data, you can use Google’s privacy tools or contact us.</p>
-
+    <p>You have rights under Turkey’s Personal Data Protection Law No. 6698 (KVKK), the EU General Data Protection Regulation (GDPR) and other data protection laws that apply where you live. Since we don’t store your personal data, you can remove the information on your device by deleting the App. For requests about advertising data, you can use Google’s privacy tools or contact us.</p>
     <h2>Changes</h2>
     <p>We may update this policy from time to time. The current version is always published on this page and the date above changes.</p>
 

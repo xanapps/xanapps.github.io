@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Politique de confidentialité – Kontrol Sende</title>
+<meta name="description" content="Politique de confidentialité – Kontrol Sende (XanApps)">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/kontrol-sende/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/kontrol-sende/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/kontrol-sende/privacy-pt/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/kontrol-sende/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/kontrol-sende/privacy-it/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/kontrol-sende/privacy-ja/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/kontrol-sende/privacy-ko/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #a85a1c;
+    --accent-soft: #f2a660;
+    --rose: #9e5a66;
+    --rule: #e3e7eb;
+    --glow-a: rgba(242,166,96,0.28);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --panel: #1d2126;
+      --ink: #f1f3f5;
+      --muted: #a3adb5;
+      --accent: #f5b274;
+      --accent-soft: #f5b274;
+      --rose: #e3aeb6;
+      --rule: #2b3037;
+      --glow-a: rgba(245,178,116,0.12);
+      --glow-b: rgba(43,58,66,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+ .langs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+ .langs li { margin: 0; }
+ .langs li::marker { content: none; }
+ .langs a, .langs span {
+ display: inline-block; font-weight: 700; font-size: .82rem; text-decoration: none; color: var(--ink);
+ padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel);
+ }
+ .langs span { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Politique de confidentialité</p>
+    <h1>Kontrol Sende</h1>
+    <p class="tagline">Cochez, puis l’esprit tranquille</p>
+    <div class="meta">
+      <p class="date">Dernière mise à jour : 2 décembre 2026</p>
+    </div>
+    <ul class="langs" aria-label="Autres langues">
+      <li><a href="/kontrol-sende/gizlilik/" hreflang="tr" lang="tr">Türkçe</a></li>
+      <li><a href="/kontrol-sende/privacy/" hreflang="en" lang="en">English</a></li>
+      <li><a href="/kontrol-sende/privacy-es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/kontrol-sende/privacy-pt/" hreflang="pt" lang="pt">Português</a></li>
+      <li><a href="/kontrol-sende/privacy-de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><span lang="fr">Français</span></li>
+      <li><a href="/kontrol-sende/privacy-it/" hreflang="it" lang="it">Italiano</a></li>
+      <li><a href="/kontrol-sende/privacy-ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="/kontrol-sende/privacy-ko/" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>En bref :</strong> L’app ne demande pas de compte et ne collecte aucune information vous concernant pour nous l’envoyer. Vos listes de vérification, vos paiements, vos photos-preuves et vos réglages restent sur votre téléphone. Les rappels sont programmés par le système de notifications de votre téléphone. La seule chose que l’app télécharge sur Internet, ce sont les taux de change. Les publicités sont affichées par Google AdMob, et Google traite certaines informations de l’appareil à des fins publicitaires selon sa propre politique.</p>
+    </div>
+
+    <p>Cette politique explique quelles informations l’application mobile « Kontrol Sende » (l’« App »), développée par XanApps (Gökhan Eksan), utilise et comment.</p>
+
+    <h2>Informations stockées sur votre appareil</h2>
+    <p>Les éléments suivants sont stockés uniquement dans la mémoire de votre appareil et ne sont jamais envoyés à nous ni à aucun autre serveur :</p>
+    <ul>
+      <li>Vos listes de vérification (celles fournies et les vôtres) et les éléments que vous ajoutez ou retirez</li>
+      <li>Les éléments que vous avez cochés et quand, ainsi que l’heure de votre dernière vérification</li>
+      <li>Les abonnements et factures que vous saisissez dans Paiements : nom, montant, devise, périodicité et date de prélèvement, catégorie, changements de prix</li>
+      <li>Votre budget mensuel, les marques « payé » et votre historique de paiements</li>
+      <li>Les photos-preuves que vous prenez avec l’appareil photo</li>
+      <li>Vos réglages de thème, langue, vibration, son, rappels et écran d’accueil, ainsi que les derniers taux de change téléchargés</li>
+    </ul>
+    <p>Supprimer l’App supprime aussi ces informations. Si la sauvegarde de votre téléphone est activée (par exemple la sauvegarde automatique d’Android sur votre compte Google), ces informations peuvent y être incluses ; cette sauvegarde est effectuée par Google ou Apple selon votre compte et vos réglages.</p>
+
+    <h2>Appareil photo et photos-preuves</h2>
+    <p>Si vous touchez le bouton photo à côté d’un élément (par exemple pour photographier la plaque de cuisson que vous avez éteinte), l’App demande l’autorisation d’utiliser l’appareil photo. Cette autorisation est facultative ; toutes les autres fonctions restent utilisables sans elle. La photo est enregistrée uniquement dans le dossier propre à l’App sur votre téléphone ; elle n’est pas ajoutée à votre galerie et n’est jamais envoyée à nous ni à aucun autre serveur. Vous pouvez supprimer une photo dans l’App à tout moment. L’App n’accède pas à votre micro.</p>
+    <h2>Notifications</h2>
+    <p>Si vous activez les rappels de vérification (« Me rappeler en partant », « Rappel quotidien ») ou les rappels de paiement (avant l’échéance, le jour et à l’heure de votre choix), l’App programme des notifications locales sur votre téléphone. Elles sont entièrement créées sur votre appareil ; ni leur contenu, ni votre liste, ni vos données de paiement ne sont envoyés à un serveur. L’autorisation de notifications est facultative : vous pouvez désactiver les rappels dans les réglages de l’App et l’autorisation dans les réglages du téléphone à tout moment.</p>
+    <h2>Taux de change</h2>
+    <p>Pour additionner dans une seule devise des paiements effectués en devises différentes, l’App télécharge les taux de référence de la Banque centrale européenne depuis le service gratuit Frankfurter (<a href="https://frankfurter.dev" target="_blank" rel="noopener">frankfurter.dev</a>), au maximum une fois toutes les 12 heures, et les conserve sur votre téléphone pour une utilisation hors ligne. La requête contient uniquement des codes de devise ; vos montants, les noms de vos abonnements et factures et toute autre information personnelle ne sont pas envoyés. Votre adresse IP parvient au service comme élément technique de la transmission de la requête.</p>
+    <h2>Export (CSV / PDF)</h2>
+    <p>Lorsque vous exportez vos paiements en CSV ou en PDF, le fichier est créé sur votre téléphone et le menu de partage du téléphone s’ouvre. Le fichier n’est envoyé qu’à l’app ou à la personne que vous choisissez ; ce sont ensuite les règles de confidentialité de cette app qui s’appliquent. Nous ne voyons jamais ce fichier.</p>
+    <h2>Mises à jour de l’App</h2>
+    <p>Pour que les petites corrections arrivent sans attendre une mise à jour sur la boutique, l’App envoie à son ouverture une vérification au serveur de mises à jour d’Expo (EAS Update). Cette requête ne contient que des informations techniques : la plateforme de l’appareil (Android ou iOS), la version de l’app et de l’environnement d’exécution, le canal de mise à jour et un identifiant d’installation aléatoire créé lors de l’installation de l’App. Cet identifiant n’est lié ni à votre nom, ni à votre adresse e-mail, ni à votre numéro de téléphone, ni à votre identifiant publicitaire, ne vous identifie pas personnellement et est remplacé par un nouveau si vous supprimez puis réinstallez l’App. Votre adresse IP parvient aussi au serveur comme élément technique de la transmission. Vos listes, vos données de paiement et vos réglages n’en font pas partie. Expo traite ces informations pour notre compte uniquement afin de fournir les mises à jour et de faire fonctionner le service.</p>
+    <h2>Informations que nous ne collectons pas</h2>
+    <p>L’App ne vous demande pas de créer un compte. Elle ne collecte ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone, ni votre position, ni vos contacts, ni vos coordonnées bancaires ou de carte, et n’accède ni aux photos de votre galerie ni à votre micro. L’App n’effectue aucun paiement ; elle vous aide seulement à suivre les paiements que vous saisissez. Nous n’avons aucun système d’analyse ou de suivi qui nous soit propre.</p>
+
+    <h2>Publicité (Google AdMob)</h2>
+    <p>L’App est gratuite et affiche une bannière publicitaire en bas de l’écran via AdMob, le service publicitaire de Google. Pour afficher et mesurer les publicités, Google peut collecter et traiter :</p>
+    <ul>
+      <li>L’identifiant publicitaire de votre appareil (identifiant publicitaire Android, ou IDFA iOS si vous l’autorisez)</li>
+      <li>L’adresse IP et la position approximative (au niveau du pays ou de la ville, déduite de l’adresse IP)</li>
+      <li>Des informations techniques comme le modèle de l’appareil, le système d’exploitation et la langue</li>
+      <li>Vos interactions avec les publicités (impressions et clics)</li>
+    </ul>
+    <p>Ces données sont traitées directement par Google selon ses propres règles ; aucune information permettant de vous identifier personnellement ne nous parvient. Pour en savoir plus : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Règles de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Comment Google utilise les informations des sites ou applications qui utilisent ses services</a>.</p>
+
+    <h2>Consentement et autorisation de suivi</h2>
+    <ul>
+      <li><strong>Espace économique européen, Royaume-Uni et Suisse :</strong> Les utilisateurs de ces régions voient un formulaire de consentement aux publicités personnalisées via l’outil de gestion du consentement de Google. Si vous ne consentez pas, seules des publicités non personnalisées sont affichées.</li>
+      <li><strong>iOS :</strong> L’App demande l’autorisation « Transparence du suivi des apps » d’Apple pour accéder à l’identifiant publicitaire. Vous pouvez utiliser pleinement l’App même si vous refusez ; vous verrez alors des publicités moins personnalisées.</li>
+      <li><strong>Android :</strong> Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans Paramètres &gt; Google &gt; Annonces (ou Confidentialité &gt; Annonces) de votre téléphone.</li>
+    </ul>
+
+    <h2>Enfants</h2>
+    <p>L’App s’adresse au grand public et ne vise pas les enfants de moins de 13 ans. Nous ne collectons pas sciemment d’informations auprès de cette tranche d’âge.</p>
+    <h2>Vos droits</h2>
+    <p>Vous disposez de droits en vertu de la loi turque n° 6698 sur la protection des données personnelles (KVKK), du Règlement général sur la protection des données de l’UE (RGPD) et des autres lois sur la protection des données applicables là où vous vivez. Comme nous ne conservons pas vos données personnelles, vous pouvez supprimer les informations de votre appareil en supprimant l’App. Pour toute demande concernant les données publicitaires, vous pouvez utiliser les outils de confidentialité de Google ou nous contacter.</p>
+    <h2>Modifications</h2>
+    <p>Nous pouvons mettre à jour cette politique de temps à autre. La version en vigueur est toujours publiée sur cette page et la date ci-dessus change.</p>
+
+    <h2>Contact</h2>
+    <p>Pour toute question ou demande : <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Développeur: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

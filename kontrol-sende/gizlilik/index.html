@@ -4,8 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gizlilik Politikası – Kontrol Sende</title>
-<meta name="description" content="Kontrol Sende uygulamasının gizlilik politikası / Privacy policy for the Kontrol Sende app by XanApps.">
+<meta name="description" content="Gizlilik Politikası – Kontrol Sende (XanApps)">
 <link rel="alternate" hreflang="en" href="https://xanapps.com/kontrol-sende/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/kontrol-sende/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/kontrol-sende/privacy-pt/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/kontrol-sende/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/kontrol-sende/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/kontrol-sende/privacy-it/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/kontrol-sende/privacy-ja/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/kontrol-sende/privacy-ko/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/kontrol-sende/privacy/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -121,23 +129,42 @@
     font-size: .9rem;
     text-align: center;
   }
+ .langs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+ .langs li { margin: 0; }
+ .langs li::marker { content: none; }
+ .langs a, .langs span {
+ display: inline-block; font-weight: 700; font-size: .82rem; text-decoration: none; color: var(--ink);
+ padding: .3rem .75rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel);
+ }
+ .langs span { background: var(--accent); border-color: var(--accent); color: var(--panel); }
 </style>
+
 </head>
 <body>
 <div class="wrap">
   <header>
     <p class="eyebrow">Gizlilik Politikası</p>
-    <h1>Kontrol Sende 🗝️</h1>
+    <h1>Kontrol Sende</h1>
     <p class="tagline">Kontrol ettiğini işaretle, sonra aklın rahat etsin</p>
     <div class="meta">
-      <p class="date">Son güncelleme: 29 Eylül 2026</p>
-      <a class="switch" href="/kontrol-sende/privacy/" hreflang="en" lang="en">English</a>
+      <p class="date">Son güncelleme: 2 Aralık 2026</p>
     </div>
+    <ul class="langs" aria-label="Diğer diller">
+      <li><span lang="tr">Türkçe</span></li>
+      <li><a href="/kontrol-sende/privacy/" hreflang="en" lang="en">English</a></li>
+      <li><a href="/kontrol-sende/privacy-es/" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/kontrol-sende/privacy-pt/" hreflang="pt" lang="pt">Português</a></li>
+      <li><a href="/kontrol-sende/privacy-de/" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="/kontrol-sende/privacy-fr/" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="/kontrol-sende/privacy-it/" hreflang="it" lang="it">Italiano</a></li>
+      <li><a href="/kontrol-sende/privacy-ja/" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="/kontrol-sende/privacy-ko/" hreflang="ko" lang="ko">한국어</a></li>
+    </ul>
   </header>
 
   <main>
     <div class="summary">
-      <p><strong>Kısaca:</strong> Uygulama hesap istemez ve senin hakkında bilgi toplayıp bize göndermez. Kontrol listelerin, işaretlerin ve ayarların yalnızca telefonunda kalır. Hatırlatıcılar telefonunun kendi bildirim sistemiyle kurulur. Uygulamadaki reklamları Google AdMob gösterir; Google, reklam için bazı cihaz bilgilerini kendi politikasına göre işler.</p>
+      <p><strong>Kısaca:</strong> Uygulama hesap istemez ve senin hakkında bilgi toplayıp bize göndermez. Kontrol listelerin, ödeme kayıtların, kanıt fotoğrafların ve ayarların yalnızca telefonunda kalır. Hatırlatıcılar telefonunun kendi bildirim sistemiyle kurulur. Uygulama yalnızca döviz kurlarını internetten indirir. Reklamları Google AdMob gösterir; Google, reklam için bazı cihaz bilgilerini kendi politikasına göre işler.</p>
     </div>
 
     <p>Bu politika, XanApps (Gökhan Eksan) tarafından geliştirilen “Kontrol Sende” mobil uygulamasının (“Uygulama”) hangi bilgileri nasıl kullandığını açıklar.</p>
@@ -145,20 +172,27 @@
     <h2>Cihazında saklanan bilgiler</h2>
     <p>Aşağıdaki bilgiler yalnızca cihazının hafızasında saklanır; bize ya da başka bir sunucuya gönderilmez:</p>
     <ul>
-      <li>Kontrol listelerindeki maddeler, eklediğin veya kaldırdığın maddeler ve kendi kategorinin adı</li>
-      <li>Hangi maddeleri ne zaman işaretlediğin ve son tam kontrol zamanı</li>
-      <li>Tema, dil, ses efekti ve hatırlatıcı ayarların</li>
+      <li>Kontrol listelerin (hazır ve kendi oluşturduğun listeler), eklediğin veya kaldırdığın maddeler</li>
+      <li>Hangi maddeleri ne zaman işaretlediğin ve son kontrol zamanı</li>
+      <li>Ödemeler bölümüne girdiğin abonelikler ve faturalar: ad, tutar, para birimi, ödeme dönemi ve tarihi, kategori, fiyat değişiklikleri</li>
+      <li>Aylık bütçen, “ödendi” işaretlerin ve ödeme geçmişin</li>
+      <li>Kamerayla çektiğin kanıt fotoğrafları</li>
+      <li>Tema, dil, titreşim, ses, hatırlatıcı ve ana sayfa ayarların; son indirilen döviz kurları</li>
     </ul>
     <p>Uygulamayı sildiğinde bu bilgiler de silinir. Telefonunun kendi yedekleme özelliği açıksa (örneğin Android’in Google hesabına otomatik yedeklemesi), bu bilgiler cihaz yedeğine dahil olabilir; bu yedekleme Google veya Apple tarafından, senin hesabın ve ayarların doğrultusunda yapılır.</p>
 
+    <h2>Kamera ve kanıt fotoğrafları</h2>
+    <p>Bir maddenin yanındaki fotoğraf düğmesine dokunursan (örneğin kapattığın ocağın fotoğrafını çekmek için), Uygulama kamera izni ister. Bu izin isteğe bağlıdır; vermesen de Uygulama’nın diğer her özelliğini kullanabilirsin. Çekilen fotoğraf yalnızca Uygulama’nın telefonundaki kendi klasörüne kaydedilir; galerine eklenmez, bize ya da başka bir sunucuya gönderilmez. Fotoğrafı Uygulama içinden istediğin zaman silebilirsin. Uygulama mikrofona erişmez.</p>
     <h2>Bildirimler</h2>
-    <p>“Çıkınca hatırlat” veya “Günlük hatırlatma” özelliklerini açarsan, Uygulama işaretlenmemiş maddeler için telefonunda yerel bildirimler planlar. Bu bildirimler tamamen cihazında oluşturulur; bildirim içeriği veya kontrol listen herhangi bir sunucuya gönderilmez. Bildirim izni isteğe bağlıdır; hatırlatıcıları Uygulama’nın Ayarlar bölümünden, bildirim iznini de telefonunun ayarlarından istediğin zaman kapatabilirsin.</p>
-
+    <p>Kontrol hatırlatmalarını (“Çıkınca hatırlat”, “Günlük hatırlatma”) veya ödeme hatırlatmalarını (ödeme gününden önce, seçtiğin gün ve saatte) açarsan, Uygulama telefonunda yerel bildirimler planlar. Bu bildirimler tamamen cihazında oluşturulur; bildirim içeriği, kontrol listen veya ödeme bilgilerin herhangi bir sunucuya gönderilmez. Bildirim izni isteğe bağlıdır; hatırlatıcıları Uygulama’nın ayarlarından, bildirim iznini de telefonunun ayarlarından istediğin zaman kapatabilirsin.</p>
+    <h2>Döviz kurları</h2>
+    <p>Farklı para birimindeki ödemeleri tek para biriminde toplayabilmek için Uygulama, Avrupa Merkez Bankası referans kurlarını ücretsiz Frankfurter servisinden (<a href="https://frankfurter.dev" target="_blank" rel="noopener">frankfurter.dev</a>) indirir; en fazla 12 saatte bir yapılır ve kurlar çevrimdışı kullanım için telefonda saklanır. Bu istekte yalnızca para birimi kodları bulunur; tutarların, abonelik ve fatura adların veya başka bir kişisel bilgin gönderilmez. İsteğin iletilmesinin teknik bir parçası olarak IP adresin servise ulaşır.</p>
+    <h2>Dışa aktarma (CSV / PDF)</h2>
+    <p>Ödemelerini CSV veya PDF olarak dışa aktardığında dosya telefonunda oluşturulur ve telefonunun paylaşım menüsü açılır. Dosya yalnızca senin seçtiğin uygulamaya veya kişiye gider; o andan sonra o uygulamanın kendi gizlilik kuralları geçerlidir. Biz bu dosyayı görmeyiz.</p>
     <h2>Uygulama güncellemeleri</h2>
-    <p>Uygulama, küçük düzeltmeleri mağaza güncellemesi beklemeden alabilmek için açılışta Expo’nun güncelleme sunucusuna (EAS Update) bir kontrol isteği gönderir. Bu istekte yalnızca teknik bilgiler bulunur: cihaz platformu (Android veya iOS), uygulama ve çalışma zamanı sürümü, güncelleme kanalı ve Uygulama kurulduğunda rastgele oluşturulan bir kurulum kimliği. Bu kimlik adınla, e-postanla, telefon numaranla veya reklam kimliğinle ilişkili değildir, seni kişisel olarak tanımlamaz ve Uygulama’yı silip yeniden yüklediğinde yenisiyle değişir. İsteğin iletilebilmesi için IP adresin de teknik olarak sunucuya ulaşır. Kontrol listelerin ve ayarların bu isteğe dahil edilmez. Expo bu bilgileri yalnızca güncellemeyi iletmek ve hizmeti çalıştırmak için bizim adımıza işler.</p>
-
+    <p>Uygulama, küçük düzeltmeleri mağaza güncellemesi beklemeden alabilmek için açılışta Expo’nun güncelleme sunucusuna (EAS Update) bir kontrol isteği gönderir. Bu istekte yalnızca teknik bilgiler bulunur: cihaz platformu (Android veya iOS), uygulama ve çalışma zamanı sürümü, güncelleme kanalı ve Uygulama kurulduğunda rastgele oluşturulan bir kurulum kimliği. Bu kimlik adınla, e-posta adresinle, telefon numaranla veya reklam kimliğinle ilişkilendirilmez, seni kişisel olarak tanımlamaz ve Uygulama’yı silip yeniden kurduğunda yenisiyle değişir. İsteğin iletilmesinin teknik bir parçası olarak IP adresin de sunucuya ulaşır. Kontrol listelerin, ödeme bilgilerin ve ayarların bu isteğe dahil edilmez. Expo bu bilgileri yalnızca güncellemeyi iletmek ve hizmeti çalıştırmak için bizim adımıza işler.</p>
     <h2>Toplamadığımız bilgiler</h2>
-    <p>Uygulama hesap oluşturmanı istemez. Adın, e-posta adresin, telefon numaran, konumun, rehberin, fotoğrafların veya mikrofonun gibi kişisel bilgilere erişmez ve bunları toplamaz. Kendi analiz veya takip sistemimiz yoktur.</p>
+    <p>Uygulama hesap oluşturmanı istemez. Adını, e-posta adresini, telefon numaranı, konumunu, rehberini, banka veya kart bilgilerini toplamaz; galerindeki fotoğraflara ve mikrofona erişmez. Uygulama ödeme yapmaz, yalnızca senin girdiğin ödemeleri takip etmeni sağlar. Kendi analiz veya takip sistemimiz yoktur.</p>
 
     <h2>Reklamlar (Google AdMob)</h2>
     <p>Uygulama ücretsizdir ve Google’ın reklam hizmeti AdMob aracılığıyla ekranın altında banner reklam gösterir. Reklamların gösterilebilmesi ve ölçülebilmesi için Google şu bilgileri toplayabilir ve işleyebilir:</p>
@@ -179,10 +213,8 @@
 
     <h2>Çocuklar</h2>
     <p>Uygulama genel kullanıcılar içindir ve 13 yaşından küçük çocuklara yönelik değildir. Bu yaş grubundan bilerek bilgi toplamayız.</p>
-
     <h2>Hakların</h2>
-    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve geçerli olduğu durumlarda Avrupa Genel Veri Koruma Tüzüğü (GDPR) kapsamında haklarına sahipsin. Biz kişisel verini saklamadığımız için, cihazındaki bilgileri Uygulama’yı silerek kaldırabilirsin. Reklam verileriyle ilgili taleplerin için Google’ın gizlilik araçlarını kullanabilir veya bizimle iletişime geçebilirsin.</p>
-
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), Avrupa Genel Veri Koruma Tüzüğü (GDPR) ve bulunduğun yerde geçerli diğer veri koruma kanunları kapsamında haklarına sahipsin. Biz kişisel verini saklamadığımız için, cihazındaki bilgileri Uygulama’yı silerek kaldırabilirsin. Reklam verileriyle ilgili taleplerin için Google’ın gizlilik araçlarını kullanabilir veya bizimle iletişime geçebilirsin.</p>
     <h2>Değişiklikler</h2>
     <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayınlanır ve üstteki tarih değişir.</p>
 

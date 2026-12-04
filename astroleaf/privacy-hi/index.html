@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>गोपनीयता नीति – AstroLeaf</title>
+<meta name="description" content="AstroLeaf uygulamasının gizlilik politikası / Privacy policy for the AstroLeaf app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/astroleaf/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/astroleaf/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/astroleaf/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/astroleaf/privacy-pt/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astroleaf/privacy-it/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/astroleaf/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/astroleaf/privacy-fr/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astroleaf/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/astroleaf/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f4fb;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #6a3fc4;
+    --accent-soft: #b99af0;
+    --rose: #8a5a9e;
+    --rule: #e3e7eb;
+    --glow-a: rgba(185,154,240,0.30);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #150857;
+      --panel: #1f1468;
+      --ink: #f1f3f5;
+      --muted: #b7aed6;
+      --accent: #e8c77a;
+      --accent-soft: #c9a8ff;
+      --rose: #d9b8f2;
+      --rule: #33267a;
+      --glow-a: rgba(201,168,255,0.16);
+      --glow-b: rgba(60,30,140,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">गोपनीयता नीति</p>
+    <h1>AstroLeaf 🌿</h1>
+    <p class="tagline">आपका भविष्य-वृक्ष, आपकी जेब में</p>
+    <div class="meta">
+      <p class="date">अंतिम अपडेट: 4 दिसंबर 2026</p>
+      <div class="langs">
+        <a class="switch" href="/astroleaf/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/astroleaf/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/astroleaf/privacy-hi/" hreflang="hi" lang="hi" aria-current="page">हिन्दी</a>
+        <a class="switch" href="/astroleaf/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/astroleaf/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/astroleaf/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astroleaf/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/astroleaf/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/astroleaf/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astroleaf/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>संक्षेप में:</strong> ऐप कोई खाता नहीं माँगता और आप जो भी दर्ज करते हैं (नाम, जन्म विवरण, प्रश्न, सपने या कॉफ़ी कप की फ़ोटो) उसे हमें नहीं भेजता। सभी रीडिंग आपके फ़ोन पर ही तैयार होती हैं और आपका इतिहास आपके फ़ोन पर ही रहता है। ऐप में विज्ञापन Google AdMob दिखाता है; Google विज्ञापन के लिए डिवाइस की कुछ जानकारी अपनी नीति के अनुसार संसाधित करता है।</p>
+    </div>
+
+    <p>यह नीति बताती है कि XanApps (Gökhan Eksan) द्वारा विकसित “AstroLeaf” मोबाइल ऐप (“ऐप”) कौन-सी जानकारी और कैसे उपयोग करता है।</p>
+
+    <h2>आपके द्वारा दर्ज जानकारी</h2>
+    <p>कुछ रीडिंग के लिए आप नाम, जन्म तिथि और समय, जन्म स्थान, (मिलान के लिए) दूसरे व्यक्ति का विवरण, कोई प्रश्न या अपने सपने का विवरण दर्ज करते हैं। ऐप इस जानकारी का उपयोग केवल रीडिंग तैयार करने के लिए करता है; सारी गणना आपके डिवाइस पर होती है। यह हमें या हमारे किसी सर्वर को नहीं भेजी जाती।</p><p>यदि आप किसी और का विवरण (जैसे अपने साथी का) दर्ज करते हैं, तो कृपया सुनिश्चित करें कि उन्हें इससे आपत्ति नहीं है।</p>
+
+    <h2>कॉफ़ी कप की फ़ोटो और कैमरा</h2>
+    <p>कॉफ़ी कप रीडिंग के लिए आप कैमरे से फ़ोटो ले सकते हैं या गैलरी से चुन सकते हैं। कैमरा केवल तब और आपकी अनुमति से उपयोग होता है जब आप बटन दबाते हैं। फ़ोटो रीडिंग के दौरान आपकी स्क्रीन पर दिखाई जाती है; इसे कहीं अपलोड नहीं किया जाता, हमें नहीं भेजा जाता और ऐप इसे संग्रहीत नहीं करता।</p>
+
+    <h2>आपके डिवाइस पर संग्रहीत जानकारी</h2>
+    <p>निम्न जानकारी केवल आपके डिवाइस के स्टोरेज में रहती है और हमें या किसी अन्य सर्वर को नहीं भेजी जाती:</p><ul><li>आपका रीडिंग इतिहास (हाल में देखी गई रीडिंग)</li><li>यदि आप उपयोग करते हैं तो आपकी सपनों की डायरी और संकल्प</li><li>पंचांग जैसे कैलेंडर के लिए चुना गया शहर</li><li>आपकी भाषा और सूचना सेटिंग</li></ul><p>आप ऐप के भीतर इतिहास की प्रविष्टियाँ हटा सकते हैं; ऐप हटाने से यह सारी जानकारी हट जाती है। यदि आपके फ़ोन की बैकअप सुविधा चालू है (जैसे Android का Google खाते में स्वचालित बैकअप), तो यह जानकारी डिवाइस बैकअप में शामिल हो सकती है, जिसे Google या Apple आपके खाते और सेटिंग के अनुसार बनाते हैं।</p>
+
+    <h2>दैनिक सूचनाएँ</h2>
+    <p>यदि आप सूचनाओं की अनुमति देते हैं, तो ऐप आपके फ़ोन पर एक दैनिक अनुस्मारक (जैसे आज का पत्ता) निर्धारित करता है। ये सूचनाएँ आपके डिवाइस पर ही बनती हैं; हमारा कोई सूचना सर्वर नहीं है और हमें कोई सूचना टोकन नहीं भेजा जाता। आप इन्हें ऐप की सेटिंग या फ़ोन की सेटिंग में बंद कर सकते हैं।</p>
+
+    <h2>शहर खोज</h2>
+    <p>शहर ऐप में शामिल और आपके फ़ोन पर रखी सूची में खोजे जाते हैं; यह खोज इंटरनेट पर नहीं जाती। शहर चुनने से पहले ऐप आपके फ़ोन के समय क्षेत्र से, फ़ोन पर ही, पास का एक डिफ़ॉल्ट शहर अनुमानित कर सकता है।</p>
+
+    <h2>साझा करना</h2>
+    <p>जब आप “साझा करें” दबाते हैं, तो रीडिंग का पाठ केवल उसी ऐप को दिया जाता है जिसे आप साझा मेनू में चुनते हैं (जैसे कोई मैसेजिंग ऐप)। यह हमें नहीं भेजा जाता।</p>
+
+    <h2>जो जानकारी हम एकत्र नहीं करते</h2>
+    <p>ऐप आपसे खाता बनाने को नहीं कहता। यह आपके स्थान (GPS), संपर्कों या माइक्रोफ़ोन तक नहीं पहुँचता। हमारी अपनी कोई एनालिटिक्स या ट्रैकिंग प्रणाली नहीं है।</p>
+
+    <h2>विज्ञापन (Google AdMob)</h2>
+    <p>ऐप निःशुल्क है और कुछ लंबी रीडिंग का परिणाम खोलते समय Google की विज्ञापन सेवा AdMob के माध्यम से पूर्ण-स्क्रीन विज्ञापन दिखा सकता है। विज्ञापन दिखाने और मापने के लिए Google निम्न जानकारी एकत्र और संसाधित कर सकता है:</p><ul><li>आपके डिवाइस की विज्ञापन आईडी (Android Advertising ID, या अनुमति देने पर iOS IDFA)</li><li>IP पता और अनुमानित स्थान (IP पते से निकाला गया देश/शहर स्तर)</li><li>डिवाइस मॉडल, ऑपरेटिंग सिस्टम और भाषा जैसी तकनीकी जानकारी</li><li>विज्ञापनों के साथ आपकी बातचीत (इम्प्रेशन और क्लिक)</li></ul><p>आपके द्वारा दर्ज जानकारी और आपकी रीडिंग Google के साथ साझा नहीं की जातीं। विज्ञापन डेटा सीधे Google द्वारा उसकी अपनी नीतियों के अनुसार संसाधित होता है; आपकी व्यक्तिगत पहचान करने वाली कोई जानकारी हम तक नहीं पहुँचती। विवरण के लिए <a href="https://policies.google.com/privacy?hl=hi" target="_blank" rel="noopener">Google गोपनीयता नीति</a> और <a href="https://policies.google.com/technologies/partner-sites?hl=hi" target="_blank" rel="noopener">Google अपनी सेवाओं का उपयोग करने वाली साइटों या ऐप्स की जानकारी का उपयोग कैसे करता है</a> देखें।</p>
+
+    <h2>सहमति और ट्रैकिंग अनुमति</h2>
+    <ul><li><strong>यूरोपीय आर्थिक क्षेत्र, यूनाइटेड किंगडम और स्विट्ज़रलैंड:</strong> इन क्षेत्रों के उपयोगकर्ताओं को Google के सहमति प्रबंधन टूल के माध्यम से व्यक्तिगत विज्ञापनों के लिए सहमति फ़ॉर्म दिखाया जाता है। सहमति न देने पर केवल गैर-व्यक्तिगत विज्ञापन दिखाए जाते हैं। आप बाद में ऐप की सेटिंग स्क्रीन में “विज्ञापन गोपनीयता विकल्प” से अपनी पसंद बदल सकते हैं।</li><li><strong>संयुक्त राज्य अमेरिका:</strong> उपभोक्ता गोपनीयता कानून वाले राज्यों (जैसे कैलिफ़ोर्निया) में आप सेटिंग स्क्रीन के “विज्ञापन गोपनीयता विकल्प” से खुलने वाले Google गोपनीयता संदेश के माध्यम से लक्षित विज्ञापन के लिए अपनी व्यक्तिगत जानकारी की बिक्री या साझाकरण से बाहर हो सकते हैं।</li><li><strong>iOS:</strong> विज्ञापन आईडी तक पहुँचने के लिए ऐप Apple की “App Tracking Transparency” अनुमति माँगता है। मना करने पर भी आप ऐप पूरी तरह उपयोग कर सकते हैं; आपको कम व्यक्तिगत विज्ञापन दिखेंगे।</li><li><strong>Android:</strong> आप फ़ोन की सेटिंग &gt; Google &gt; विज्ञापन (या गोपनीयता &gt; विज्ञापन) में अपनी विज्ञापन आईडी रीसेट या हटा सकते हैं।</li></ul>
+
+    <h2>मनोरंजन के लिए</h2>
+    <p>ऐप की रीडिंग, राशिफल और कैलेंडर मनोरंजन और सांस्कृतिक रुचि के लिए दिए गए हैं। ये स्वास्थ्य, कानूनी, वित्तीय या अन्य महत्वपूर्ण निर्णयों के लिए सलाह नहीं हैं।</p>
+
+    <h2>बच्चे</h2>
+    <p>ऐप सामान्य दर्शकों के लिए है और 13 वर्ष से कम आयु के बच्चों के लिए नहीं है। हम जान-बूझकर इस आयु वर्ग से जानकारी एकत्र नहीं करते।</p>
+
+    <h2>आपके अधिकार</h2>
+    <p>जहाँ लागू हो, आपको भारत के डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम (DPDP) और EU सामान्य डेटा संरक्षण विनियमन (GDPR) जैसे कानूनों के तहत अधिकार प्राप्त हैं। चूँकि हम आपका व्यक्तिगत डेटा संग्रहीत नहीं करते, आप अपना इतिहास या ऐप हटाकर डिवाइस पर मौजूद जानकारी हटा सकते हैं। विज्ञापन डेटा से जुड़े अनुरोधों के लिए Google के गोपनीयता टूल का उपयोग करें या हमसे संपर्क करें।</p>
+
+    <h2>परिवर्तन</h2>
+    <p>हम समय-समय पर इस नीति को अपडेट कर सकते हैं। वर्तमान संस्करण हमेशा इसी पृष्ठ पर प्रकाशित होता है और ऊपर की तारीख बदल जाती है।</p>
+
+    <h2>संपर्क</h2>
+    <p>प्रश्नों और अनुरोधों के लिए: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>डेवलपर: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

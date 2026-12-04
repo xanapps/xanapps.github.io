@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>プライバシーポリシー – AstroLeaf</title>
+<meta name="description" content="AstroLeaf uygulamasının gizlilik politikası / Privacy policy for the AstroLeaf app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/astroleaf/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/astroleaf/privacy/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/astroleaf/privacy-hi/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/astroleaf/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/astroleaf/privacy-pt/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astroleaf/privacy-it/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/astroleaf/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/astroleaf/privacy-fr/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astroleaf/privacy-ko/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f4fb;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #6a3fc4;
+    --accent-soft: #b99af0;
+    --rose: #8a5a9e;
+    --rule: #e3e7eb;
+    --glow-a: rgba(185,154,240,0.30);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #150857;
+      --panel: #1f1468;
+      --ink: #f1f3f5;
+      --muted: #b7aed6;
+      --accent: #e8c77a;
+      --accent-soft: #c9a8ff;
+      --rose: #d9b8f2;
+      --rule: #33267a;
+      --glow-a: rgba(201,168,255,0.16);
+      --glow-b: rgba(60,30,140,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">プライバシーポリシー</p>
+    <h1>AstroLeaf 🌿</h1>
+    <p class="tagline">占いの木を、あなたのポケットに</p>
+    <div class="meta">
+      <p class="date">最終更新日：2026年12月4日</p>
+      <div class="langs">
+        <a class="switch" href="/astroleaf/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/astroleaf/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/astroleaf/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/astroleaf/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/astroleaf/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/astroleaf/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astroleaf/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/astroleaf/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/astroleaf/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astroleaf/privacy-ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>概要：</strong> 本アプリはアカウントを必要とせず、入力された内容（名前、出生情報、質問、夢、コーヒーカップの写真）を当方に送信しません。すべての占いはお使いのスマートフォン上で作成され、履歴もスマートフォンにのみ残ります。アプリ内の広告は Google AdMob が表示し、Google は広告のために一部の端末情報を同社のポリシーに従って処理します。</p>
+    </div>
+
+    <p>本ポリシーは、XanApps（Gökhan Eksan）が開発したモバイルアプリ「AstroLeaf」（以下「本アプリ」）が、どのような情報をどのように利用するかを説明するものです。</p>
+
+    <h2>入力される情報</h2>
+    <p>一部の占いでは、名前、生年月日と出生時刻、出生地、（相性占いの場合）もう一人の情報、質問、または夢の内容を入力します。本アプリはこれらの情報を占いの作成にのみ使用し、すべての計算は端末上で行われます。当方や当方のサーバーに送信されることはありません。</p><p>他の方（例：パートナー）の情報を入力する場合は、その方の了承を得てください。</p>
+
+    <h2>コーヒーカップの写真とカメラ</h2>
+    <p>コーヒー占いでは、カメラで写真を撮るか、ギャラリーから写真を選べます。カメラはボタンをタップしたときに、許可を得た場合にのみ使用されます。写真は占いの間に画面に表示されるだけで、どこにもアップロードされず、当方に送信されず、本アプリにも保存されません。</p>
+
+    <h2>端末に保存される情報</h2>
+    <p>次の情報は端末のストレージにのみ保存され、当方や他のサーバーに送信されることはありません。</p><ul><li>占いの履歴（最近見た占い）</li><li>ご利用の場合、夢日記と願い</li><li>パンチャーンガなどの暦のために選んだ都市</li><li>言語と通知の設定</li></ul><p>履歴の項目は本アプリ内で削除でき、本アプリを削除するとこれらの情報はすべて消去されます。スマートフォンのバックアップ機能（例：Google アカウントへの Android 自動バックアップ）が有効な場合、これらの情報が端末のバックアップに含まれることがあり、そのバックアップはお客様のアカウントと設定に従って Google または Apple が作成します。</p>
+
+    <h2>毎日の通知</h2>
+    <p>通知を許可すると、本アプリはスマートフォン上で毎日のリマインダー（今日のカードなど）を予約します。これらの通知は端末上で作成され、当方には通知サーバーがなく、通知トークンも送信されません。本アプリの設定またはスマートフォンの設定でオフにできます。</p>
+
+    <h2>都市の検索</h2>
+    <p>都市は、本アプリに含まれスマートフォンに保存されたリストから検索され、この検索はインターネットを使用しません。都市を選ぶ前に、本アプリがスマートフォンのタイムゾーンから近くの既定の都市を端末上で推定することがあります。</p>
+
+    <h2>共有</h2>
+    <p>「共有」をタップすると、占いのテキストは共有メニューで選んだアプリ（メッセージアプリなど）にのみ渡されます。当方には送信されません。</p>
+
+    <h2>収集しない情報</h2>
+    <p>本アプリはアカウントの作成を求めません。位置情報（GPS）、連絡先、マイクにはアクセスしません。当方独自の分析・追跡システムもありません。</p>
+
+    <h2>広告（Google AdMob）</h2>
+    <p>本アプリは無料で、一部の長めの占いの結果を開く際に、Google の広告サービス AdMob を通じて全画面広告を表示することがあります。広告の表示と効果測定のため、Google は次の情報を収集・処理することがあります。</p><ul><li>端末の広告 ID（Android 広告 ID、または許可した場合は iOS の IDFA）</li><li>IP アドレスとおおよその位置（IP アドレスから推定した国・都市レベル）</li><li>端末のモデル、OS、言語などの技術情報</li><li>広告とのやり取り（表示回数とクリック）</li></ul><p>入力された内容や占いは Google と共有されません。広告データは Google が同社のポリシーに従って直接処理し、お客様個人を特定できる情報が当方に届くことはありません。詳しくは <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシー ポリシー</a>と<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>をご覧ください。</p>
+
+    <h2>同意とトラッキングの許可</h2>
+    <ul><li><strong>欧州経済領域、英国、スイス：</strong>これらの地域のユーザーには、Google の同意管理ツールにより、パーソナライズ広告に関する同意フォームが表示されます。同意しない場合は、パーソナライズされていない広告のみが表示されます。選択は後から本アプリの設定画面の「広告のプライバシー設定」で変更できます。</li><li><strong>米国：</strong>消費者プライバシー法のある州（カリフォルニア州など）では、設定画面の「広告のプライバシー設定」から開く Google のプライバシー メッセージを通じて、ターゲティング広告のための個人情報の販売・共有をオプトアウトできます。</li><li><strong>iOS：</strong>本アプリは広告 ID にアクセスするため、Apple の「App Tracking Transparency」の許可を求めます。拒否しても本アプリはすべて利用でき、パーソナライズの度合いが低い広告が表示されます。</li><li><strong>Android：</strong>スマートフォンの 設定 &gt; Google &gt; 広告（または プライバシー &gt; 広告）で広告 ID をリセットまたは削除できます。</li></ul>
+
+    <h2>娯楽を目的としています</h2>
+    <p>本アプリの占い、星占い、暦は、娯楽と文化的な関心のために提供されています。健康、法律、金銭その他の重要な判断に関する助言ではありません。</p>
+
+    <h2>子ども</h2>
+    <p>本アプリは一般の利用者を対象としており、13 歳未満の子どもを対象としていません。この年齢層から故意に情報を収集することはありません。</p>
+
+    <h2>お客様の権利</h2>
+    <p>適用される場合、日本の個人情報保護法や EU 一般データ保護規則（GDPR）などのデータ保護法に基づく権利があります。当方は個人データを保存していないため、履歴または本アプリを削除することで端末上の情報を消去できます。広告データに関するご依頼は、Google のプライバシー ツールをご利用いただくか、当方までご連絡ください。</p>
+
+    <h2>変更</h2>
+    <p>本ポリシーは随時更新されることがあります。最新版は常にこのページに掲載され、上記の日付が変わります。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>ご質問・ご依頼：<a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>開発者：XanApps（Gökhan Eksan）– <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

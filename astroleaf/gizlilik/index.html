@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gizlilik Politikası – AstroLeaf</title>
+<meta name="description" content="AstroLeaf uygulamasının gizlilik politikası / Privacy policy for the AstroLeaf app by XanApps.">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/astroleaf/privacy/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/astroleaf/privacy-hi/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/astroleaf/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/astroleaf/privacy-pt/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astroleaf/privacy-it/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/astroleaf/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/astroleaf/privacy-fr/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astroleaf/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/astroleaf/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f4fb;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #6a3fc4;
+    --accent-soft: #b99af0;
+    --rose: #8a5a9e;
+    --rule: #e3e7eb;
+    --glow-a: rgba(185,154,240,0.30);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #150857;
+      --panel: #1f1468;
+      --ink: #f1f3f5;
+      --muted: #b7aed6;
+      --accent: #e8c77a;
+      --accent-soft: #c9a8ff;
+      --rose: #d9b8f2;
+      --rule: #33267a;
+      --glow-a: rgba(201,168,255,0.16);
+      --glow-b: rgba(60,30,140,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Gizlilik Politikası</p>
+    <h1>AstroLeaf 🌿</h1>
+    <p class="tagline">Fal ağacınız cebinizde</p>
+    <div class="meta">
+      <p class="date">Son güncelleme: 4 Aralık 2026</p>
+      <div class="langs">
+        <a class="switch" href="/astroleaf/gizlilik/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a>
+        <a class="switch" href="/astroleaf/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/astroleaf/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/astroleaf/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/astroleaf/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/astroleaf/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astroleaf/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/astroleaf/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/astroleaf/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astroleaf/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>Kısaca:</strong> Uygulama hesap istemez ve girdiğiniz bilgileri (isimler, doğum bilgileri, sorular, rüyalar veya kahve fincanı fotoğrafı) bize göndermez. Bütün fallar telefonunuzda hazırlanır, geçmişiniz telefonunuzda kalır. Uygulamadaki reklamları Google AdMob gösterir; Google reklam için bazı cihaz bilgilerini kendi politikasına göre işler.</p>
+    </div>
+
+    <p>Bu politika, XanApps (Gökhan Eksan) tarafından geliştirilen “AstroLeaf” mobil uygulamasının (“Uygulama”) hangi bilgileri nasıl kullandığını açıklar.</p>
+
+    <h2>Girdiğiniz bilgiler</h2>
+    <p>Bazı fallar için isim, doğum tarihi ve saati, doğum yeri, (uyum fallarında) ikinci bir kişinin bilgileri, bir soru ya da rüyanızın metnini girersiniz. Uygulama bu bilgileri yalnızca falı hazırlamak için kullanır; tüm hesaplamalar cihazınızda yapılır. Bize veya bize ait herhangi bir sunucuya gönderilmez.</p><p>Başka birinin bilgilerini (örneğin partnerinizin) giriyorsanız, lütfen bundan rahatsız olmadığından emin olun.</p>
+
+    <h2>Kahve fincanı fotoğrafı ve kamera</h2>
+    <p>Kahve falı için kamerayla fotoğraf çekebilir veya galerinizden seçebilirsiniz. Kamera yalnızca düğmeye bastığınızda ve izninizle kullanılır. Fotoğraf fal sırasında ekranınızda gösterilir; hiçbir yere yüklenmez, bize gönderilmez ve Uygulama tarafından saklanmaz.</p>
+
+    <h2>Cihazınızda saklanan bilgiler</h2>
+    <p>Aşağıdakiler yalnızca cihazınızın hafızasında saklanır; bize veya başka bir sunucuya gönderilmez:</p><ul><li>Fal geçmişiniz (son baktığınız fallar)</li><li>Kullanırsanız rüya günlüğünüz ve niyetleriniz</li><li>Panchang gibi takvimler için seçtiğiniz şehir</li><li>Dil ve bildirim ayarlarınız</li></ul><p>Geçmiş kayıtlarını Uygulama içinden silebilirsiniz; Uygulamayı silmek bu bilgilerin hepsini kaldırır. Telefonunuzun kendi yedekleme özelliği açıksa (örneğin Android’in Google hesabınıza otomatik yedeklemesi), bu bilgiler cihaz yedeğinize dahil olabilir; bu yedeği hesabınıza ve ayarlarınıza göre Google veya Apple alır.</p>
+
+    <h2>Günlük bildirimler</h2>
+    <p>Bildirimlere izin verirseniz Uygulama, telefonunuzda günlük bir hatırlatma (örneğin günün kartı) planlar. Bu bildirimler cihazınızda oluşturulur; bildirim sunucumuz yoktur ve bize bildirim kimliği gönderilmez. Bildirimleri Uygulamanın Ayarlar ekranından veya telefon ayarlarından kapatabilirsiniz.</p>
+
+    <h2>Şehir arama</h2>
+    <p>Şehirler, Uygulamanın içinde gelen ve telefonunuzda duran bir listede aranır; bu arama internete çıkmaz. Siz şehir seçmeden önce Uygulama, telefonunuzun saat diliminden yakın bir varsayılan şehri yine telefonda tahmin edebilir.</p>
+
+    <h2>Paylaşma</h2>
+    <p>“Paylaş”a bastığınızda falın metni yalnızca paylaşım menüsünde seçtiğiniz uygulamaya (örneğin bir mesajlaşma uygulaması) aktarılır. Bize gönderilmez.</p>
+
+    <h2>Toplamadığımız bilgiler</h2>
+    <p>Uygulama hesap oluşturmanızı istemez. Konumunuza (GPS), rehberinize veya mikrofonunuza erişmez. Kendimize ait bir analiz veya takip sistemimiz yoktur.</p>
+
+    <h2>Reklamlar (Google AdMob)</h2>
+    <p>Uygulama ücretsizdir ve bazı uzun falların sonucunu açtığınızda Google’ın reklam hizmeti AdMob aracılığıyla tam ekran bir reklam gösterebilir. Reklamları göstermek ve ölçmek için Google şunları toplayıp işleyebilir:</p><ul><li>Cihazınızın reklam kimliği (Android Reklam Kimliği veya izin verirseniz iOS IDFA)</li><li>IP adresi ve yaklaşık konum (IP adresinden çıkarılan ülke/şehir düzeyi)</li><li>Cihaz modeli, işletim sistemi ve dil gibi teknik bilgiler</li><li>Reklamlarla etkileşimleriniz (gösterimler ve tıklamalar)</li></ul><p>Girdiğiniz bilgiler ve fallarınız Google ile paylaşılmaz. Reklam verileri doğrudan Google tarafından, Google’ın kendi politikalarına göre işlenir; sizi kişisel olarak tanımlayan hiçbir bilgi bize ulaşmaz. Ayrıntılar için <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites?hl=tr" target="_blank" rel="noopener">Google’ın, hizmetlerini kullanan site ve uygulamalardaki bilgileri nasıl kullandığı</a> sayfalarına bakabilirsiniz.</p>
+
+    <h2>İzin ve takip izni</h2>
+    <ul><li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> Bu bölgelerdeki kullanıcılara Google’ın izin yönetim aracıyla kişiselleştirilmiş reklamlar için bir izin formu gösterilir. İzin vermezseniz yalnızca kişiselleştirilmemiş reklamlar gösterilir. Seçiminizi daha sonra Uygulamanın Ayarlar ekranındaki “Reklam gizlilik seçenekleri”nden değiştirebilirsiniz.</li><li><strong>Amerika Birleşik Devletleri:</strong> Tüketici gizliliği yasası olan eyaletlerde (örneğin Kaliforniya), kişisel bilgilerinizin hedefli reklam için satılmasını veya paylaşılmasını, Ayarlar ekranındaki “Reklam gizlilik seçenekleri”nden açılan Google gizlilik mesajıyla reddedebilirsiniz.</li><li><strong>iOS:</strong> Uygulama reklam kimliğine erişmek için Apple’ın “Uygulama Takip Şeffaflığı” iznini ister. Reddetseniz de Uygulamayı tamamen kullanabilirsiniz; daha az kişiselleştirilmiş reklamlar görürsünüz.</li><li><strong>Android:</strong> Reklam kimliğinizi telefonunuzun Ayarlar &gt; Google &gt; Reklamlar (veya Gizlilik &gt; Reklamlar) bölümünden sıfırlayabilir ya da silebilirsiniz.</li></ul>
+
+    <h2>Eğlence amaçlıdır</h2>
+    <p>Uygulamadaki fallar, burç yorumları ve takvimler eğlence ve kültürel merak amacıyla sunulur. Sağlık, hukuk, para veya diğer önemli kararlar için tavsiye değildir.</p>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama genel kitleye yöneliktir ve 13 yaşından küçük çocuklara yönelik değildir. Bu yaş grubundan bilerek bilgi toplamayız.</p>
+
+    <h2>Haklarınız</h2>
+    <p>Geçerli olduğu yerlerde KVKK ve AB Genel Veri Koruma Tüzüğü (GDPR) gibi veri koruma yasalarından doğan haklarınız vardır. Kişisel verilerinizi saklamadığımız için cihazınızdaki bilgileri geçmişinizi ya da Uygulamayı silerek kaldırabilirsiniz. Reklam verileriyle ilgili talepler için Google’ın gizlilik araçlarını kullanabilir veya bize yazabilirsiniz.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayımlanır ve yukarıdaki tarih değişir.</p>
+
+    <h2>İletişim</h2>
+    <p>Sorular ve talepler için: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Geliştirici: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

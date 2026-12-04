@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Politique de confidentialité – AstroLeaf</title>
+<meta name="description" content="AstroLeaf uygulamasının gizlilik politikası / Privacy policy for the AstroLeaf app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/astroleaf/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/astroleaf/privacy/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/astroleaf/privacy-hi/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/astroleaf/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/astroleaf/privacy-pt/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astroleaf/privacy-it/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/astroleaf/privacy-de/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astroleaf/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/astroleaf/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f4fb;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #6a3fc4;
+    --accent-soft: #b99af0;
+    --rose: #8a5a9e;
+    --rule: #e3e7eb;
+    --glow-a: rgba(185,154,240,0.30);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #150857;
+      --panel: #1f1468;
+      --ink: #f1f3f5;
+      --muted: #b7aed6;
+      --accent: #e8c77a;
+      --accent-soft: #c9a8ff;
+      --rose: #d9b8f2;
+      --rule: #33267a;
+      --glow-a: rgba(201,168,255,0.16);
+      --glow-b: rgba(60,30,140,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Politique de confidentialité</p>
+    <h1>AstroLeaf 🌿</h1>
+    <p class="tagline">Votre arbre des lectures, dans votre poche</p>
+    <div class="meta">
+      <p class="date">Dernière mise à jour : 4 décembre 2026</p>
+      <div class="langs">
+        <a class="switch" href="/astroleaf/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/astroleaf/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/astroleaf/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/astroleaf/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/astroleaf/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/astroleaf/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astroleaf/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/astroleaf/privacy-fr/" hreflang="fr" lang="fr" aria-current="page">Français</a>
+        <a class="switch" href="/astroleaf/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astroleaf/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>En bref :</strong> L’application ne demande pas de compte et ne nous envoie pas ce que vous saisissez (noms, données de naissance, questions, rêves ou photo d’une tasse de café). Toutes les lectures sont préparées sur votre téléphone, et votre historique reste sur votre téléphone. Les publicités de l’application sont diffusées par Google AdMob ; Google traite certaines informations de l’appareil à des fins publicitaires selon sa propre politique.</p>
+    </div>
+
+    <p>Cette politique explique quelles informations l’application mobile « AstroLeaf » (l’« Application »), développée par XanApps (Gökhan Eksan), utilise et comment.</p>
+
+    <h2>Informations que vous saisissez</h2>
+    <p>Pour certaines lectures, vous saisissez un nom, une date et une heure de naissance, un lieu de naissance, les données d’une deuxième personne (pour les lectures de compatibilité), une question ou le texte d’un rêve. L’Application utilise ces informations uniquement pour préparer la lecture ; tout est calculé sur votre appareil. Rien n’est envoyé à nous ni à l’un de nos serveurs.</p><p>Si vous saisissez les données d’une autre personne (par exemple votre partenaire), assurez-vous qu’elle est d’accord.</p>
+
+    <h2>Photo de la tasse de café et appareil photo</h2>
+    <p>Pour la lecture du marc de café, vous pouvez prendre une photo avec l’appareil photo ou en choisir une dans votre galerie. L’appareil photo n’est utilisé que lorsque vous touchez le bouton, et seulement avec votre autorisation. La photo est affichée sur votre écran pendant la lecture ; elle n’est envoyée nulle part, ne nous est pas transmise et n’est pas conservée par l’Application.</p>
+
+    <h2>Informations stockées sur votre appareil</h2>
+    <p>Les éléments suivants sont stockés uniquement dans la mémoire de votre appareil et ne sont envoyés ni à nous ni à un autre serveur :</p><ul><li>Votre historique de lectures (les dernières lectures consultées)</li><li>Votre journal de rêves et vos intentions, si vous les utilisez</li><li>La ville choisie pour des calendriers comme le Panchang</li><li>Vos réglages de langue et de notifications</li></ul><p>Vous pouvez supprimer des entrées de l’historique dans l’Application ; supprimer l’Application efface toutes ces informations. Si la sauvegarde de votre téléphone est activée (par exemple la sauvegarde automatique d’Android sur votre compte Google), ces informations peuvent être incluses dans la sauvegarde de l’appareil, effectuée par Google ou Apple selon votre compte et vos réglages.</p>
+
+    <h2>Notifications quotidiennes</h2>
+    <p>Si vous autorisez les notifications, l’Application programme un rappel quotidien (comme la carte du jour) sur votre téléphone. Ces notifications sont créées sur votre appareil ; nous n’avons pas de serveur de notifications et aucun jeton de notification ne nous est envoyé. Vous pouvez les désactiver dans les Réglages de l’Application ou de votre téléphone.</p>
+
+    <h2>Recherche de villes</h2>
+    <p>Les villes sont recherchées dans une liste intégrée à l’Application et stockée sur votre téléphone ; cette recherche ne passe pas par Internet. Avant que vous choisissiez une ville, l’Application peut estimer une ville proche par défaut à partir du fuseau horaire de votre téléphone, sur le téléphone lui-même.</p>
+
+    <h2>Partage</h2>
+    <p>Lorsque vous touchez « Partager », le texte de la lecture est transmis uniquement à l’application que vous choisissez dans le menu de partage (par exemple une messagerie). Il ne nous est pas envoyé.</p>
+
+    <h2>Informations que nous ne collectons pas</h2>
+    <p>L’Application ne vous demande pas de créer un compte. Elle n’accède pas à votre position (GPS), à vos contacts ni à votre micro. Nous n’avons aucun système d’analyse ou de suivi qui nous soit propre.</p>
+
+    <h2>Publicités (Google AdMob)</h2>
+    <p>L’Application est gratuite et peut afficher une publicité plein écran via AdMob, le service publicitaire de Google, lorsque vous ouvrez le résultat de certaines lectures plus longues. Pour diffuser et mesurer les publicités, Google peut collecter et traiter :</p><ul><li>L’identifiant publicitaire de votre appareil (l’identifiant publicitaire Android, ou l’IDFA iOS si vous l’autorisez)</li><li>L’adresse IP et une localisation approximative (pays/ville, déduite de l’adresse IP)</li><li>Des informations techniques comme le modèle de l’appareil, le système d’exploitation et la langue</li><li>Vos interactions avec les publicités (impressions et clics)</li></ul><p>Ce que vous saisissez et vos lectures ne sont pas partagés avec Google. Les données publicitaires sont traitées directement par Google selon ses propres règles ; aucune information permettant de vous identifier personnellement ne nous parvient. Pour en savoir plus, consultez les <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Règles de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener">comment Google utilise les informations des sites ou applications qui utilisent ses services</a>.</p>
+
+    <h2>Consentement et autorisation de suivi</h2>
+    <ul><li><strong>Espace économique européen, Royaume-Uni et Suisse :</strong> les utilisateurs de ces régions voient un formulaire de consentement aux publicités personnalisées, via l’outil de gestion du consentement de Google. Si vous ne consentez pas, seules des publicités non personnalisées sont affichées. Vous pouvez modifier votre choix plus tard dans « Options de confidentialité des annonces », dans l’écran Réglages de l’Application.</li><li><strong>États-Unis :</strong> dans les États dotés de lois sur la protection des consommateurs (comme la Californie), vous pouvez refuser la vente ou le partage de vos informations personnelles à des fins de publicité ciblée via le message de confidentialité de Google, accessible depuis « Options de confidentialité des annonces » dans l’écran Réglages.</li><li><strong>iOS :</strong> l’Application demande l’autorisation « Transparence du suivi des apps » d’Apple pour accéder à l’identifiant publicitaire. Vous pouvez utiliser pleinement l’Application même si vous refusez ; vous verrez des publicités moins personnalisées.</li><li><strong>Android :</strong> vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans Paramètres &gt; Google &gt; Annonces (ou Confidentialité &gt; Annonces) de votre téléphone.</li></ul>
+
+    <h2>À titre de divertissement</h2>
+    <p>Les lectures, horoscopes et calendriers de l’Application sont proposés à titre de divertissement et d’intérêt culturel. Ils ne constituent pas des conseils en matière de santé, de droit, de finances ou d’autres décisions importantes.</p>
+
+    <h2>Enfants</h2>
+    <p>L’Application s’adresse au grand public et ne vise pas les enfants de moins de 13 ans. Nous ne collectons pas sciemment d’informations auprès de cette tranche d’âge.</p>
+
+    <h2>Vos droits</h2>
+    <p>Vous disposez de droits au titre des lois sur la protection des données, comme le Règlement général sur la protection des données de l’UE (RGPD), lorsqu’il s’applique. Comme nous ne conservons pas vos données personnelles, vous pouvez effacer les informations de votre appareil en supprimant votre historique ou l’Application. Pour toute demande concernant les données publicitaires, vous pouvez utiliser les outils de confidentialité de Google ou nous contacter.</p>
+
+    <h2>Modifications</h2>
+    <p>Nous pouvons mettre à jour cette politique de temps à autre. La version en vigueur est toujours publiée sur cette page et la date ci-dessus change.</p>
+
+    <h2>Contact</h2>
+    <p>Pour toute question ou demande : <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Développeur : XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

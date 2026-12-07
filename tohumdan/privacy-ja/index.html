@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>プライバシーポリシー – Tohumdan</title>
+<meta name="description" content="Tohumdan uygulamasının gizlilik politikası / Privacy policy for the Tohumdan app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/tohumdan/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/tohumdan/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/tohumdan/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/tohumdan/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/tohumdan/privacy-fr/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/tohumdan/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/tohumdan/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/tohumdan/privacy-ko/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EEF3EC;
+    --panel: #ffffff;
+    --ink: #16211A;
+    --muted: #5F6E63;
+    --accent: #3F7A43;
+    --accent-soft: #9CC48A;
+    --rose: #5E8F5B;
+    --rule: #D6E0D4;
+    --glow-a: rgba(156,196,138,0.30);
+    --glow-b: rgba(205,222,200,0.7);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1B3128;
+      --panel: #22392F;
+      --ink: #f1f3f5;
+      --muted: #A3B3A6;
+      --accent: #B9D59E;
+      --accent-soft: #8FAE7C;
+      --rose: #C3DCAB;
+      --rule: #2F4A3D;
+      --glow-a: rgba(185,213,158,0.12);
+      --glow-b: rgba(20,40,30,0.8);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "DM Sans", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.1rem, 8vw, 2.8rem)/1.1 "DM Serif Display", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 400 1.05rem/1.4 "DM Serif Display", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 400 1.4rem/1.3 "DM Serif Display", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">プライバシーポリシー</p>
+    <h1>Tohumdan 🌱</h1>
+    <p class="tagline">種から収穫まで、植物のすべての段階</p>
+    <div class="meta">
+      <p class="date">最終更新日：2026年12月7日</p>
+      <div class="langs">
+        <a class="switch" href="/tohumdan/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/tohumdan/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/tohumdan/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/tohumdan/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/tohumdan/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/tohumdan/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/tohumdan/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/tohumdan/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/tohumdan/privacy-ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>概要：</strong> アプリはアカウントを必要としません。栽培記録、メモ、写真、設定はスマートフォンにのみ保存され、当方には送信されません。植物のアニメーションは当方のコンテンツサーバーからダウンロードされます。アプリ内の広告は Google AdMob が表示し、Google は独自のポリシーに基づき広告のために一部の端末情報を処理します。</p>
+    </div>
+
+    <p>本ポリシーは、XanApps（Gökhan Eksan）が開発したモバイルアプリ「Tohumdan」（以下「本アプリ」）がどの情報をどのように使用するかを説明します。</p>
+
+    <h2>入力する情報</h2>
+    <p>栽培を始めるときに植物、名前、種まき日、開始段階を入力し、その後メモ、水やり・肥料の記録、確認した段階、収穫量を追加します。これらの情報はカレンダーと日記を表示するためにスマートフォン上でのみ使われ、当方や当方のサーバーには送信されません。</p>
+
+    <h2>写真とカメラ</h2>
+    <p>栽培の日記用に、カメラで写真を撮るかギャラリーから選ぶことができます。カメラとギャラリーはボタンをタップしたときに、許可がある場合にのみ使われます。写真のコピーはスマートフォン内の本アプリ専用フォルダーに保存され、どこにもアップロードされず、当方にも送信されません。</p>
+
+    <h2>端末に保存される情報</h2>
+    <p>次の情報は端末のストレージにのみ保存されます。</p><ul><li>栽培記録、日記、メモ、写真</li><li>ほしいものリストの植物</li><li>言語、テーマ、リマインダーの設定</li></ul><p>本アプリ内で記録を削除でき、本アプリを削除するとこれらの情報はすべて消去されます。スマートフォン自体のバックアップ（例：Google アカウントへの Android 自動バックアップ）が有効な場合、アカウントと設定に応じて Google または Apple が作成する端末のバックアップにこれらの情報が含まれることがあります。</p>
+
+    <h2>バックアップと復元</h2>
+    <p>設定の「バックアップ」は、栽培記録とほしいものリストを含むファイルをスマートフォン上に作成し、共有メニューを開きます。ファイルはあなたが選んだ場所（例：クラウドのフォルダーやメール）にのみ送られます。「復元」はあなたが選んだファイルだけを読み込みます。写真はバックアップに含まれません。これらのファイルは当方に送信されません。</p>
+
+    <h2>リマインダー通知</h2>
+    <p>通知を許可すると、植物の次の段階や収穫の時期が来たときに本アプリがリマインダーを予約します。通知は端末上で作成され、当方には通知サーバーがなく、通知トークンも送信されません。本アプリの設定またはスマートフォンの設定でオフにできます。</p>
+
+    <h2>種まきカレンダーと地域</h2>
+    <p>「今月まけるもの」などの提案のため、本アプリはスマートフォンの言語・地域設定とタイムゾーンから、おおよその気候帯を端末上で推定します。位置情報（GPS）にはアクセスせず、この情報はどこにも送信されません。</p>
+
+    <h2>植物のアニメーション</h2>
+    <p>植物の成長アニメーションは本アプリのパッケージには含まれず、当方のコンテンツサーバー（Cloudflare でホスト）にあり、必要なときにダウンロードされてスマートフォンにキャッシュされます。これらのリクエストにはあなたに関する情報は含まれません。ファイルの配信に必要な IP アドレスなどの一般的な技術情報は Cloudflare が処理します。</p>
+
+    <h2>共有</h2>
+    <p>「共有」をタップすると、植物の短い紹介文が共有メニューで選んだアプリにのみ渡されます。当方には送信されません。</p>
+
+    <h2>収集しない情報</h2>
+    <p>本アプリはアカウントの作成を求めません。位置情報（GPS）、連絡先、マイクにはアクセスしません。当方独自の分析・追跡システムはありません。</p>
+
+    <h2>広告（Google AdMob）</h2>
+    <p>本アプリは無料で、Google の広告サービス AdMob を通じて広告を表示することがあります。広告の表示と測定のため、Google は次の情報を収集・処理する場合があります。</p><ul><li>端末の広告 ID（Android 広告 ID、または許可した場合は iOS の IDFA）</li><li>IP アドレスとおおよその位置（IP から推定される国・都市レベル）</li><li>端末の機種、OS、言語などの技術情報</li><li>広告とのやり取り（表示とクリック）</li></ul><p>栽培記録、メモ、写真は Google と共有されません。広告データは Google が独自のポリシーに基づいて直接処理し、あなたを個人として特定する情報が当方に届くことはありません。詳しくは <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシー ポリシー</a>と<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>をご覧ください。</p>
+
+    <h2>同意とトラッキングの許可</h2>
+    <ul><li><strong>欧州経済領域、英国、スイス：</strong>法律で求められる場合、これらの地域の利用者には Google の同意ツールを通じてパーソナライズ広告の同意フォームが表示されます。同意しない場合は、パーソナライズされていない広告のみが表示されます。</li><li><strong>iOS：</strong>本アプリは広告 ID にアクセスするため、Apple の「App Tracking Transparency」の許可を求めます。拒否しても本アプリをすべて利用でき、表示される広告のパーソナライズが少なくなります。</li><li><strong>Android：</strong>スマートフォンの 設定 &gt; Google &gt; 広告（または プライバシー &gt; 広告）で広告 ID をリセットまたは削除できます。</li></ul>
+
+    <h2>目安としての情報</h2>
+    <p>段階ごとの期間、育て方、種まきカレンダーは一般的な目安であり、品種、気候、環境によって変わります。有毒植物に関する注意は医学的な助言ではありません。植物を食べる前に必ず確認し、中毒が疑われる場合は地域の救急サービスに連絡してください。</p>
+
+    <h2>子ども</h2>
+    <p>本アプリは一般の利用者向けであり、13歳未満の子どもを対象としていません。この年齢層の情報を故意に収集することはありません。</p>
+
+    <h2>あなたの権利</h2>
+    <p>適用される場合、個人情報保護法や EU 一般データ保護規則（GDPR）などのデータ保護法に基づく権利があります。当方は個人データを保管していないため、記録や本アプリを削除することで端末上の情報を消去できます。広告データに関する依頼は、Google のプライバシーツールを利用するか当方にご連絡ください。</p>
+
+    <h2>変更</h2>
+    <p>本ポリシーは随時更新されることがあります。最新版は常にこのページに掲載され、上記の日付が変わります。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>ご質問・ご依頼：<a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>開発者：XanApps（Gökhan Eksan）– <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

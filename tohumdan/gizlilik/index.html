@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gizlilik Politikası – Tohumdan</title>
+<meta name="description" content="Tohumdan uygulamasının gizlilik politikası / Privacy policy for the Tohumdan app by XanApps.">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/tohumdan/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/tohumdan/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/tohumdan/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/tohumdan/privacy-fr/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/tohumdan/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/tohumdan/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/tohumdan/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/tohumdan/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EEF3EC;
+    --panel: #ffffff;
+    --ink: #16211A;
+    --muted: #5F6E63;
+    --accent: #3F7A43;
+    --accent-soft: #9CC48A;
+    --rose: #5E8F5B;
+    --rule: #D6E0D4;
+    --glow-a: rgba(156,196,138,0.30);
+    --glow-b: rgba(205,222,200,0.7);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1B3128;
+      --panel: #22392F;
+      --ink: #f1f3f5;
+      --muted: #A3B3A6;
+      --accent: #B9D59E;
+      --accent-soft: #8FAE7C;
+      --rose: #C3DCAB;
+      --rule: #2F4A3D;
+      --glow-a: rgba(185,213,158,0.12);
+      --glow-b: rgba(20,40,30,0.8);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "DM Sans", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.1rem, 8vw, 2.8rem)/1.1 "DM Serif Display", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 400 1.05rem/1.4 "DM Serif Display", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 400 1.4rem/1.3 "DM Serif Display", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Gizlilik Politikası</p>
+    <h1>Tohumdan 🌱</h1>
+    <p class="tagline">Tohumdan hasada, bitkinin her aşaması</p>
+    <div class="meta">
+      <p class="date">Son güncelleme: 7 Aralık 2026</p>
+      <div class="langs">
+        <a class="switch" href="/tohumdan/gizlilik/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a>
+        <a class="switch" href="/tohumdan/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/tohumdan/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/tohumdan/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/tohumdan/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/tohumdan/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/tohumdan/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/tohumdan/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/tohumdan/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>Kısaca:</strong> Uygulama hesap istemez. Ekimlerin, notların, fotoğrafların ve ayarların yalnızca telefonunda durur; bize gönderilmez. Bitki animasyonları içerik sunucumuzdan indirilir. Uygulamadaki reklamları Google AdMob gösterir; Google bazı cihaz bilgilerini kendi politikasına göre reklam için işler.</p>
+    </div>
+
+    <p>Bu politika, XanApps (Gökhan Eksan) tarafından geliştirilen “Tohumdan” mobil uygulamasının (“Uygulama”) hangi bilgileri nasıl kullandığını açıklar.</p>
+
+    <h2>Girdiğin bilgiler</h2>
+    <p>Bir ekim başlattığında bitkiyi, ekime verdiğin adı, ekim tarihini ve başlangıç aşamasını; sonra da notlarını, sulama ve gübre kayıtlarını, onayladığın aşamaları ve hasat miktarını girersin. Bu bilgiler yalnızca takvimini ve günlüğünü göstermek için telefonunda kullanılır; bize ya da sunucularımıza gönderilmez.</p>
+
+    <h2>Fotoğraflar ve kamera</h2>
+    <p>Ekim günlüğüne kamerayla fotoğraf çekebilir ya da galeriden seçebilirsin. Kamera ve galeri yalnızca düğmeye dokunduğunda ve iznin olursa kullanılır. Seçtiğin fotoğrafın bir kopyası Uygulamanın telefondaki kendi klasörüne kaydedilir; hiçbir yere yüklenmez ve bize gönderilmez.</p>
+
+    <h2>Telefonunda saklanan bilgiler</h2>
+    <p>Aşağıdakiler yalnızca cihazının depolama alanında tutulur:</p><ul><li>Ekimlerin, günlük kayıtların, notların ve fotoğrafların</li><li>İstek listendeki bitkiler</li><li>Dil, tema ve hatırlatma ayarların</li></ul><p>Kayıtları Uygulama içinde silebilirsin; Uygulamayı silmek bu bilgilerin tümünü kaldırır. Telefonunun kendi yedekleme özelliği açıksa (ör. Android’in Google hesabına otomatik yedeklemesi) bu bilgiler, hesabına ve ayarlarına göre Google ya da Apple tarafından alınan cihaz yedeğine dahil olabilir.</p>
+
+    <h2>Yedekleme ve geri yükleme</h2>
+    <p>Ayarlar’daki “Yedekle” ekimlerini ve istek listeni içeren bir dosyayı telefonunda oluşturur ve paylaşım menüsünü açar; dosya yalnızca senin seçtiğin yere (ör. bir bulut klasörü ya da e-posta) gider. “Geri yükle” yalnızca senin seçtiğin dosyayı okur. Fotoğraflar yedek dosyasına dahil değildir. Bu dosyalar bize gönderilmez.</p>
+
+    <h2>Hatırlatma bildirimleri</h2>
+    <p>Bildirimlere izin verirsen, Uygulama bir bitkinin yeni aşamasının ya da hasadının zamanı geldiğinde hatırlatma kurar. Bu bildirimler telefonunda oluşturulur; bildirim sunucumuz yoktur ve bize bildirim anahtarı gönderilmez. Bildirimleri Uygulamanın Ayarlar ekranından ya da telefonunun ayarlarından kapatabilirsin.</p>
+
+    <h2>Ekim takvimi ve bölge</h2>
+    <p>“Bu ay ekebileceklerin” gibi öneriler için Uygulama, telefonunun dil/bölge ayarını ve saat dilimini telefonun üzerinde kullanarak kabaca bir iklim kuşağı tahmin eder. Konumuna (GPS) erişilmez ve bu bilgi hiçbir yere gönderilmez.</p>
+
+    <h2>Bitki animasyonları</h2>
+    <p>Bitkilerin büyüme animasyonları Uygulama paketinde değil, içerik sunucumuzda durur (Cloudflare üzerinde barındırılır) ve gerektiğinde indirilip telefonunda önbelleğe alınır. Bu isteklerde senin hakkında bir bilgi gönderilmez; dosyaları ulaştırmak için gereken IP adresi gibi standart teknik bilgiler Cloudflare tarafından işlenir.</p>
+
+    <h2>Paylaşma</h2>
+    <p>“Paylaş”a dokunduğunda bitkinin kısa tanıtım metni yalnızca paylaşım menüsünde seçtiğin uygulamaya aktarılır. Bize gönderilmez.</p>
+
+    <h2>Toplamadığımız bilgiler</h2>
+    <p>Uygulama hesap oluşturmanı istemez. Konumuna (GPS), rehberine ya da mikrofonuna erişmez. Kendimize ait bir analiz ya da izleme sistemimiz yoktur.</p>
+
+    <h2>Reklamlar (Google AdMob)</h2>
+    <p>Uygulama ücretsizdir ve Google’ın reklam hizmeti AdMob aracılığıyla reklam gösterebilir. Reklamları göstermek ve ölçmek için Google şunları toplayıp işleyebilir:</p><ul><li>Cihazının reklam kimliği (Android Reklam Kimliği ya da izin verirsen iOS IDFA)</li><li>IP adresi ve yaklaşık konum (IP adresinden çıkarılan ülke/şehir düzeyinde)</li><li>Cihaz modeli, işletim sistemi ve dil gibi teknik bilgiler</li><li>Reklamlarla etkileşimlerin (gösterim ve tıklamalar)</li></ul><p>Ekimlerin, notların ve fotoğrafların Google ile paylaşılmaz. Reklam verileri doğrudan Google tarafından Google’ın kendi politikalarına göre işlenir; seni kişisel olarak tanımlayan bir bilgi bize ulaşmaz. Ayrıntılar için <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites?hl=tr" target="_blank" rel="noopener">Google’ın, hizmetlerini kullanan site ve uygulamalardaki bilgileri nasıl kullandığı</a> sayfalarına bakabilirsin.</p>
+
+    <h2>Onay ve izleme izni</h2>
+    <ul><li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> Bu bölgelerde, yasaların gerektirdiği durumlarda kişiselleştirilmiş reklamlar için Google’ın onay aracıyla bir onay formu gösterilir. Onay vermezsen yalnızca kişiselleştirilmemiş reklamlar gösterilir.</li><li><strong>iOS:</strong> Uygulama, reklam kimliğine erişmek için Apple’ın “Uygulama İzleme Şeffaflığı” iznini ister. Reddetsen de Uygulamayı tamamen kullanabilirsin; daha az kişiselleştirilmiş reklamlar görürsün.</li><li><strong>Android:</strong> Reklam kimliğini telefonunun Ayarlar &gt; Google &gt; Reklamlar (ya da Gizlilik &gt; Reklamlar) bölümünden sıfırlayabilir ya da silebilirsin.</li></ul>
+
+    <h2>Bilgiler rehber niteliğindedir</h2>
+    <p>Aşama süreleri, bakım ve ekim takvimi bilgileri genel rehber niteliğindedir; çeşide, iklime ve koşullara göre değişir. Zehirli bitkilerle ilgili uyarılar tıbbi tavsiye değildir; bir bitkiyi yemeden önce emin ol, zehirlenme şüphesinde yerel acil servise başvur.</p>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama genel kitleye yöneliktir ve 13 yaşından küçük çocuklara yönelik değildir. Bu yaş grubundan bilerek bilgi toplamayız.</p>
+
+    <h2>Hakların</h2>
+    <p>Geçerli olduğu yerlerde KVKK ve AB Genel Veri Koruma Tüzüğü (GDPR) gibi veri koruma yasalarından doğan hakların vardır. Kişisel verilerini biz saklamadığımız için telefonundaki bilgileri kayıtlarını ya da Uygulamayı silerek kaldırabilirsin. Reklam verileriyle ilgili talepler için Google’ın gizlilik araçlarını kullanabilir ya da bize yazabilirsin.</p>
+
+    <h2>Değişiklikler</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayımlanır ve yukarıdaki tarih değişir.</p>
+
+    <h2>İletişim</h2>
+    <p>Soru ve talepler için: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Geliştirici: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

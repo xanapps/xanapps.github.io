@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Politique de confidentialité – Tohumdan</title>
+<meta name="description" content="Tohumdan uygulamasının gizlilik politikası / Privacy policy for the Tohumdan app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/tohumdan/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/tohumdan/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/tohumdan/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/tohumdan/privacy-pt/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/tohumdan/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/tohumdan/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/tohumdan/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/tohumdan/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EEF3EC;
+    --panel: #ffffff;
+    --ink: #16211A;
+    --muted: #5F6E63;
+    --accent: #3F7A43;
+    --accent-soft: #9CC48A;
+    --rose: #5E8F5B;
+    --rule: #D6E0D4;
+    --glow-a: rgba(156,196,138,0.30);
+    --glow-b: rgba(205,222,200,0.7);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1B3128;
+      --panel: #22392F;
+      --ink: #f1f3f5;
+      --muted: #A3B3A6;
+      --accent: #B9D59E;
+      --accent-soft: #8FAE7C;
+      --rose: #C3DCAB;
+      --rule: #2F4A3D;
+      --glow-a: rgba(185,213,158,0.12);
+      --glow-b: rgba(20,40,30,0.8);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "DM Sans", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.1rem, 8vw, 2.8rem)/1.1 "DM Serif Display", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 400 1.05rem/1.4 "DM Serif Display", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 400 1.4rem/1.3 "DM Serif Display", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Politique de confidentialité</p>
+    <h1>Tohumdan 🌱</h1>
+    <p class="tagline">De la graine à la récolte, chaque stade de la plante</p>
+    <div class="meta">
+      <p class="date">Dernière mise à jour : 7 décembre 2026</p>
+      <div class="langs">
+        <a class="switch" href="/tohumdan/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/tohumdan/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/tohumdan/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/tohumdan/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/tohumdan/privacy-fr/" hreflang="fr" lang="fr" aria-current="page">Français</a>
+        <a class="switch" href="/tohumdan/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/tohumdan/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/tohumdan/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/tohumdan/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>En bref :</strong> L’application ne demande pas de compte. Tes cultures, notes, photos et réglages restent uniquement sur ton téléphone et ne nous sont pas envoyés. Les animations des plantes sont téléchargées depuis notre serveur de contenu. Les publicités de l’application sont affichées par Google AdMob ; Google traite certaines informations de l’appareil à des fins publicitaires selon sa propre politique.</p>
+    </div>
+
+    <p>Cette politique explique quelles informations l’application mobile « Tohumdan » (l’« Application »), développée par XanApps (Gökhan Eksan), utilise et comment.</p>
+
+    <h2>Informations que tu saisis</h2>
+    <p>Quand tu commences une culture, tu indiques la plante, un nom, la date de semis et le stade de départ ; ensuite tu ajoutes des notes, des arrosages et apports d’engrais, les stades que tu confirmes et la quantité récoltée. Ces informations servent uniquement sur ton téléphone à afficher ton calendrier et ton journal ; elles ne nous sont pas envoyées ni à aucun de nos serveurs.</p>
+
+    <h2>Photos et appareil photo</h2>
+    <p>Tu peux prendre une photo avec l’appareil photo ou en choisir une dans ta galerie pour le journal d’une culture. L’appareil photo et la galerie ne sont utilisés que lorsque tu touches le bouton, et seulement avec ton autorisation. Une copie de la photo est enregistrée dans le dossier propre à l’Application sur ton téléphone ; elle n’est envoyée nulle part ni à nous.</p>
+
+    <h2>Informations stockées sur ton appareil</h2>
+    <p>Les éléments suivants sont stockés uniquement sur ton appareil :</p><ul><li>Tes cultures, entrées de journal, notes et photos</li><li>Les plantes de ta liste d’envies</li><li>Tes réglages de langue, de thème et de rappels</li></ul><p>Tu peux supprimer des entrées dans l’Application ; supprimer l’Application efface toutes ces informations. Si la sauvegarde propre à ton téléphone est activée (par exemple la sauvegarde automatique d’Android sur ton compte Google), ces informations peuvent être incluses dans la sauvegarde de l’appareil faite par Google ou Apple selon ton compte et tes réglages.</p>
+
+    <h2>Sauvegarde et restauration</h2>
+    <p>« Sauvegarder » dans les Réglages crée sur ton téléphone un fichier contenant tes cultures et ta liste d’envies et ouvre le menu de partage ; le fichier va uniquement là où tu choisis (par exemple un dossier cloud ou un e-mail). « Restaurer » lit uniquement le fichier que tu choisis. Les photos ne sont pas incluses. Ces fichiers ne nous sont pas envoyés.</p>
+
+    <h2>Notifications de rappel</h2>
+    <p>Si tu autorises les notifications, l’Application programme un rappel quand le prochain stade ou la récolte d’une plante arrive. Ces notifications sont créées sur ton appareil ; nous n’avons pas de serveur de notifications et aucun jeton ne nous est envoyé. Tu peux les désactiver dans les Réglages de l’Application ou de ton téléphone.</p>
+
+    <h2>Calendrier de semis et région</h2>
+    <p>Pour des suggestions comme « À semer ce mois-ci », l’Application estime une zone climatique approximative à partir de la langue/région et du fuseau horaire de ton téléphone, sur le téléphone lui-même. Ta position (GPS) n’est pas consultée et cette information n’est envoyée nulle part.</p>
+
+    <h2>Animations des plantes</h2>
+    <p>Les animations de croissance ne sont pas dans le paquet de l’Application ; elles se trouvent sur notre serveur de contenu (hébergé chez Cloudflare), sont téléchargées au besoin et mises en cache sur ton téléphone. Ces requêtes ne contiennent aucune information sur toi ; les données techniques habituelles nécessaires pour livrer les fichiers, comme l’adresse IP, sont traitées par Cloudflare.</p>
+
+    <h2>Partage</h2>
+    <p>Quand tu touches « Partager », un court texte sur la plante est transmis uniquement à l’application que tu choisis dans le menu de partage. Il ne nous est pas envoyé.</p>
+
+    <h2>Informations que nous ne collectons pas</h2>
+    <p>L’Application ne te demande pas de créer un compte. Elle n’accède pas à ta position (GPS), à tes contacts ni au micro. Nous n’avons aucun système d’analyse ou de suivi propre.</p>
+
+    <h2>Publicités (Google AdMob)</h2>
+    <p>L’Application est gratuite et peut afficher des publicités via AdMob, le service publicitaire de Google. Pour afficher et mesurer les publicités, Google peut collecter et traiter :</p><ul><li>L’identifiant publicitaire de ton appareil (l’identifiant publicitaire Android, ou l’IDFA iOS si tu l’autorises)</li><li>L’adresse IP et la position approximative (au niveau pays/ville, déduite de l’IP)</li><li>Des informations techniques comme le modèle de l’appareil, le système d’exploitation et la langue</li><li>Tes interactions avec les publicités (impressions et clics)</li></ul><p>Tes cultures, notes et photos ne sont pas partagées avec Google. Les données publicitaires sont traitées directement par Google selon ses propres règles ; aucune information permettant de t’identifier personnellement ne nous parvient. Voir les <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Règles de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener">comment Google utilise les informations des sites ou applications qui utilisent ses services</a>.</p>
+
+    <h2>Consentement et autorisation de suivi</h2>
+    <ul><li><strong>Espace économique européen, Royaume-Uni et Suisse :</strong> lorsque la loi l’exige, les utilisateurs de ces régions voient un formulaire de consentement aux publicités personnalisées via l’outil de consentement de Google. Sans consentement, seules des publicités non personnalisées sont affichées.</li><li><strong>iOS :</strong> l’Application demande l’autorisation « Transparence du suivi des apps » d’Apple pour accéder à l’identifiant publicitaire. Tu peux utiliser pleinement l’Application même si tu refuses ; tu verras des publicités moins personnalisées.</li><li><strong>Android :</strong> tu peux réinitialiser ou supprimer ton identifiant publicitaire dans Paramètres &gt; Google &gt; Annonces (ou Confidentialité &gt; Annonces) de ton téléphone.</li></ul>
+
+    <h2>À titre indicatif</h2>
+    <p>Les durées des stades, les soins et les calendriers de semis sont indicatifs ; ils varient selon la variété, le climat et les conditions. Les avertissements sur les plantes toxiques ne sont pas des conseils médicaux ; sois sûr de toi avant de manger une plante et, en cas de suspicion d’intoxication, contacte les secours locaux.</p>
+
+    <h2>Enfants</h2>
+    <p>L’Application s’adresse au grand public et ne vise pas les enfants de moins de 13 ans. Nous ne collectons pas sciemment d’informations sur cette tranche d’âge.</p>
+
+    <h2>Tes droits</h2>
+    <p>Tu disposes de droits au titre des lois sur la protection des données comme le Règlement général sur la protection des données (RGPD) lorsqu’il s’applique. Comme nous ne stockons pas tes données personnelles, tu peux effacer les informations de ton appareil en supprimant tes entrées ou l’Application. Pour les demandes concernant les données publicitaires, utilise les outils de confidentialité de Google ou écris-nous.</p>
+
+    <h2>Modifications</h2>
+    <p>Nous pouvons mettre à jour cette politique de temps en temps. La version en vigueur est toujours publiée sur cette page et la date ci-dessus change.</p>
+
+    <h2>Contact</h2>
+    <p>Pour toute question ou demande : <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Développeur : XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

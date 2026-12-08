@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kebijakan Privasi – Tohumdan</title>
+<meta name="description" content="Tohumdan uygulamasının gizlilik politikası / Privacy policy for the Tohumdan app by XanApps.">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/tohumdan/privacy/">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/tohumdan/gizlilik/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/tohumdan/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/tohumdan/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/tohumdan/privacy-fr/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/tohumdan/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/tohumdan/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/tohumdan/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/tohumdan/privacy-ja/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/tohumdan/privacy-hi/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EEF3EC;
+    --panel: #ffffff;
+    --ink: #16211A;
+    --muted: #5F6E63;
+    --accent: #3F7A43;
+    --accent-soft: #9CC48A;
+    --rose: #5E8F5B;
+    --rule: #D6E0D4;
+    --glow-a: rgba(156,196,138,0.30);
+    --glow-b: rgba(205,222,200,0.7);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1B3128;
+      --panel: #22392F;
+      --ink: #f1f3f5;
+      --muted: #A3B3A6;
+      --accent: #B9D59E;
+      --accent-soft: #8FAE7C;
+      --rose: #C3DCAB;
+      --rule: #2F4A3D;
+      --glow-a: rgba(185,213,158,0.12);
+      --glow-b: rgba(20,40,30,0.8);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "DM Sans", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.1rem, 8vw, 2.8rem)/1.1 "DM Serif Display", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 400 1.05rem/1.4 "DM Serif Display", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 400 1.4rem/1.3 "DM Serif Display", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Kebijakan Privasi</p>
+    <h1>Tohumdan 🌱</h1>
+    <p class="tagline">Dari biji hingga panen, setiap tahap tanaman</p>
+    <div class="meta">
+      <p class="date">Terakhir diperbarui: 8 Desember 2026</p>
+      <div class="langs">
+        <a class="switch" href="/tohumdan/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/tohumdan/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/tohumdan/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/tohumdan/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/tohumdan/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/tohumdan/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/tohumdan/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/tohumdan/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/tohumdan/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+        <a class="switch" href="/tohumdan/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/tohumdan/privacy-id/" hreflang="id" lang="id" aria-current="page">Bahasa Indonesia</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>Singkatnya:</strong> Aplikasi tidak meminta akun. Tanaman, catatan, foto dan pengaturan Anda hanya tersimpan di ponsel Anda dan tidak dikirim kepada kami. Animasi tanaman diunduh dari server konten kami. Iklan di aplikasi ditampilkan oleh Google AdMob; Google memproses sebagian informasi perangkat untuk periklanan sesuai kebijakannya sendiri.</p>
+    </div>
+
+    <p>Kebijakan ini menjelaskan informasi apa yang digunakan aplikasi seluler “Tohumdan” (“Aplikasi”), yang dikembangkan oleh XanApps (Gökhan Eksan), dan bagaimana caranya.</p>
+
+    <h2>Informasi yang Anda masukkan</h2>
+    <p>Saat memulai penanaman, Anda memasukkan tanaman, nama untuknya, tanggal semai dan tahap awal; kemudian Anda menambahkan catatan, riwayat penyiraman dan pemupukan, tahap yang Anda konfirmasi dan jumlah panen. Informasi ini hanya digunakan di ponsel Anda untuk menampilkan kalender dan jurnal; informasi ini tidak dikirim kepada kami atau ke server mana pun milik kami.</p>
+
+    <h2>Foto dan kamera</h2>
+    <p>Anda dapat mengambil foto dengan kamera atau memilihnya dari galeri untuk jurnal tanaman. Kamera dan galeri hanya digunakan saat Anda mengetuk tombolnya, dan hanya dengan izin Anda. Salinan foto disimpan di folder Aplikasi sendiri di ponsel Anda; foto tidak diunggah ke mana pun atau dikirim kepada kami.</p>
+
+    <h2>Informasi yang disimpan di perangkat Anda</h2>
+    <p>Hal-hal berikut hanya disimpan di penyimpanan perangkat Anda:</p><ul><li>Tanaman, catatan jurnal, catatan dan foto Anda</li><li>Tanaman di daftar keinginan Anda</li><li>Pengaturan bahasa, tema dan pengingat Anda</li></ul><p>Anda dapat menghapus entri di dalam Aplikasi; menghapus Aplikasi akan menghapus semua informasi ini. Jika fitur cadangan bawaan ponsel Anda aktif (misalnya cadangan otomatis Android ke akun Google Anda), informasi ini dapat ikut tersimpan dalam cadangan perangkat, yang dibuat oleh Google atau Apple sesuai akun dan pengaturan Anda.</p>
+
+    <h2>Cadangkan dan pulihkan</h2>
+    <p>“Cadangkan” di Pengaturan membuat file berisi tanaman dan daftar keinginan Anda di ponsel lalu membuka menu bagikan; file hanya dikirim ke tempat yang Anda pilih (misalnya folder awan atau email). “Pulihkan” hanya membaca file yang Anda pilih. Foto tidak termasuk dalam file cadangan. File-file ini tidak dikirim kepada kami.</p>
+
+    <h2>Notifikasi pengingat</h2>
+    <p>Jika Anda mengizinkan notifikasi, Aplikasi menjadwalkan pengingat saat tahap berikutnya atau panen suatu tanaman tiba. Notifikasi ini dibuat di perangkat Anda; kami tidak memiliki server notifikasi dan tidak ada token notifikasi yang dikirim kepada kami. Anda dapat menonaktifkannya di Pengaturan Aplikasi atau di pengaturan ponsel.</p>
+
+    <h2>Kalender tanam dan wilayah</h2>
+    <p>Untuk saran seperti “Tanam bulan ini”, Aplikasi memperkirakan zona iklim secara kasar dari pengaturan bahasa/wilayah dan zona waktu ponsel Anda, di ponsel itu sendiri. Lokasi Anda (GPS) tidak diakses dan informasi ini tidak dikirim ke mana pun.</p>
+
+    <h2>Animasi tanaman</h2>
+    <p>Animasi pertumbuhan tanaman tidak berada di dalam paket Aplikasi; animasi tersimpan di server konten kami (di-host di Cloudflare), diunduh saat diperlukan dan disimpan sementara di ponsel Anda. Permintaan ini tidak membawa informasi tentang Anda; data teknis standar yang diperlukan untuk mengirim file, seperti alamat IP, diproses oleh Cloudflare.</p>
+
+    <h2>Berbagi</h2>
+    <p>Saat Anda mengetuk “Bagikan”, teks singkat tentang tanaman hanya diteruskan ke aplikasi yang Anda pilih di menu bagikan. Teks itu tidak dikirim kepada kami.</p>
+
+    <h2>Informasi yang tidak kami kumpulkan</h2>
+    <p>Aplikasi tidak meminta Anda membuat akun. Aplikasi tidak mengakses lokasi (GPS), kontak atau mikrofon Anda. Kami tidak memiliki sistem analitik atau pelacakan sendiri.</p>
+
+    <h2>Iklan (Google AdMob)</h2>
+    <p>Aplikasi ini gratis dan dapat menampilkan iklan melalui layanan periklanan Google, AdMob. Untuk menampilkan dan mengukur iklan, Google dapat mengumpulkan dan memproses:</p><ul><li>ID iklan perangkat Anda (ID Iklan Android, atau IDFA iOS jika Anda mengizinkannya)</li><li>Alamat IP dan perkiraan lokasi (tingkat negara/kota, berdasarkan alamat IP)</li><li>Informasi teknis seperti model perangkat, sistem operasi dan bahasa</li><li>Interaksi Anda dengan iklan (tayangan dan klik)</li></ul><p>Tanaman, catatan dan foto Anda tidak dibagikan kepada Google. Data iklan diproses langsung oleh Google sesuai kebijakan Google sendiri; tidak ada informasi yang mengidentifikasi Anda secara pribadi yang sampai kepada kami. Untuk detailnya, lihat <a href="https://policies.google.com/privacy?hl=id" target="_blank" rel="noopener">Kebijakan Privasi Google</a> dan <a href="https://policies.google.com/technologies/partner-sites?hl=id" target="_blank" rel="noopener">cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanannya</a>.</p>
+
+    <h2>Persetujuan dan izin pelacakan</h2>
+    <ul><li><strong>Wilayah Ekonomi Eropa, Inggris Raya dan Swiss:</strong> Jika diwajibkan oleh hukum, pengguna di wilayah ini akan melihat formulir persetujuan untuk iklan yang dipersonalisasi melalui alat persetujuan Google. Jika Anda tidak menyetujui, hanya iklan yang tidak dipersonalisasi yang ditampilkan.</li><li><strong>iOS:</strong> Aplikasi meminta izin “App Tracking Transparency” Apple untuk mengakses ID iklan. Anda tetap dapat menggunakan Aplikasi sepenuhnya meskipun menolak; Anda akan melihat iklan yang kurang dipersonalisasi.</li><li><strong>Android:</strong> Anda dapat mengatur ulang atau menghapus ID iklan di Setelan ponsel &gt; Google &gt; Iklan (atau Privasi &gt; Iklan).</li></ul>
+
+    <h2>Hanya sebagai panduan</h2>
+    <p>Durasi tahap, informasi perawatan dan kalender tanam adalah panduan umum; semuanya bervariasi menurut varietas, iklim dan kondisi. Peringatan tentang tanaman beracun bukan nasihat medis; pastikan sebelum memakan tanaman apa pun, dan hubungi layanan darurat setempat jika Anda mencurigai keracunan.</p>
+
+    <h2>Anak-anak</h2>
+    <p>Aplikasi ini ditujukan untuk khalayak umum dan tidak ditujukan untuk anak-anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan informasi dari kelompok usia ini.</p>
+
+    <h2>Hak Anda</h2>
+    <p>Anda memiliki hak berdasarkan undang-undang perlindungan data, seperti Undang-Undang Pelindungan Data Pribadi (UU PDP) Indonesia atau Peraturan Perlindungan Data Umum Uni Eropa (GDPR) jika berlaku. Karena kami tidak menyimpan data pribadi Anda, Anda dapat menghapus informasi di perangkat dengan menghapus entri atau Aplikasi. Untuk permintaan terkait data iklan, Anda dapat menggunakan alat privasi Google atau menghubungi kami.</p>
+
+    <h2>Perubahan</h2>
+    <p>Kami dapat memperbarui kebijakan ini dari waktu ke waktu. Versi terbaru selalu diterbitkan di halaman ini dan tanggal di atas akan berubah.</p>
+
+    <h2>Kontak</h2>
+    <p>Untuk pertanyaan dan permintaan: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Pengembang: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

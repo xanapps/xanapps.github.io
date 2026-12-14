@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidade – Denizden</title>
+<meta name="description" content="Denizden uygulamasının gizlilik politikası / Privacy policy for the Denizden app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/denizden/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/denizden/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/denizden/privacy-es/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/denizden/privacy-fr/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/denizden/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/denizden/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/denizden/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/denizden/privacy-ja/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/denizden/privacy-hi/">
+<link rel="alternate" hreflang="id" href="https://xanapps.com/denizden/privacy-id/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EAF2F6;
+    --panel: #ffffff;
+    --ink: #0F2230;
+    --muted: #566B78;
+    --accent: #0F6C93;
+    --accent-soft: #7DBAD3;
+    --rose: #2F7F9E;
+    --rule: #CFDFE7;
+    --glow-a: rgba(125,186,211,0.30);
+    --glow-b: rgba(196,219,231,0.7);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0A2238;
+      --panel: #12304A;
+      --ink: #f1f3f5;
+      --muted: #9DB4C2;
+      --accent: #8FD0EA;
+      --accent-soft: #5C9DB9;
+      --rose: #A9DCEF;
+      --rule: #234660;
+      --glow-a: rgba(143,208,234,0.12);
+      --glow-b: rgba(5,20,34,0.8);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "DM Sans", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.1rem, 8vw, 2.8rem)/1.1 "DM Serif Display", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 400 1.05rem/1.4 "DM Serif Display", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 400 1.4rem/1.3 "DM Serif Display", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Política de privacidade</p>
+    <h1>Denizden 🎣</h1>
+    <p class="tagline">Cada captura do mar, no seu próprio diário</p>
+    <div class="meta">
+      <p class="date">Última atualização: 14 de dezembro de 2026</p>
+      <div class="langs">
+        <a class="switch" href="/denizden/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/denizden/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/denizden/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/denizden/privacy-pt/" hreflang="pt" lang="pt" aria-current="page">Português</a>
+        <a class="switch" href="/denizden/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/denizden/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/denizden/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/denizden/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/denizden/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+        <a class="switch" href="/denizden/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/denizden/privacy-id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>Em resumo:</strong> O app não pede conta. Suas capturas, pontos de pesca, fotos e ajustes ficam somente no seu telefone e não são enviados para nós. As animações das espécies são baixadas do nosso servidor de conteúdo e o mapa, do OpenFreeMap. Os anúncios do app são exibidos pelo Google AdMob; o Google trata algumas informações do dispositivo para publicidade conforme a própria política.</p>
+    </div>
+
+    <p>Esta política explica quais informações o app móvel “Denizden” (o “App”), desenvolvido pela XanApps (Gökhan Eksan), usa e como.</p>
+
+    <h2>Informações que você insere</h2>
+    <p>Ao registrar uma captura, você insere a espécie, a data, a quantidade, o comprimento e o peso, se ficou com ela ou a soltou e, se quiser, o nome do lugar, o ponto no mapa, o método, a isca, o tempo e o estado do mar e uma nota. Essas informações são usadas somente no seu telefone para mostrar seu diário de pesca e suas estatísticas; não são enviadas para nós nem para nenhum servidor nosso.</p>
+
+    <h2>Fotos e câmera</h2>
+    <p>Você pode tirar uma foto com a câmera ou escolher uma da galeria para uma captura. A câmera e a galeria são usadas somente quando você toca no botão e somente com sua permissão. Uma cópia da foto é salva na pasta própria do App no seu telefone; ela não é enviada a lugar nenhum nem para nós.</p>
+
+    <h2>Informações guardadas no seu dispositivo</h2>
+    <p>O seguinte fica guardado só no armazenamento do seu dispositivo:</p><ul><li>Suas capturas, notas e fotos</li><li>Seus pontos de pesca e espécies favoritas</li><li>Seus ajustes de idioma, tema, unidades, região de pesca e notificações</li></ul><p>Você pode apagar registros dentro do App; apagar o App remove todas essas informações. Se o backup do próprio telefone estiver ativado (por exemplo, o backup automático do Android na sua conta Google), essas informações podem entrar no backup do dispositivo feito pelo Google ou pela Apple conforme sua conta e configurações.</p>
+
+    <h2>Backup e restauração</h2>
+    <p>“Fazer backup” em Ajustes cria no seu telefone um arquivo com suas capturas, os pontos que você salvou no mapa e seus favoritos, e abre o menu de compartilhamento; o arquivo vai somente para onde você escolher (por exemplo, uma pasta na nuvem ou um e-mail). O arquivo inclui a localização dos seus pontos de pesca; preste atenção em com quem você o compartilha. “Restaurar backup” lê somente o arquivo que você escolher. As fotos não são incluídas no arquivo de backup. Esses arquivos não são enviados para nós.</p>
+
+    <h2>Avisos de temporada</h2>
+    <p>Se você ativar “Avisos de temporada” e permitir notificações, o App agenda um lembrete para quando começar a temporada das suas espécies favoritas. Essas notificações são criadas no seu dispositivo; não temos servidor de notificações e nenhum token é enviado para nós. Você pode desativá-las nos Ajustes do App ou nas configurações do telefone.</p>
+
+    <h2>Localização, mapa e região de pesca</h2>
+    <p>Sua localização é lida somente quando você toca no botão de localização, com sua permissão e com o App aberto; nunca em segundo plano. Os pontos que você escolhe no mapa ou obtém da sua localização ficam salvos somente no seu telefone e não são enviados para nós.</p>
+    <p>As imagens do mapa são baixadas do serviço OpenFreeMap. Quando você abre o mapa, o OpenFreeMap recebe os dados técnicos necessários para entregar as imagens, como seu endereço IP e a área do mapa que você está vendo; suas capturas não são enviadas. A região de pesca usada para mostrar a temporada das espécies é estimada no próprio telefone a partir do país configurado nele, ou escolhida por você em Ajustes.</p>
+
+    <h2>Animações das espécies</h2>
+    <p>As animações das espécies nadando não ficam dentro do pacote do App; ficam no nosso servidor de conteúdo (hospedado na Cloudflare) e são baixadas quando necessário e guardadas em cache no seu telefone. Essas solicitações não levam informações sobre você; dados técnicos comuns necessários para entregar os arquivos, como o endereço IP, são tratados pela Cloudflare.</p>
+
+    <h2>Atualizações do app</h2>
+    <p>O App baixa correções que não exigem uma nova versão pelo serviço de atualizações da Expo (EAS Update). Para isso, são enviadas à Expo informações técnicas como um identificador de instalação aleatório, a plataforma e a versão do app; elas são usadas apenas para entregar a atualização certa e não são associadas a você. O App também baixa um pequeno arquivo de xanapps.com para ler sua configuração de anúncios; nenhuma informação sobre você é enviada nessa solicitação.</p>
+
+    <h2>Compartilhamento</h2>
+    <p>Quando você toca em “Compartilhar”, um texto curto sobre a espécie, ou um resumo ou cartão com a imagem da sua captura, é passado somente para o app que você escolher no menu de compartilhamento. Não é enviado para nós.</p>
+
+    <h2>Informações que não coletamos</h2>
+    <p>O App não pede que você crie uma conta. Não acessa seus contatos nem o microfone e não acompanha sua localização em segundo plano. Não temos nenhum sistema próprio de análise ou rastreamento.</p>
+
+    <h2>Anúncios (Google AdMob)</h2>
+    <p>O App é gratuito e pode exibir anúncios pelo AdMob, o serviço de publicidade do Google. Para exibir e medir anúncios, o Google pode coletar e tratar:</p><ul><li>O ID de publicidade do seu dispositivo (o ID de publicidade do Android, ou o IDFA do iOS se você permitir)</li><li>Endereço IP e localização aproximada (em nível de país/cidade, derivada do IP)</li><li>Informações técnicas como modelo do dispositivo, sistema operacional e idioma</li><li>Suas interações com anúncios (impressões e cliques)</li></ul><p>O App não repassa ao Google suas capturas, pontos de pesca, localização GPS, notas nem fotos. Os dados de anúncios são tratados diretamente pelo Google conforme as próprias políticas; nenhuma informação que identifique você pessoalmente chega até nós. Veja a <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener">como o Google usa informações de sites ou apps que usam seus serviços</a>.</p>
+
+    <h2>Consentimento e permissão de rastreamento</h2>
+    <ul><li><strong>Espaço Econômico Europeu, Reino Unido e Suíça:</strong> Quando a lei exige, os usuários dessas regiões veem um formulário de consentimento para anúncios personalizados pela ferramenta de consentimento do Google. Se você não consentir, só anúncios não personalizados são exibidos. Você pode mudar sua escolha depois na linha “Opções de privacidade de anúncios” nos Ajustes do App.</li><li><strong>iOS:</strong> O App pede a permissão de “Transparência de Rastreamento de Apps” da Apple para acessar o ID de publicidade. Você pode usar o App por completo mesmo se recusar; verá anúncios menos personalizados.</li><li><strong>Android:</strong> Você pode redefinir ou excluir seu ID de publicidade em Configurações &gt; Google &gt; Anúncios (ou Privacidade &gt; Anúncios) do telefone.</li></ul>
+
+    <h2>Apenas orientação</h2>
+    <p>As informações das espécies, as temporadas, os tamanhos e as estimativas de peso são orientações gerais; variam conforme a região e as condições. Para períodos de defeso, tamanhos mínimos e licenças, consulte as regras oficiais do lugar onde você está. O mapa não serve para navegação. Os avisos sobre espécies venenosas não são conselho médico; em caso de ferimento ou suspeita de intoxicação, procure o serviço de emergência local.</p>
+
+    <h2>Crianças</h2>
+    <p>O App é destinado ao público geral e não a crianças menores de 13 anos. Não coletamos intencionalmente informações dessa faixa etária.</p>
+
+    <h2>Seus direitos</h2>
+    <p>Você tem direitos garantidos por leis de proteção de dados, como a LGPD e o Regulamento Geral de Proteção de Dados da UE (RGPD), quando aplicáveis. Como não guardamos seus dados pessoais, você pode remover as informações do seu dispositivo apagando seus registros ou o App. Para solicitações sobre dados de anúncios, use as ferramentas de privacidade do Google ou fale conosco.</p>
+
+    <h2>Alterações</h2>
+    <p>Podemos atualizar esta política de tempos em tempos. A versão atual é sempre publicada nesta página e a data acima muda.</p>
+
+    <h2>Contato</h2>
+    <p>Para dúvidas e solicitações: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Desenvolvedor: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

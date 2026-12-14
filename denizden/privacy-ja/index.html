@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>プライバシーポリシー – Denizden</title>
+<meta name="description" content="Denizden uygulamasının gizlilik politikası / Privacy policy for the Denizden app by XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/denizden/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/denizden/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/denizden/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/denizden/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/denizden/privacy-fr/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/denizden/privacy-de/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/denizden/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/denizden/privacy-ko/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/denizden/privacy-hi/">
+<link rel="alternate" hreflang="id" href="https://xanapps.com/denizden/privacy-id/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EAF2F6;
+    --panel: #ffffff;
+    --ink: #0F2230;
+    --muted: #566B78;
+    --accent: #0F6C93;
+    --accent-soft: #7DBAD3;
+    --rose: #2F7F9E;
+    --rule: #CFDFE7;
+    --glow-a: rgba(125,186,211,0.30);
+    --glow-b: rgba(196,219,231,0.7);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0A2238;
+      --panel: #12304A;
+      --ink: #f1f3f5;
+      --muted: #9DB4C2;
+      --accent: #8FD0EA;
+      --accent-soft: #5C9DB9;
+      --rose: #A9DCEF;
+      --rule: #234660;
+      --glow-a: rgba(143,208,234,0.12);
+      --glow-b: rgba(5,20,34,0.8);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "DM Sans", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 400 clamp(2.1rem, 8vw, 2.8rem)/1.1 "DM Serif Display", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 400 1.05rem/1.4 "DM Serif Display", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 400 1.4rem/1.3 "DM Serif Display", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">プライバシーポリシー</p>
+    <h1>Denizden 🎣</h1>
+    <p class="tagline">海からの釣果を、自分だけの釣り日誌に</p>
+    <div class="meta">
+      <p class="date">最終更新日：2026年12月14日</p>
+      <div class="langs">
+        <a class="switch" href="/denizden/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/denizden/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/denizden/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/denizden/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/denizden/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/denizden/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/denizden/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/denizden/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/denizden/privacy-ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a>
+        <a class="switch" href="/denizden/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/denizden/privacy-id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>要約：</strong>本アプリはアカウントを必要としません。釣果、釣り場のポイント、写真、設定はスマートフォンにのみ保存され、当方に送信されることはありません。魚種のアニメーションは当方のコンテンツサーバーから、地図は OpenFreeMap からダウンロードされます。アプリ内の広告は Google AdMob が表示し、Google は独自のポリシーに基づいて広告のために一部の端末情報を処理します。</p>
+    </div>
+
+    <p>本ポリシーは、XanApps（Gökhan Eksan）が開発したモバイルアプリ「Denizden」（以下「本アプリ」）がどの情報をどのように使用するかを説明します。</p>
+
+    <h2>入力する情報</h2>
+    <p>釣果を記録するとき、魚種、日付、匹数、長さと重さ、持ち帰ったかリリースしたかを入力し、必要に応じて場所の名前、地図上のポイント、釣り方、エサ、天気と海の状態、メモを追加します。これらの情報は釣り日誌と統計を表示するためにスマートフォン上でのみ使用され、当方や当方のサーバーに送信されることはありません。</p>
+
+    <h2>写真とカメラ</h2>
+    <p>釣果の記録に、カメラで写真を撮ったりギャラリーから選んだりできます。カメラとギャラリーは、ボタンをタップしたときに、許可がある場合にのみ使用されます。写真のコピーはスマートフォン内の本アプリ専用フォルダーに保存され、どこにもアップロードされず、当方に送信されることもありません。</p>
+
+    <h2>端末に保存される情報</h2>
+    <p>次の情報は端末のストレージにのみ保存されます。</p><ul><li>釣果の記録、メモ、写真</li><li>釣り場のポイントとお気に入りの魚種</li><li>言語、テーマ、単位、釣りの地域、通知の設定</li></ul><p>本アプリ内で記録を削除でき、本アプリを削除するとこれらの情報はすべて消去されます。スマートフォン自体のバックアップ（例：Google アカウントへの Android 自動バックアップ）が有効な場合、アカウントと設定に応じて Google または Apple が作成する端末のバックアップにこれらの情報が含まれることがあります。</p>
+
+    <h2>バックアップと復元</h2>
+    <p>設定の「バックアップ」は、釣果、地図に保存したポイント、お気に入りを含むファイルをスマートフォンに作成し、共有メニューを開きます。ファイルはあなたが選んだ場所（例：クラウドフォルダーやメール）にのみ送られます。ファイルには釣り場の位置が含まれるため、共有する相手にご注意ください。「復元」はあなたが選んだファイルだけを読み込みます。写真はバックアップファイルに含まれません。これらのファイルが当方に送信されることはありません。</p>
+
+    <h2>旬の通知</h2>
+    <p>「旬の通知」をオンにして通知を許可すると、お気に入りの魚種が旬を迎えるときに本アプリがお知らせを予約します。通知は端末上で作成され、当方には通知サーバーがなく、通知トークンが送信されることもありません。本アプリの設定またはスマートフォンの設定でオフにできます。</p>
+
+    <h2>位置情報、地図、釣りの地域</h2>
+    <p>位置情報は、位置情報ボタンをタップしたときに、許可がある場合に、本アプリを開いている間だけ取得します。バックグラウンドで取得することはありません。地図で選んだポイントや現在地から保存したポイントはスマートフォンにのみ保存され、当方に送信されることはありません。</p>
+    <p>地図の画像は OpenFreeMap のサービスからダウンロードされます。地図を開くと、IP アドレスや表示している地図の範囲など、画像の配信に必要な技術情報が OpenFreeMap に送られますが、釣果は送られません。魚種の旬を表示するための釣りの地域は、スマートフォンの国の設定から端末上で推定されるか、設定であなたが選びます。</p>
+
+    <h2>魚種のアニメーション</h2>
+    <p>魚種が泳ぐアニメーションは本アプリのパッケージには含まれず、当方のコンテンツサーバー（Cloudflare でホスト）にあり、必要なときにダウンロードされてスマートフォンにキャッシュされます。これらのリクエストにはあなたに関する情報は含まれません。ファイルの配信に必要な IP アドレスなどの一般的な技術情報は Cloudflare が処理します。</p>
+
+    <h2>アプリのアップデート</h2>
+    <p>アプリは、新しいバージョンを必要としない修正をExpoのアップデートサービス（EAS Update）からダウンロードします。その際、ランダムなインストールID、プラットフォーム、アプリのバージョンなどの技術情報がExpoに送られますが、正しいアップデートを届けるためだけに使われ、あなたと結びつけられることはありません。また、広告の設定を確認するためにxanapps.comから小さなファイルをダウンロードしますが、このリクエストであなたに関する情報は送られません。</p>
+
+    <h2>共有</h2>
+    <p>「共有」をタップすると、魚種についての短い文章、または釣果の概要やカード画像が、共有メニューで選んだアプリにのみ渡されます。当方に送信されることはありません。</p>
+
+    <h2>収集しない情報</h2>
+    <p>本アプリはアカウントの作成を求めません。連絡先やマイクにはアクセスせず、バックグラウンドで位置情報を追跡しません。当方独自の分析・追跡システムはありません。</p>
+
+    <h2>広告（Google AdMob）</h2>
+    <p>本アプリは無料で、Google の広告サービス AdMob を通じて広告を表示することがあります。広告の表示と測定のため、Google は次の情報を収集・処理する場合があります。</p><ul><li>端末の広告 ID（Android 広告 ID、または許可した場合は iOS の IDFA）</li><li>IP アドレスとおおよその位置（IP から推定される国・都市レベル）</li><li>端末の機種、OS、言語などの技術情報</li><li>広告とのやり取り（表示とクリック）</li></ul><p>本アプリが釣果、釣り場のポイント、GPS の位置情報、メモ、写真を Google に渡すことはありません。広告データは Google が独自のポリシーに基づいて直接処理し、あなたを個人として特定する情報が当方に届くことはありません。詳しくは <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシー ポリシー</a>と<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>をご覧ください。</p>
+
+    <h2>同意とトラッキングの許可</h2>
+    <ul><li><strong>欧州経済領域、英国、スイス：</strong>法律で求められる場合、これらの地域の利用者には Google の同意ツールを通じてパーソナライズ広告の同意フォームが表示されます。同意しない場合は、パーソナライズされていない広告のみが表示されます。 あとからアプリの設定にある「広告のプライバシー設定」で選択を変更できます。</li><li><strong>iOS：</strong>本アプリは広告 ID にアクセスするため、Apple の「App Tracking Transparency」の許可を求めます。拒否しても本アプリをすべて利用でき、表示される広告のパーソナライズが少なくなります。</li><li><strong>Android：</strong>スマートフォンの 設定 &gt; Google &gt; 広告（または プライバシー &gt; 広告）で広告 ID をリセットまたは削除できます。</li></ul>
+
+    <h2>目安としての情報</h2>
+    <p>魚種の情報、旬、大きさ、推定重量は一般的な目安であり、地域や環境によって変わります。禁漁期間、サイズ制限、許可については、その土地の公式な規則を確認してください。地図は航海には適していません。毒のある魚種に関する注意は医学的な助言ではありません。けがをした場合や中毒が疑われる場合は、地域の救急サービスに連絡してください。</p>
+
+    <h2>子ども</h2>
+    <p>本アプリは一般の利用者向けであり、13歳未満の子どもを対象としていません。この年齢層の情報を故意に収集することはありません。</p>
+
+    <h2>あなたの権利</h2>
+    <p>適用される場合、個人情報保護法や EU 一般データ保護規則（GDPR）などのデータ保護法に基づく権利があります。当方は個人データを保管していないため、記録や本アプリを削除することで端末上の情報を消去できます。広告データに関する依頼は、Google のプライバシーツールを利用するか当方にご連絡ください。</p>
+
+    <h2>変更</h2>
+    <p>本ポリシーは随時更新されることがあります。最新版は常にこのページに掲載され、上記の日付が変わります。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>ご質問・ご依頼：<a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>開発者：XanApps（Gökhan Eksan）– <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </main>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

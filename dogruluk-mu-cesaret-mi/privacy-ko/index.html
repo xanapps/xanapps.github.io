@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 – 진실 혹은 도전?</title>
+<meta name="description" content="진실 혹은 도전? – 개인정보처리방침 (XanApps)">
+<link rel="canonical" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ko/">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-de/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ko/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-hi/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ja/">
+<link rel="alternate" hreflang="id" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-id/">
+<link rel="alternate" hreflang="ru" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ru/">
+<link rel="alternate" hreflang="nl" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-nl/">
+<link rel="alternate" hreflang="ar" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ar/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #150d24;
+    --panel: #1f1535;
+    --ink: #f3eefb;
+    --muted: #b7abcf;
+    --pink: #ec4899;
+    --violet: #8b5cf6;
+    --orange: #f97316;
+    --rule: #34284d;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #faf7ff;
+      --panel: #ffffff;
+      --ink: #221836;
+      --muted: #5f5378;
+      --rule: #e6def3;
+      color-scheme: light;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+  header { text-align: center; margin-bottom: 2rem; }
+  .bubble {
+    display: inline-block;
+    position: relative;
+    padding: 1.1rem 1.6rem 1rem;
+    border-radius: 1.4rem;
+    border: 3px solid transparent;
+    background:
+      linear-gradient(var(--panel), var(--panel)) padding-box,
+      linear-gradient(135deg, var(--violet), var(--pink) 55%, var(--orange)) border-box;
+  }
+  .bubble::after {
+    content: "";
+    position: absolute;
+    left: 22%;
+    bottom: -14px;
+    width: 22px; height: 22px;
+    background: var(--panel);
+    border-right: 3px solid var(--pink);
+    border-bottom: 3px solid var(--pink);
+    transform: rotate(45deg);
+  }
+  .bubble h1 {
+    margin: 0;
+    font: 800 clamp(1.5rem, 5vw, 2rem)/1.15 "Baloo 2", "Nunito", sans-serif;
+  }
+  .bubble p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
+
+  .lang {
+    display: inline-flex;
+    gap: .25rem;
+    margin-top: 1.75rem;
+    padding: .25rem;
+    border-radius: 999px;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+  }
+  .lang button {
+    font: 700 .9rem "Nunito", sans-serif;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    padding: .45rem 1.1rem;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    color: #fff;
+    background: linear-gradient(90deg, var(--violet), var(--pink));
+  }
+  .lang button:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+  article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .js article[hidden] { display: none; }
+  .date { color: var(--muted); font-size: .9rem; margin: 0 0 1.5rem; }
+  h2 {
+    font: 700 1.3rem/1.3 "Baloo 2", "Nunito", sans-serif;
+    margin: 2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-inline-start: 1.2rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--pink); text-underline-offset: 3px; }
+  .summary {
+    background: var(--panel);
+    border-inline-start: 4px solid var(--violet);
+    border-radius: .6rem;
+    padding: 1rem 1.2rem;
+    margin: 0 0 1rem;
+  }
+  .summary p { margin: 0; }
+  footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: .9rem; }
+
+  .switch { margin-top: 1.5rem; font-weight: 700; }
+  .switch a { text-decoration: none; padding: .45rem 1.1rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); display: inline-block; }
+  .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: 1.75rem; }
+  .langs a { font-size: .9rem; font-weight: 700; text-decoration: none; padding: .3rem .85rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); }
+  .langs a[aria-current] { color: #fff; border-color: transparent; background: linear-gradient(90deg, #7c3aed, #be185d); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="bubble">
+      <h1>진실 혹은 도전?</h1>
+      <p>개인정보처리방침</p>
+    </div>
+    <nav class="langs">
+      <a href="/dogruluk-mu-cesaret-mi/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy/" hreflang="en" lang="en">English</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-es/" hreflang="es" lang="es">Español</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ru/" hreflang="ru" lang="ru">Русский</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-nl/" hreflang="nl" lang="nl">Nederlands</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ar/" hreflang="ar" lang="ar">العربية</a>
+    </nav>
+  </header>
+
+  <article>
+    <p class="date">최종 업데이트: 2026년 12월 23일</p>
+
+    <div class="summary">
+      <p>요약: 이 앱은 계정을 요구하지 않으며, 이용자에 관한 정보를 수집하거나 개발자에게 전송하지 않습니다. 플레이어 이름과 설정은 휴대전화에만 저장됩니다. 앱의 광고는 Google AdMob이 제공하며, Google은 광고를 위해 일부 기기 정보를 자체 정책에 따라 처리합니다.</p>
+    </div>
+
+    <p>이 방침은 XanApps(Gökhan Eksan)가 개발한 모바일 앱 ‘진실 혹은 도전?’(터키어명 ‘Doğruluk mu Cesaret mi?’, 이하 ‘앱’)이 어떤 정보를 어떻게 사용하는지 설명합니다.</p>
+
+    <h2>기기에 저장되는 정보</h2>
+    <p>추가한 플레이어 이름, 플레이어별로 선택한 캐릭터와 성별, 직접 작성한 질문, 이미 나온 질문, 선택한 게임 모드와 설정은 기기에만 저장됩니다. 이 정보는 개발자나 다른 서버로 전송되지 않으며 앱을 삭제하면 함께 삭제됩니다.</p>
+    <p>이야기 게임에 입력한 문장은 저장되지 않습니다. ‘공유’를 누르고 앱을 선택한 경우에만 이야기가 휴대전화 밖으로 전달됩니다. 휴대전화를 이마에 대고 하는 게임은 기울임을 감지하기 위해 동작 센서를 사용하며, 이 정보는 기록되거나 전송되지 않습니다.</p>
+
+    <h2>수집하지 않는 정보</h2>
+    <p>앱은 계정 생성을 요구하지 않습니다. 이름, 이메일 주소, 전화번호, 위치, 연락처, 사진, 마이크 등 개인정보에 접근하거나 수집하지 않습니다. 자체 분석 또는 추적 시스템을 운영하지 않습니다.</p>
+
+    <h2>광고(Google AdMob)</h2>
+    <p>앱은 무료이며 Google의 광고 서비스인 AdMob을 통해 광고를 표시합니다. 광고를 게재하고 측정하기 위해 Google은 다음 정보를 수집하고 처리할 수 있습니다.</p>
+    <ul>
+      <li>기기의 광고 ID(Android 광고 ID 또는 허용한 경우 iOS IDFA)</li>
+      <li>IP 주소 및 대략적인 위치(IP 주소로 추정한 국가/도시 수준)</li>
+      <li>기기 모델, 운영체제, 언어 등의 기술 정보</li>
+      <li>광고와의 상호작용(노출 및 클릭)</li>
+    </ul>
+    <p>이 데이터는 Google이 자체 정책에 따라 직접 처리하며, 개발자는 이용자를 개인적으로 식별할 수 있는 정보를 받지 않습니다. 자세히 알아보기: <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방법</a>.</p>
+
+    <h2>동의 및 추적 권한</h2>
+    <ul>
+      <li><strong>유럽 경제 지역, 영국 및 스위스:</strong> 이 지역의 이용자에게는 Google의 동의 관리 도구를 통해 맞춤 광고 동의 양식이 표시됩니다. 동의하지 않으면 맞춤 설정되지 않은 광고만 표시됩니다.</li>
+      <li><strong>미국:</strong> 개인정보 보호법이 있는 주에서는 앱 설정의 개인정보 보호 옵션에서 맞춤 광고를 거부할 수 있습니다.</li>
+      <li><strong>iOS:</strong> 앱은 광고 ID에 접근하기 위해 Apple의 앱 추적 투명성 권한을 요청할 수 있습니다. 허용하지 않아도 앱의 모든 기능을 사용할 수 있으며, 맞춤화 정도가 낮은 광고가 표시될 뿐입니다.</li>
+      <li><strong>Android:</strong> 휴대전화의 설정 &gt; Google &gt; 광고(또는 개인정보 보호 &gt; 광고)에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+    </ul>
+
+    <h2>앱 업데이트</h2>
+    <p>앱은 Expo(650 Industries, Inc.) 서버에서 소규모 업데이트를 내려받을 수 있습니다. 이때 업데이트 제공을 위해 IP 주소, 플랫폼, 앱 버전 등의 기술 정보가 처리될 수 있습니다. 이 정보는 이용자를 식별하는 데 사용되지 않습니다.</p>
+
+    <h2>이용 연령</h2>
+    <p>앱에는 성인을 위한 질문과 도전이 포함될 수 있으며 만 18세 이상을 대상으로 합니다. 만 18세 미만을 대상으로 하지 않으며 이들의 정보를 고의로 수집하지 않습니다. 앱에 표시되는 광고는 콘텐츠 등급이 최대 ‘청소년(T)’으로 제한됩니다.</p>
+
+    <h2>이용자의 권리</h2>
+    <p>이용자는 대한민국 개인정보 보호법 등 거주 국가의 법률, 해당되는 경우 EU 일반 개인정보 보호법(GDPR), 튀르키예 개인정보 보호법(KVKK)에 따른 권리를 가집니다. 개발자는 이용자의 개인정보를 보관하지 않으므로 앱을 삭제하면 기기에 저장된 정보를 지울 수 있습니다. 광고 데이터 관련 요청은 Google의 개인정보 보호 도구를 이용하거나 개발자에게 문의해 주세요.</p>
+
+    <h2>변경 사항</h2>
+    <p>이 방침은 필요에 따라 업데이트될 수 있습니다. 최신 버전은 항상 이 페이지에 게시되며 위의 날짜도 함께 변경됩니다.</p>
+
+    <h2>문의</h2>
+    <p>문의 및 요청: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>개발자: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </article>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacybeleid – Waarheid of durf?</title>
+<meta name="description" content="Waarheid of durf? – Privacybeleid (XanApps)">
+<link rel="canonical" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-nl/">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-de/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ko/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-hi/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ja/">
+<link rel="alternate" hreflang="id" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-id/">
+<link rel="alternate" hreflang="ru" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ru/">
+<link rel="alternate" hreflang="nl" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-nl/">
+<link rel="alternate" hreflang="ar" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ar/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #150d24;
+    --panel: #1f1535;
+    --ink: #f3eefb;
+    --muted: #b7abcf;
+    --pink: #ec4899;
+    --violet: #8b5cf6;
+    --orange: #f97316;
+    --rule: #34284d;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #faf7ff;
+      --panel: #ffffff;
+      --ink: #221836;
+      --muted: #5f5378;
+      --rule: #e6def3;
+      color-scheme: light;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+  header { text-align: center; margin-bottom: 2rem; }
+  .bubble {
+    display: inline-block;
+    position: relative;
+    padding: 1.1rem 1.6rem 1rem;
+    border-radius: 1.4rem;
+    border: 3px solid transparent;
+    background:
+      linear-gradient(var(--panel), var(--panel)) padding-box,
+      linear-gradient(135deg, var(--violet), var(--pink) 55%, var(--orange)) border-box;
+  }
+  .bubble::after {
+    content: "";
+    position: absolute;
+    left: 22%;
+    bottom: -14px;
+    width: 22px; height: 22px;
+    background: var(--panel);
+    border-right: 3px solid var(--pink);
+    border-bottom: 3px solid var(--pink);
+    transform: rotate(45deg);
+  }
+  .bubble h1 {
+    margin: 0;
+    font: 800 clamp(1.5rem, 5vw, 2rem)/1.15 "Baloo 2", "Nunito", sans-serif;
+  }
+  .bubble p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
+
+  .lang {
+    display: inline-flex;
+    gap: .25rem;
+    margin-top: 1.75rem;
+    padding: .25rem;
+    border-radius: 999px;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+  }
+  .lang button {
+    font: 700 .9rem "Nunito", sans-serif;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    padding: .45rem 1.1rem;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    color: #fff;
+    background: linear-gradient(90deg, var(--violet), var(--pink));
+  }
+  .lang button:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+  article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .js article[hidden] { display: none; }
+  .date { color: var(--muted); font-size: .9rem; margin: 0 0 1.5rem; }
+  h2 {
+    font: 700 1.3rem/1.3 "Baloo 2", "Nunito", sans-serif;
+    margin: 2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-inline-start: 1.2rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--pink); text-underline-offset: 3px; }
+  .summary {
+    background: var(--panel);
+    border-inline-start: 4px solid var(--violet);
+    border-radius: .6rem;
+    padding: 1rem 1.2rem;
+    margin: 0 0 1rem;
+  }
+  .summary p { margin: 0; }
+  footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: .9rem; }
+
+  .switch { margin-top: 1.5rem; font-weight: 700; }
+  .switch a { text-decoration: none; padding: .45rem 1.1rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); display: inline-block; }
+  .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: 1.75rem; }
+  .langs a { font-size: .9rem; font-weight: 700; text-decoration: none; padding: .3rem .85rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); }
+  .langs a[aria-current] { color: #fff; border-color: transparent; background: linear-gradient(90deg, #7c3aed, #be185d); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="bubble">
+      <h1>Waarheid of durf?</h1>
+      <p>Privacybeleid</p>
+    </div>
+    <nav class="langs">
+      <a href="/dogruluk-mu-cesaret-mi/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy/" hreflang="en" lang="en">English</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-es/" hreflang="es" lang="es">Español</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ru/" hreflang="ru" lang="ru">Русский</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-nl/" hreflang="nl" lang="nl" aria-current="page">Nederlands</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ar/" hreflang="ar" lang="ar">العربية</a>
+    </nav>
+  </header>
+
+  <article>
+    <p class="date">Laatst bijgewerkt: 23 december 2026</p>
+
+    <div class="summary">
+      <p>In het kort: de app vraagt geen account, verzamelt geen gegevens over jou en stuurt ons niets. Spelersnamen en instellingen blijven op je telefoon. De advertenties komen van Google AdMob, en Google verwerkt daarvoor bepaalde apparaatgegevens volgens zijn eigen beleid.</p>
+    </div>
+
+    <p>Dit beleid legt uit welke gegevens de mobiele app ‘Waarheid of durf?’ (‘Doğruluk mu Cesaret mi?’ in het Turks; ‘de App’), ontwikkeld door XanApps (Gökhan Eksan), gebruikt en hoe.</p>
+
+    <h2>Gegevens op je apparaat</h2>
+    <p>De spelersnamen, het personage en geslacht dat je per speler kiest, je eigen vragen, de vragen die al geweest zijn, de spelmodus en je instellingen worden alleen op je apparaat bewaard. Ze worden niet naar ons of een andere server gestuurd en worden gewist als je de App verwijdert.</p>
+    <p>Zinnen die je in het verhalenspel typt, worden niet bewaard; het verhaal verlaat je telefoon alleen als je op ‘Delen’ tikt en een app kiest. Het spel met de telefoon op je voorhoofd gebruikt de bewegingssensor om te merken dat de telefoon kantelt; dit wordt niet opgenomen of verstuurd.</p>
+
+    <h2>Gegevens die we niet verzamelen</h2>
+    <p>De App vraagt je niet om een account te maken. De App heeft geen toegang tot persoonlijke gegevens zoals je naam, e-mailadres, telefoonnummer, locatie, contacten, foto’s of microfoon en verzamelt die niet. We hebben geen eigen analyse- of trackingsysteem.</p>
+
+    <h2>Advertenties (Google AdMob)</h2>
+    <p>De App is gratis en toont advertenties via AdMob, de advertentiedienst van Google. Om advertenties te tonen en te meten kan Google het volgende verzamelen en verwerken:</p>
+    <ul>
+      <li>De advertentie-ID van je apparaat (Android-advertentie-ID, of de iOS-IDFA als je dat toestaat)</li>
+      <li>IP-adres en geschatte locatie (land/stad, afgeleid van het IP-adres)</li>
+      <li>Technische gegevens zoals apparaatmodel, besturingssysteem en taal</li>
+      <li>Je interacties met advertenties (vertoningen en klikken)</li>
+    </ul>
+    <p>Deze gegevens worden rechtstreeks door Google verwerkt volgens het eigen beleid van Google; wij ontvangen geen gegevens die jou persoonlijk identificeren. Meer informatie: <a href="https://policies.google.com/privacy?hl=nl" target="_blank" rel="noopener">Privacybeleid van Google</a> en <a href="https://policies.google.com/technologies/partner-sites?hl=nl" target="_blank" rel="noopener">Hoe Google gegevens gebruikt van sites of apps die gebruikmaken van zijn services</a>.</p>
+
+    <h2>Toestemming en tracking</h2>
+    <ul>
+      <li><strong>Europese Economische Ruimte, Verenigd Koninkrijk en Zwitserland:</strong> Gebruikers in deze regio’s krijgen via de toestemmingstool van Google een formulier voor gepersonaliseerde advertenties te zien. Zonder jouw toestemming worden alleen niet-gepersonaliseerde advertenties getoond.</li>
+      <li><strong>Verenigde Staten:</strong> In staten met een privacywet kun je gepersonaliseerde advertenties weigeren via de privacyopties in de Instellingen van de App.</li>
+      <li><strong>iOS:</strong> De App kan Apples toestemming voor apptracking (App Tracking Transparency) vragen om de advertentie-ID te gebruiken. Zonder toestemming werkt de hele App gewoon; je ziet alleen minder gepersonaliseerde advertenties.</li>
+      <li><strong>Android:</strong> Je kunt je advertentie-ID resetten of verwijderen via Instellingen &gt; Google &gt; Advertenties (of Privacy &gt; Advertenties) op je telefoon.</li>
+    </ul>
+
+    <h2>App-updates</h2>
+    <p>De App kan kleine updates downloaden van de servers van Expo (650 Industries, Inc.). Daarbij kunnen technische gegevens zoals IP-adres, platform en appversie worden verwerkt. Die worden niet gebruikt om jou te identificeren.</p>
+
+    <h2>Leeftijdsgrens</h2>
+    <p>De App kan vragen en opdrachten voor volwassenen bevatten en is bedoeld voor gebruikers van 18 jaar en ouder. De App is niet gericht op personen onder de 18 en verzamelt niet bewust gegevens over hen. Advertenties in de App zijn beperkt tot maximaal de contentclassificatie ‘Tieners (T)’.</p>
+
+    <h2>Je rechten</h2>
+    <p>Je hebt rechten op grond van de Algemene verordening gegevensbescherming (AVG), waar van toepassing, de Turkse wet op gegevensbescherming (KVKK) en de wetten van je land. Omdat we geen persoonsgegevens van je bewaren, kun je de gegevens op je apparaat wissen door de App te verwijderen. Voor verzoeken over advertentiegegevens kun je de privacytools van Google gebruiken of contact met ons opnemen.</p>
+
+    <h2>Wijzigingen</h2>
+    <p>We kunnen dit beleid af en toe bijwerken. De actuele versie staat altijd op deze pagina en de datum bovenaan wordt aangepast.</p>
+
+    <h2>Contact</h2>
+    <p>Vragen of verzoeken: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Ontwikkelaar: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </article>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

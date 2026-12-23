@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Политика конфиденциальности – Правда или действие?</title>
+<meta name="description" content="Правда или действие? – Политика конфиденциальности (XanApps)">
+<link rel="canonical" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ru/">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-de/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ko/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-hi/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ja/">
+<link rel="alternate" hreflang="id" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-id/">
+<link rel="alternate" hreflang="ru" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ru/">
+<link rel="alternate" hreflang="nl" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-nl/">
+<link rel="alternate" hreflang="ar" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ar/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #150d24;
+    --panel: #1f1535;
+    --ink: #f3eefb;
+    --muted: #b7abcf;
+    --pink: #ec4899;
+    --violet: #8b5cf6;
+    --orange: #f97316;
+    --rule: #34284d;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #faf7ff;
+      --panel: #ffffff;
+      --ink: #221836;
+      --muted: #5f5378;
+      --rule: #e6def3;
+      color-scheme: light;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+  header { text-align: center; margin-bottom: 2rem; }
+  .bubble {
+    display: inline-block;
+    position: relative;
+    padding: 1.1rem 1.6rem 1rem;
+    border-radius: 1.4rem;
+    border: 3px solid transparent;
+    background:
+      linear-gradient(var(--panel), var(--panel)) padding-box,
+      linear-gradient(135deg, var(--violet), var(--pink) 55%, var(--orange)) border-box;
+  }
+  .bubble::after {
+    content: "";
+    position: absolute;
+    left: 22%;
+    bottom: -14px;
+    width: 22px; height: 22px;
+    background: var(--panel);
+    border-right: 3px solid var(--pink);
+    border-bottom: 3px solid var(--pink);
+    transform: rotate(45deg);
+  }
+  .bubble h1 {
+    margin: 0;
+    font: 800 clamp(1.5rem, 5vw, 2rem)/1.15 "Baloo 2", "Nunito", sans-serif;
+  }
+  .bubble p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
+
+  .lang {
+    display: inline-flex;
+    gap: .25rem;
+    margin-top: 1.75rem;
+    padding: .25rem;
+    border-radius: 999px;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+  }
+  .lang button {
+    font: 700 .9rem "Nunito", sans-serif;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    padding: .45rem 1.1rem;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    color: #fff;
+    background: linear-gradient(90deg, var(--violet), var(--pink));
+  }
+  .lang button:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+  article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .js article[hidden] { display: none; }
+  .date { color: var(--muted); font-size: .9rem; margin: 0 0 1.5rem; }
+  h2 {
+    font: 700 1.3rem/1.3 "Baloo 2", "Nunito", sans-serif;
+    margin: 2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-inline-start: 1.2rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--pink); text-underline-offset: 3px; }
+  .summary {
+    background: var(--panel);
+    border-inline-start: 4px solid var(--violet);
+    border-radius: .6rem;
+    padding: 1rem 1.2rem;
+    margin: 0 0 1rem;
+  }
+  .summary p { margin: 0; }
+  footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: .9rem; }
+
+  .switch { margin-top: 1.5rem; font-weight: 700; }
+  .switch a { text-decoration: none; padding: .45rem 1.1rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); display: inline-block; }
+  .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: 1.75rem; }
+  .langs a { font-size: .9rem; font-weight: 700; text-decoration: none; padding: .3rem .85rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); }
+  .langs a[aria-current] { color: #fff; border-color: transparent; background: linear-gradient(90deg, #7c3aed, #be185d); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="bubble">
+      <h1>Правда или действие?</h1>
+      <p>Политика конфиденциальности</p>
+    </div>
+    <nav class="langs">
+      <a href="/dogruluk-mu-cesaret-mi/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy/" hreflang="en" lang="en">English</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-es/" hreflang="es" lang="es">Español</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-nl/" hreflang="nl" lang="nl">Nederlands</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ar/" hreflang="ar" lang="ar">العربية</a>
+    </nav>
+  </header>
+
+  <article>
+    <p class="date">Последнее обновление: 23 декабря 2026 г.</p>
+
+    <div class="summary">
+      <p>Коротко: приложение не требует аккаунта, не собирает сведения о вас и не отправляет их нам. Имена игроков и настройки остаются в вашем телефоне. Рекламу в приложении показывает Google AdMob, и Google обрабатывает для этого некоторые данные об устройстве по своим правилам.</p>
+    </div>
+
+    <p>Эта политика объясняет, какие данные и как использует мобильное приложение «Правда или действие?» (по-турецки «Doğruluk mu Cesaret mi?»; далее «Приложение»), разработанное XanApps (Gökhan Eksan).</p>
+
+    <h2>Данные, которые хранятся на вашем устройстве</h2>
+    <p>Имена игроков, выбранные для них персонажи и пол, написанные вами вопросы, уже показанные вопросы, режим игры и настройки хранятся только на вашем устройстве. Они не отправляются ни нам, ни на другие серверы и удаляются вместе с Приложением.</p>
+    <p>Предложения, введённые в игре с историями, не сохраняются; история покидает телефон, только если вы нажмёте «Поделиться» и выберете приложение. Игра с телефоном на лбу использует датчик движения, чтобы определить наклон телефона; эти данные не записываются и никуда не отправляются.</p>
+
+    <h2>Данные, которые мы не собираем</h2>
+    <p>Приложение не просит создавать аккаунт. Оно не получает доступ к личным данным, таким как имя, адрес электронной почты, номер телефона, местоположение, контакты, фотографии или микрофон, и не собирает их. Собственных систем аналитики и отслеживания у нас нет.</p>
+
+    <h2>Реклама (Google AdMob)</h2>
+    <p>Приложение бесплатное и показывает рекламу через AdMob, рекламный сервис Google. Для показа и оценки рекламы Google может собирать и обрабатывать:</p>
+    <ul>
+      <li>рекламный идентификатор устройства (Android или IDFA в iOS, если вы разрешили доступ)</li>
+      <li>IP-адрес и приблизительное местоположение (страна или город, определённые по IP-адресу)</li>
+      <li>технические сведения: модель устройства, операционная система, язык</li>
+      <li>ваши взаимодействия с рекламой (показы и нажатия)</li>
+    </ul>
+    <p>Эти данные обрабатывает непосредственно Google по своим правилам; мы не получаем сведений, позволяющих установить вашу личность. Подробнее: <a href="https://policies.google.com/privacy?hl=ru" target="_blank" rel="noopener">Политика конфиденциальности Google</a> и <a href="https://policies.google.com/technologies/partner-sites?hl=ru" target="_blank" rel="noopener">Как Google использует информацию с сайтов и из приложений, где работают его сервисы</a>.</p>
+
+    <h2>Согласие и разрешение на отслеживание</h2>
+    <ul>
+      <li><strong>Европейская экономическая зона, Великобритания и Швейцария:</strong> пользователям в этих регионах показывается форма согласия на персонализированную рекламу через инструмент Google. Без вашего согласия показывается только неперсонализированная реклама.</li>
+      <li><strong>США:</strong> в штатах, где действует закон о конфиденциальности, можно отказаться от персонализированной рекламы в параметрах конфиденциальности в настройках Приложения.</li>
+      <li><strong>iOS:</strong> Приложение может запросить разрешение Apple на отслеживание (App Tracking Transparency) для доступа к рекламному идентификатору. Приложением можно полноценно пользоваться и без разрешения, просто реклама будет менее персонализированной.</li>
+      <li><strong>Android:</strong> рекламный идентификатор можно сбросить или удалить в телефоне: «Настройки» &gt; Google &gt; «Реклама» (или «Конфиденциальность» &gt; «Реклама»).</li>
+    </ul>
+
+    <h2>Обновления Приложения</h2>
+    <p>Приложение может загружать небольшие обновления с серверов Expo (650 Industries, Inc.). При этом могут обрабатываться технические сведения: IP-адрес, платформа и версия приложения. Они не используются для установления вашей личности.</p>
+
+    <h2>Возрастное ограничение</h2>
+    <p>Приложение может содержать вопросы и задания для взрослых и предназначено для пользователей от 18 лет. Оно не рассчитано на лиц младше 18 лет и сознательно не собирает сведения о них. Реклама в Приложении ограничена возрастной категорией не выше «Подростки (T)».</p>
+
+    <h2>Ваши права</h2>
+    <p>У вас есть права по законодательству вашей страны о персональных данных, по Общему регламенту ЕС о защите данных (GDPR), если он применим, и по закону Турции о защите персональных данных (KVKK). Мы не храним ваши персональные данные, поэтому информацию на устройстве можно удалить вместе с Приложением. По вопросам рекламных данных воспользуйтесь инструментами конфиденциальности Google или напишите нам.</p>
+
+    <h2>Изменения</h2>
+    <p>Мы можем время от времени обновлять эту политику. Актуальная версия всегда опубликована на этой странице, а дата вверху обновляется.</p>
+
+    <h2>Контакты</h2>
+    <p>Вопросы и запросы: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Разработчик: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </article>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

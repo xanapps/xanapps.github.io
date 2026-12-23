@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سياسة الخصوصية – صراحة أم جرأة؟</title>
+<meta name="description" content="صراحة أم جرأة؟ – سياسة الخصوصية (XanApps)">
+<link rel="canonical" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ar/">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-de/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-pt/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-fr/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-it/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ko/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-hi/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ja/">
+<link rel="alternate" hreflang="id" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-id/">
+<link rel="alternate" hreflang="ru" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ru/">
+<link rel="alternate" hreflang="nl" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-nl/">
+<link rel="alternate" hreflang="ar" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy-ar/">
+<link rel="alternate" hreflang="x-default" href="https://xanapps.com/dogruluk-mu-cesaret-mi/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #150d24;
+    --panel: #1f1535;
+    --ink: #f3eefb;
+    --muted: #b7abcf;
+    --pink: #ec4899;
+    --violet: #8b5cf6;
+    --orange: #f97316;
+    --rule: #34284d;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #faf7ff;
+      --panel: #ffffff;
+      --ink: #221836;
+      --muted: #5f5378;
+      --rule: #e6def3;
+      color-scheme: light;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+  header { text-align: center; margin-bottom: 2rem; }
+  .bubble {
+    display: inline-block;
+    position: relative;
+    padding: 1.1rem 1.6rem 1rem;
+    border-radius: 1.4rem;
+    border: 3px solid transparent;
+    background:
+      linear-gradient(var(--panel), var(--panel)) padding-box,
+      linear-gradient(135deg, var(--violet), var(--pink) 55%, var(--orange)) border-box;
+  }
+  .bubble::after {
+    content: "";
+    position: absolute;
+    left: 22%;
+    bottom: -14px;
+    width: 22px; height: 22px;
+    background: var(--panel);
+    border-right: 3px solid var(--pink);
+    border-bottom: 3px solid var(--pink);
+    transform: rotate(45deg);
+  }
+  .bubble h1 {
+    margin: 0;
+    font: 800 clamp(1.5rem, 5vw, 2rem)/1.15 "Baloo 2", "Nunito", sans-serif;
+  }
+  .bubble p { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
+
+  .lang {
+    display: inline-flex;
+    gap: .25rem;
+    margin-top: 1.75rem;
+    padding: .25rem;
+    border-radius: 999px;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+  }
+  .lang button {
+    font: 700 .9rem "Nunito", sans-serif;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    padding: .45rem 1.1rem;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    color: #fff;
+    background: linear-gradient(90deg, var(--violet), var(--pink));
+  }
+  .lang button:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+  article + article { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .js article[hidden] { display: none; }
+  .date { color: var(--muted); font-size: .9rem; margin: 0 0 1.5rem; }
+  h2 {
+    font: 700 1.3rem/1.3 "Baloo 2", "Nunito", sans-serif;
+    margin: 2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-inline-start: 1.2rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--pink); text-underline-offset: 3px; }
+  .summary {
+    background: var(--panel);
+    border-inline-start: 4px solid var(--violet);
+    border-radius: .6rem;
+    padding: 1rem 1.2rem;
+    margin: 0 0 1rem;
+  }
+  .summary p { margin: 0; }
+  footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: .9rem; }
+
+  .switch { margin-top: 1.5rem; font-weight: 700; }
+  .switch a { text-decoration: none; padding: .45rem 1.1rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); display: inline-block; }
+  .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: 1.75rem; }
+  .langs a { font-size: .9rem; font-weight: 700; text-decoration: none; padding: .3rem .85rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--panel); }
+  .langs a[aria-current] { color: #fff; border-color: transparent; background: linear-gradient(90deg, #7c3aed, #be185d); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="bubble">
+      <h1>صراحة أم جرأة؟</h1>
+      <p>سياسة الخصوصية</p>
+    </div>
+    <nav class="langs">
+      <a href="/dogruluk-mu-cesaret-mi/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy/" hreflang="en" lang="en">English</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-es/" hreflang="es" lang="es">Español</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-it/" hreflang="it" lang="it">Italiano</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ru/" hreflang="ru" lang="ru">Русский</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-nl/" hreflang="nl" lang="nl">Nederlands</a>
+      <a href="/dogruluk-mu-cesaret-mi/privacy-ar/" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+    </nav>
+  </header>
+
+  <article>
+    <p class="date">آخر تحديث: 23 ديسمبر 2026</p>
+
+    <div class="summary">
+      <p>باختصار: لا يطلب التطبيق إنشاء حساب، ولا يجمع معلومات عنك ولا يرسلها إلينا. تبقى أسماء اللاعبين والإعدادات على هاتفك فقط. يعرض الإعلانات في التطبيق Google AdMob، وتعالج Google بعض معلومات الجهاز لأغراض الإعلانات وفق سياستها الخاصة.</p>
+    </div>
+
+    <p>توضّح هذه السياسة المعلومات التي يستخدمها تطبيق الهاتف «صراحة أم جرأة؟» (واسمه بالتركية «Doğruluk mu Cesaret mi?‎»، ويُشار إليه بـ«التطبيق»)، الذي طوّرته XanApps ‏(Gökhan Eksan)، وكيفية استخدامها.</p>
+
+    <h2>المعلومات المحفوظة على جهازك</h2>
+    <p>تُحفظ أسماء اللاعبين التي تضيفها، والشخصية والجنس المختاران لكل لاعب، والأسئلة التي تكتبها بنفسك، والأسئلة التي ظهرت من قبل، ونوع اللعبة والإعدادات على جهازك فقط. ولا تُرسل إلينا ولا إلى أي خادم آخر، وتُحذف عند حذف التطبيق.</p>
+    <p>لا تُحفظ الجمل التي تُكتب في لعبة القصة، ولا تخرج القصة من هاتفك إلا إذا ضغطت على «مشاركة» واخترت تطبيقًا. وتستخدم اللعبة التي يوضع فيها الهاتف على الجبين مستشعر الحركة لمعرفة إمالة الهاتف، ولا تُسجَّل هذه المعلومات ولا تُرسل.</p>
+
+    <h2>معلومات لا نجمعها</h2>
+    <p>لا يطلب التطبيق منك إنشاء حساب، ولا يصل إلى معلوماتك الشخصية مثل اسمك أو بريدك الإلكتروني أو رقم هاتفك أو موقعك أو جهات اتصالك أو صورك أو الميكروفون، ولا يجمعها. وليس لدينا نظام خاص للتحليل أو التتبّع.</p>
+
+    <h2>الإعلانات (Google AdMob)</h2>
+    <p>التطبيق مجاني ويعرض إعلانات عبر AdMob، خدمة الإعلانات من Google. ولعرض الإعلانات وقياسها قد تجمع Google المعلومات التالية وتعالجها:</p>
+    <ul>
+      <li>المعرّف الإعلاني لجهازك (المعرّف الإعلاني في Android، أو IDFA في iOS إذا سمحت بذلك)</li>
+      <li>عنوان IP والموقع التقريبي (على مستوى الدولة أو المدينة، ويُقدَّر من عنوان IP)</li>
+      <li>معلومات تقنية مثل طراز الجهاز ونظام التشغيل واللغة</li>
+      <li>تفاعلك مع الإعلانات (مرات الظهور والنقرات)</li>
+    </ul>
+    <p>تعالج Google هذه البيانات مباشرة وفق سياساتها الخاصة، ولا تصلنا أي معلومات تحدّد هويتك الشخصية. لمعرفة المزيد: <a href="https://policies.google.com/privacy?hl=ar" target="_blank" rel="noopener">سياسة خصوصية Google</a> و<a href="https://policies.google.com/technologies/partner-sites?hl=ar" target="_blank" rel="noopener">كيفية استخدام Google للمعلومات الواردة من المواقع أو التطبيقات التي تستخدم خدماتها</a>.</p>
+
+    <h2>الموافقة وإذن التتبّع</h2>
+    <ul>
+      <li><strong>المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا:</strong> يظهر للمستخدمين في هذه المناطق نموذج موافقة على الإعلانات المخصّصة عبر أداة Google. وإذا لم توافق، تُعرض إعلانات غير مخصّصة فقط.</li>
+      <li><strong>الولايات المتحدة:</strong> في الولايات التي لديها قانون للخصوصية، يمكنك رفض الإعلانات المخصّصة من خيارات الخصوصية في إعدادات التطبيق.</li>
+      <li><strong>iOS:</strong> قد يطلب التطبيق إذن «شفافية تتبّع التطبيقات» من Apple للوصول إلى المعرّف الإعلاني. يمكنك استخدام التطبيق كاملًا من دون السماح بذلك، وستكون الإعلانات أقل تخصيصًا فقط.</li>
+      <li><strong>Android:</strong> يمكنك إعادة ضبط المعرّف الإعلاني أو حذفه من إعدادات الهاتف ضمن Google ثم «الإعلانات» (أو «الخصوصية» ثم «الإعلانات»).</li>
+    </ul>
+
+    <h2>تحديثات التطبيق</h2>
+    <p>قد ينزّل التطبيق تحديثات صغيرة من خوادم Expo ‏(650 Industries, Inc.). ولهذا قد تُعالَج معلومات تقنية مثل عنوان IP والمنصّة وإصدار التطبيق. ولا تُستخدم هذه المعلومات لتحديد هويتك.</p>
+
+    <h2>العمر المطلوب</h2>
+    <p>التطبيق مخصّص لمن هم في سن 18 عامًا فما فوق، وقد يتضمّن في بعض اللغات محتوى موجّهًا للبالغين. وهو غير موجّه لمن هم دون 18 عامًا ولا يجمع معلوماتهم عن قصد. وتقتصر الإعلانات المعروضة على تصنيف محتوى أقصاه «المراهقون (T)».</p>
+
+    <h2>حقوقك</h2>
+    <p>لديك حقوق بموجب قوانين حماية البيانات في بلدك، واللائحة العامة لحماية البيانات في الاتحاد الأوروبي (GDPR) حيثما تنطبق، وقانون حماية البيانات الشخصية التركي (KVKK). وبما أننا لا نحتفظ ببياناتك الشخصية، يمكنك إزالة المعلومات من جهازك بحذف التطبيق. وللطلبات المتعلقة ببيانات الإعلانات، يمكنك استخدام أدوات الخصوصية من Google أو التواصل معنا.</p>
+
+    <h2>التغييرات</h2>
+    <p>قد نحدّث هذه السياسة من وقت لآخر. تُنشر النسخة الحالية دائمًا في هذه الصفحة ويُحدَّث التاريخ أعلاه.</p>
+
+    <h2>التواصل</h2>
+    <p>للأسئلة أو الطلبات: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>المطوّر: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+  </article>
+
+  <footer>© 2026 XanApps</footer>
+</div>
+</body>
+</html>

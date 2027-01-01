@@ -41,6 +41,10 @@
     --scorenova-soft:rgba(242,154,216,0.14);
     --astro:#f5b942;
     --astro-soft:rgba(245,185,66,0.14);
+    --tohumdan:#a5cf83;
+    --tohumdan-soft:rgba(165,207,131,0.14);
+    --denizden:#5fc9ea;
+    --denizden-soft:rgba(95,201,234,0.14);
   }
 
   *{margin:0;padding:0;box-sizing:border-box;}
@@ -435,6 +439,14 @@
   .icon.scorenova{background:#fde3a0;padding:0;}
   .card.scorenova .dev-credit{color:#f6b8e3;}
   .card.scorenova .cta:hover{border-color:var(--scorenova);background:var(--scorenova-soft);}
+  .card.tohumdan::before{background:linear-gradient(90deg,var(--tohumdan),transparent);}
+  .icon.tohumdan{background:#1c3529;padding:0;box-shadow:0 0 0 1.5px rgba(165,207,131,0.7), 0 0 26px 2px rgba(165,207,131,0.5), 0 6px 20px -4px rgba(0,0,0,0.6);}
+  .card.tohumdan .dev-credit{color:#bfdfa5;}
+  .card.tohumdan .cta:hover{border-color:var(--tohumdan);background:var(--tohumdan-soft);}
+  .card.denizden::before{background:linear-gradient(90deg,var(--denizden),transparent);}
+  .icon.denizden{background:#003a5f;padding:0;box-shadow:0 0 0 1.5px rgba(95,201,234,0.7), 0 0 26px 2px rgba(95,201,234,0.5), 0 6px 20px -4px rgba(0,0,0,0.6);}
+  .card.denizden .dev-credit{color:#93daf1;}
+  .card.denizden .cta:hover{border-color:var(--denizden);background:var(--denizden-soft);}
 
 
   .card.oranlab .cta.site{border-color:rgba(47,123,246,0.55);background:var(--oranlab-soft);}
@@ -566,11 +578,11 @@
   </nav>
 
     <div class="cat-bar" id="catBar">
-      <button type="button" class="cat-chip active" data-filter="all"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span id="t-cat-all">Tümü</span><span class="n">10</span></button>
+      <button type="button" class="cat-chip active" data-filter="all"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span id="t-cat-all">Tümü</span><span class="n">12</span></button>
       <button type="button" class="cat-chip" data-filter="oyun"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/></svg><span id="t-cat-oyun">Oyunlar</span><span class="n">2</span></button>
       <button type="button" class="cat-chip" data-filter="spor"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 3v4M21 10l-5 0M18 19l-3.5-4.5M6 19l3.5-4.5M3 10h5"/></svg><span id="t-cat-spor">Spor</span><span class="n">3</span></button>
       <button type="button" class="cat-chip" data-filter="astroloji"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span id="t-cat-astroloji">Astroloji</span><span class="n">4</span></button>
-      <button type="button" class="cat-chip" data-filter="yasam"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19l7-7"/></svg><span id="t-cat-yasam">Yaşam</span><span class="n">2</span></button>
+      <button type="button" class="cat-chip" data-filter="yasam"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19l7-7"/></svg><span id="t-cat-yasam">Yaşam</span><span class="n">4</span></button>
     </div>
 
   <section class="apps">
@@ -807,6 +819,54 @@
       </div>
     </article>
 
+    <article class="card tohumdan" data-cat="yasam">
+      <div class="card-top">
+        <div class="icon tohumdan"><img src="Tohumdan_Google_Play_512x512.png" alt="Tohumdan: Bitki Yetiştirme"></div>
+        <div class="badge live"><span class="dot"></span><span id="t-tohumdan-badge">Yayında</span></div>
+      </div>
+      <h2 id="t-tohumdan-name">Tohumdan</h2>
+      <div class="sub" id="t-tohumdan-sub">Bitki yetiştirme ve bakım uygulaması</div>
+      <p class="desc" id="t-tohumdan-desc">Ektiğin bitkiyi tohumdan hasada 10 aşamada izle: 482 bitki, ekim takvimi ve bakım rehberi.</p>
+      <div class="dev-credit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Gökhan Eksan</div>
+      <div class="card-foot">
+        <div class="platforms" id="t-tohumdan-platforms">Android · iOS</div>
+        <div class="cta-group">
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.xanapps.tohumdan" target="_blank" rel="noopener">
+            <span id="t-tohumdan-cta-play">Google Play’de aç</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="cta" href="https://apps.apple.com/tr/app/from-seed-garden-plant-care/id6844974062" target="_blank" rel="noopener">
+            <span id="t-tohumdan-cta">App Store’da aç</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card denizden" data-cat="yasam">
+      <div class="card-top">
+        <div class="icon denizden"><img src="Denizden_Google_Play_512x512.png" alt="Denizden: Balık Avı Günlüğü"></div>
+        <div class="badge live"><span class="dot"></span><span id="t-denizden-badge">Yayında</span></div>
+      </div>
+      <h2 id="t-denizden-name">Denizden</h2>
+      <div class="sub" id="t-denizden-sub">Balık avı günlüğü ve tür rehberi</div>
+      <p class="desc" id="t-denizden-desc">Avlarını kaydet, deniz türlerini tanı: av günlüğü, av haritası ve kendi akvaryumun.</p>
+      <div class="dev-credit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Gökhan Eksan</div>
+      <div class="card-foot">
+        <div class="platforms" id="t-denizden-platforms">Android · iOS</div>
+        <div class="cta-group">
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.xanapps.denizden" target="_blank" rel="noopener">
+            <span id="t-denizden-cta-play">Google Play’de aç</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="cta" href="https://apps.apple.com/tr/app/from-the-sea-fishing-log/id6847205121" target="_blank" rel="noopener">
+            <span id="t-denizden-cta">App Store’da aç</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+
   </section>
 
   <footer>
@@ -918,6 +978,26 @@
     'scorenova-desc': { tr: 'Yıldızlar maç hakkında ne diyor? Astrolojik verilerle maç tahminleri sunan spor astrolojisi uygulaması.', en: 'What do the stars say about the game? A sports astrology app that offers match predictions based on astrological data.' },
     'scorenova-platforms': { tr: 'Android', en: 'Android' },
     'scorenova-cta-play': { tr: 'Google Play’de aç', en: 'Open on Google Play' },
+    'tohumdan-name': { tr: 'Tohumdan', en: 'From Seed' },
+    'tohumdan-badge': { tr: 'Yayında', en: 'Live' },
+    'tohumdan-sub': { tr: 'Bitki yetiştirme ve bakım uygulaması', en: 'Plant growing & care app' },
+    'tohumdan-desc': {
+      tr: 'Ektiğin bitkiyi tohumdan hasada 10 aşamada izle: 482 bitki, ekim takvimi ve bakım rehberi.',
+      en: 'Follow your plant from seed to harvest in 10 stages: 482 plants, planting calendar and care guide.'
+    },
+    'tohumdan-platforms': { tr: 'Android · iOS', en: 'Android · iOS' },
+    'tohumdan-cta-play': { tr: 'Google Play’de aç', en: 'Open on Google Play' },
+    'tohumdan-cta': { tr: 'App Store’da aç', en: 'Open on App Store' },
+    'denizden-name': { tr: 'Denizden', en: 'From the Sea' },
+    'denizden-badge': { tr: 'Yayında', en: 'Live' },
+    'denizden-sub': { tr: 'Balık avı günlüğü ve tür rehberi', en: 'Fishing log & species guide' },
+    'denizden-desc': {
+      tr: 'Avlarını kaydet, deniz türlerini tanı: av günlüğü, av haritası ve kendi akvaryumun.',
+      en: 'Log your catches and discover sea species: fishing log, catch map and your own aquarium.'
+    },
+    'denizden-platforms': { tr: 'Android · iOS', en: 'Android · iOS' },
+    'denizden-cta-play': { tr: 'Google Play’de aç', en: 'Open on Google Play' },
+    'denizden-cta': { tr: 'App Store’da aç', en: 'Open on App Store' },
     'cat-all': { tr: 'Tümü', en: 'All' },
     'cat-oyun': { tr: 'Oyunlar', en: 'Games' },
     'cat-spor': { tr: 'Spor', en: 'Sports' },

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Politique de confidentialité – Astro</title>
+<meta name="description" content="Politique de confidentialité – Astro, XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/astro/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/astro/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/astro/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/astro/privacy-pt/">
+<link rel="alternate" hreflang="ru" href="https://xanapps.com/astro/privacy-ru/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/astro/privacy-hi/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astro/privacy-it/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/astro/privacy-de/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astro/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/astro/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #a85a1c;
+    --accent-soft: #f2a660;
+    --rose: #9e5a66;
+    --rule: #e3e7eb;
+    --glow-a: rgba(242,166,96,0.28);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --panel: #1d2126;
+      --ink: #f1f3f5;
+      --muted: #a3adb5;
+      --accent: #f5b274;
+      --accent-soft: #f5b274;
+      --rose: #e3aeb6;
+      --rule: #2b3037;
+      --glow-a: rgba(245,178,116,0.12);
+      --glow-b: rgba(43,58,66,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Politique de confidentialité</p>
+    <h1>Astro ✨</h1>
+    <p class="tagline">Votre carte du ciel, dans votre poche</p>
+    <div class="meta">
+      <p class="date">Dernière mise à jour : 2 janvier 2027</p>
+      <div class="langs">
+        <a class="switch" href="/astro/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/astro/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/astro/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/astro/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/astro/privacy-ru/" hreflang="ru" lang="ru">Русский</a>
+        <a class="switch" href="/astro/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/astro/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astro/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/astro/privacy-fr/" hreflang="fr" lang="fr" aria-current="page">Français</a>
+        <a class="switch" href="/astro/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astro/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>En bref :</strong> l’application ne demande pas de compte et ne nous envoie pas les données de naissance que vous saisissez. Tous les thèmes sont calculés sur votre téléphone, et ce que vous enregistrez y reste. Les villes sont d’abord cherchées dans une liste présente sur le téléphone ; le texte saisi n’est envoyé à Wikidata que si vous touchez « Rechercher en ligne ». Les publicités sont affichées par Google AdMob ; Google traite certaines informations de l’appareil à des fins publicitaires selon ses propres règles.</p>
+    </div>
+
+    <p>Cette politique explique quelles informations utilise l’application mobile « Astro » (l’« Application »), développée par XanApps (Gökhan Eksan), et de quelle manière.</p>
+
+    <h2>Informations que vous saisissez</h2>
+    <p>Pour calculer un thème natal, une synastrie, un thème composite, des transits, une révolution solaire ou une révolution lunaire, vous saisissez le nom (facultatif), la date, l’heure et le lieu de naissance d’une ou deux personnes et, si nécessaire, une date et un lieu pour le transit ou la révolution. L’Application n’utilise ces informations que pour calculer les thèmes ; tous les calculs se font sur votre appareil. Elles ne sont envoyées ni à nous ni à l’un de nos serveurs.</p>
+
+    <p>Si vous saisissez les données d’une autre personne (par exemple votre partenaire ou un ami), assurez-vous qu’elle est d’accord.</p>
+
+    <h2>Informations conservées sur votre appareil</h2>
+    <p>Les éléments suivants sont conservés uniquement dans la mémoire de votre appareil et ne sont envoyés ni à nous ni à un autre serveur :</p>
+
+    <ul>
+      <li>Les thèmes que vous choisissez d’enregistrer : noms, données de naissance et réglages</li>
+      <li>Les personnes que vous ajoutez : noms et données de naissance</li>
+      <li>Votre journal : les humeurs choisies et les notes écrites</li>
+      <li>Vos préférences : la personne affichée sur l’écran du jour, les notifications, les sons, le tri et la langue</li>
+    </ul>
+    <p>Tant que vous n’enregistrez ni personne ni thème, les données du formulaire ne sont pas conservées. Vous pouvez supprimer à tout moment, dans l’Application, les personnes, les thèmes et les entrées du journal ; la suppression de l’Application efface toutes ces informations. Si la sauvegarde de votre téléphone est activée (par exemple la sauvegarde automatique d’Android sur votre compte Google), ces informations peuvent y figurer ; elle est réalisée par Google ou Apple selon votre compte et vos réglages.</p>
+
+    <h2>Les questions posées à Orbi (Astro Talk)</h2>
+    <p>Les questions que vous écrivez à Orbi reçoivent une réponse sur votre téléphone, à partir des textes et des calculs de l’Application. Elles ne sont envoyées ni à nous ni à un service d’intelligence artificielle, et la conversation est effacée à la fermeture de l’Application.</p>
+
+    <h2>Notifications</h2>
+    <p>Dans les versions qui en proposent, les notifications sont désactivées par défaut. Si vous les activez, elles sont programmées sur votre téléphone ; aucune information n’est envoyée à un serveur pour cela. Vous pouvez les désactiver à tout moment.</p>
+
+    <h2>Fichier de sauvegarde</h2>
+    <p>Dans les Réglages, vous pouvez créer un fichier contenant vos personnes, vos thèmes et votre journal. Il est enregistré uniquement là où vous le choisissez et ne nous est pas envoyé. Comme il contient des données de naissance et vos notes, gardez-le dans un endroit sûr.</p>
+
+    <h2>Recherche de ville (Wikidata)</h2>
+    <p>Lorsque vous saisissez un lieu de naissance, la ville est d’abord cherchée dans une liste intégrée à l’Application et présente sur votre téléphone ; cette recherche n’utilise pas internet. Si le lieu n’y figure pas et que vous touchez <strong>« Rechercher en ligne »</strong>, l’Application envoie le texte saisi et la langue de l’application au service Wikidata de la Wikimedia Foundation. Pour des raisons techniques, votre adresse IP parvient aussi à ce service. Votre nom, vos date et heure de naissance et vos thèmes enregistrés ne sont pas envoyés. Le service est exploité par la Wikimedia Foundation selon sa propre <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">politique de confidentialité</a>.</p>
+
+    <h2>Partager un thème</h2>
+    <p>Lorsque vous touchez « Partager », l’image du thème est créée sur votre téléphone et transmise uniquement à l’application que vous choisissez dans le menu de partage (par exemple une messagerie). L’image ne nous est pas envoyée.</p>
+
+    <h2>Choix de la langue</h2>
+    <p>Au premier lancement, l’Application consulte, sur le téléphone même, les réglages de langue et de région pour choisir la langue d’ouverture. Cette information n’est envoyée nulle part.</p>
+
+    <h2>Lorsque vous nous écrivez</h2>
+    <p>L’option d’envoi d’avis, dans les Réglages, ouvre votre application de messagerie. Si vous envoyez le message, nous recevons votre adresse e-mail, votre message ainsi que la version de l’application, le modèle du téléphone et la langue, que vous pouvez voir avant l’envoi. Nous ne les utilisons que pour vous répondre et résoudre le problème.</p>
+
+    <h2>Informations que nous ne collectons pas</h2>
+    <p>L’Application ne vous demande pas de créer un compte. Elle n’accède ni à votre position (GPS), ni à vos contacts, photos, appareil photo ou microphone. Nous n’avons aucun système d’analyse ou de suivi qui nous soit propre.</p>
+
+    <h2>Publicités (Google AdMob)</h2>
+    <p>L’Application est gratuite et peut afficher une publicité plein écran via AdMob, le service publicitaire de Google, lorsque vous calculez un thème. Pour afficher et mesurer les publicités, Google peut collecter et traiter :</p>
+
+    <ul>
+      <li>L’identifiant publicitaire de votre appareil (celui d’Android ou, si vous l’autorisez, l’IDFA d’iOS)</li>
+      <li>L’adresse IP et la position approximative (pays/ville, déduite de l’adresse IP)</li>
+      <li>Des informations techniques comme le modèle de l’appareil, le système d’exploitation et la langue</li>
+      <li>Vos interactions avec les publicités (affichages et clics)</li>
+    </ul>
+    <p>Vos données de naissance et vos thèmes ne sont pas partagés avec Google. Les données publicitaires sont traitées directement par Google selon ses propres règles ; aucune information vous identifiant personnellement ne nous parvient. Pour en savoir plus, consultez les <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Règles de confidentialité de Google</a> et <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener">comment Google utilise les informations des sites ou applications qui font appel à ses services</a>.</p>
+
+    <h2>Consentement et autorisation de suivi</h2>
+    <ul>
+      <li><strong>Espace économique européen, Royaume-Uni et Suisse :</strong> un formulaire de consentement aux publicités personnalisées est présenté aux utilisateurs de ces régions via l’outil de gestion du consentement de Google. Sans votre consentement, seules des publicités non personnalisées sont affichées. Vous pouvez modifier votre choix plus tard dans « Choix de confidentialité des publicités », dans les Réglages de l’Application.</li>
+      <li><strong>États-Unis :</strong> dans les États dotés de lois sur la vie privée des consommateurs (comme la Californie), vous pouvez refuser la vente ou le partage de vos informations personnelles à des fins de publicité ciblée grâce au message de confidentialité de Google, accessible à tout moment dans « Choix de confidentialité des publicités », dans les Réglages de l’Application.</li>
+      <li><strong>iOS :</strong> l’Application demande l’autorisation « App Tracking Transparency » d’Apple pour accéder à l’identifiant publicitaire. Vous pouvez utiliser toute l’Application même si vous refusez ; les publicités seront moins personnalisées.</li>
+      <li><strong>Android :</strong> vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres du téléphone, sous Google &gt; Annonces (ou Confidentialité &gt; Annonces).</li>
+    </ul>
+    <h2>Enfants</h2>
+    <p>L’Application s’adresse à un public général et n’est pas destinée aux enfants de moins de 13 ans. Nous ne collectons pas sciemment d’informations auprès de cette tranche d’âge.</p>
+
+    <h2>Vos droits</h2>
+    <p>Vous disposez de droits au titre des lois sur la protection des données, comme le Règlement général sur la protection des données de l’UE (RGPD), lorsqu’il s’applique. Comme nous ne conservons pas vos données personnelles, vous pouvez effacer les informations de votre appareil en supprimant vos enregistrements ou l’Application. Pour les demandes concernant les données publicitaires, vous pouvez utiliser les outils de confidentialité de Google ou nous contacter.</p>
+
+    <h2>Modifications</h2>
+    <p>Nous pouvons mettre à jour cette politique de temps à autre. La version en vigueur est toujours publiée sur cette page et la date ci-dessus change.</p>
+
+    <h2>Contact</h2>
+    <p>Pour toute question ou demande : <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Développeur: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+
+  </main>
+
+  <footer>© 2027 XanApps</footer>
+</div>
+</body>
+</html>

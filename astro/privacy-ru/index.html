@@ -10,6 +10,11 @@
 <link rel="alternate" hreflang="es" href="https://xanapps.com/astro/privacy-es/">
 <link rel="alternate" hreflang="pt" href="https://xanapps.com/astro/privacy-pt/">
 <link rel="alternate" hreflang="hi" href="https://xanapps.com/astro/privacy-hi/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astro/privacy-it/">
+<link rel="alternate" hreflang="de" href="https://xanapps.com/astro/privacy-de/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/astro/privacy-fr/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astro/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/astro/privacy-ja/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -136,7 +141,7 @@
     <h1>Astro ✨</h1>
     <p class="tagline">Карта неба в вашем кармане</p>
     <div class="meta">
-      <p class="date">Последнее обновление: 17 ноября 2026 г.</p>
+      <p class="date">Последнее обновление: 2 января 2027 г.</p>
       <div class="langs">
         <a class="switch" href="/astro/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
         <a class="switch" href="/astro/privacy/" hreflang="en" lang="en">English</a>
@@ -144,6 +149,11 @@
         <a class="switch" href="/astro/privacy-pt/" hreflang="pt" lang="pt">Português</a>
         <a class="switch" href="/astro/privacy-ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a>
         <a class="switch" href="/astro/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/astro/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astro/privacy-de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="switch" href="/astro/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/astro/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astro/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
       </div>
     </div>
   </header>
@@ -163,9 +173,24 @@
     <p>Следующие данные хранятся только в памяти вашего устройства и не отправляются ни нам, ни на другие серверы:</p>
     <ul>
       <li>Карты, которые вы решили сохранить: имена, данные рождения и настройки карты</li>
+      <li>Добавленные вами люди: имена и данные рождения</li>
+      <li>Ваш дневник: выбранные настроения и написанные заметки</li>
+      <li>Ваши настройки: кто показан на экране дня, уведомления, звук и сортировка</li>
       <li>Выбранный язык</li>
     </ul>
-    <p>Если вы не сохраняете карту, данные формы не хранятся. Сохранённую карту можно удалить в Приложении в любое время; при удалении Приложения все эти данные удаляются. Если на телефоне включено резервное копирование (например, автоматическое резервное копирование Android в аккаунт Google), эти данные могут попасть в резервную копию; её создаёт Google или Apple в соответствии с вашим аккаунтом и настройками.</p>
+    <p>Если вы не сохраняете человека или карту, данные формы не хранятся. Сохранённых людей, карты и записи дневника можно удалить в Приложении в любое время; при удалении Приложения все эти данные удаляются. Если на телефоне включено резервное копирование (например, автоматическое резервное копирование Android в аккаунт Google), эти данные могут попасть в резервную копию; её создаёт Google или Apple в соответствии с вашим аккаунтом и настройками.</p>
+
+    <h2>Вопросы к Orbi (Astro Talk)</h2>
+    <p>На вопросы, которые вы пишете Orbi, Приложение отвечает прямо на телефоне, используя собственные тексты и расчёты. Вопросы не отправляются ни нам, ни сервисам искусственного интеллекта, а разговор удаляется при закрытии Приложения.</p>
+
+    <h2>Уведомления</h2>
+    <p>В версиях, где есть уведомления, они по умолчанию выключены. Если вы их включите, они планируются на вашем телефоне; никакие данные для этого на сервер не отправляются. Их можно отключить в любое время.</p>
+
+    <h2>Файл резервной копии</h2>
+    <p>В настройках можно создать файл с вашими людьми, картами и дневником. Он сохраняется только там, где вы выберете, и нам не отправляется. В нём есть данные рождения и ваши заметки, поэтому храните его в надёжном месте.</p>
+
+    <h2>Когда вы нам пишете</h2>
+    <p>Пункт отправки отзыва в настройках открывает вашу почтовую программу. Если вы отправите письмо, мы получим ваш адрес электронной почты, текст сообщения, а также версию приложения, модель телефона и язык, которые видны вам до отправки. Мы используем их только для ответа и решения проблемы.</p>
 
     <h2>Поиск города (Wikidata)</h2>
     <p>Когда вы вводите место рождения, город сначала ищется во встроенном в Приложение списке, который хранится на телефоне; этот поиск не использует интернет. Если места нет в списке и вы нажмёте <strong>«Искать онлайн»</strong>, Приложение отправит введённый текст и язык приложения в сервис Wikidata Фонда Викимедиа. Технически при этом до сервиса доходит и ваш IP-адрес. Ваше имя, дата и время рождения и сохранённые карты не отправляются. Сервис работает в соответствии с <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">Политикой конфиденциальности</a> Фонда Викимедиа.</p>
@@ -210,7 +235,7 @@
     <p>Вопросы и запросы: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Разработчик: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
   </main>
 
-  <footer>© 2026 XanApps</footer>
+  <footer>© 2027 XanApps</footer>
 </div>
 </body>
 </html>

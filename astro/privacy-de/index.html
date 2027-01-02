@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datenschutzerklärung – Astro</title>
+<meta name="description" content="Datenschutzerklärung – Astro, XanApps.">
+<link rel="alternate" hreflang="tr" href="https://xanapps.com/astro/gizlilik/">
+<link rel="alternate" hreflang="en" href="https://xanapps.com/astro/privacy/">
+<link rel="alternate" hreflang="es" href="https://xanapps.com/astro/privacy-es/">
+<link rel="alternate" hreflang="pt" href="https://xanapps.com/astro/privacy-pt/">
+<link rel="alternate" hreflang="ru" href="https://xanapps.com/astro/privacy-ru/">
+<link rel="alternate" hreflang="hi" href="https://xanapps.com/astro/privacy-hi/">
+<link rel="alternate" hreflang="it" href="https://xanapps.com/astro/privacy-it/">
+<link rel="alternate" hreflang="fr" href="https://xanapps.com/astro/privacy-fr/">
+<link rel="alternate" hreflang="ko" href="https://xanapps.com/astro/privacy-ko/">
+<link rel="alternate" hreflang="ja" href="https://xanapps.com/astro/privacy-ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --ink: #15181d;
+    --muted: #5d6874;
+    --accent: #a85a1c;
+    --accent-soft: #f2a660;
+    --rose: #9e5a66;
+    --rule: #e3e7eb;
+    --glow-a: rgba(242,166,96,0.28);
+    --glow-b: rgba(199,216,223,0.6);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --panel: #1d2126;
+      --ink: #f1f3f5;
+      --muted: #a3adb5;
+      --accent: #f5b274;
+      --accent-soft: #f5b274;
+      --rose: #e3aeb6;
+      --rule: #2b3037;
+      --glow-a: rgba(245,178,116,0.12);
+      --glow-b: rgba(43,58,66,0.7);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(40rem 26rem at -10% -8%, var(--glow-b), transparent 70%),
+      radial-gradient(30rem 22rem at 110% 18%, var(--glow-a), transparent 70%),
+      var(--bg);
+    background-attachment: fixed;
+    color: var(--ink);
+    font: 500 16.5px/1.7 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+
+  header { margin-bottom: 2rem; }
+  .eyebrow {
+    margin: 0 0 .4rem;
+    color: var(--accent);
+    font: 800 .78rem/1 "Manrope", sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    font: 700 clamp(2.1rem, 8vw, 2.8rem)/1.1 "Fraunces", Georgia, serif;
+    letter-spacing: -.01em;
+  }
+  .tagline {
+    margin: .5rem 0 0;
+    color: var(--rose);
+    font: italic 600 1.05rem/1.4 "Fraunces", Georgia, serif;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    margin-top: 1.5rem;
+  }
+  .date { margin: 0; color: var(--muted); font-size: .9rem; }
+  .switch {
+    font-weight: 800;
+    font-size: .88rem;
+    text-decoration: none;
+    color: var(--ink);
+    padding: .45rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+  }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    margin: 0 0 1.5rem;
+    box-shadow: 0 6px 24px rgba(20,24,29,.06);
+  }
+  .summary strong { color: var(--accent); }
+  .summary p { margin: 0; }
+
+  h2 {
+    font: 700 1.3rem/1.3 "Fraunces", Georgia, serif;
+    margin: 2.2rem 0 .5rem;
+  }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  li::marker { color: var(--accent-soft); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .switch:focus-visible { outline: 3px solid var(--accent-soft); outline-offset: 2px; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .9rem;
+    text-align: center;
+  }
+  .langs { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .switch[aria-current] { border-color: var(--accent-soft); color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Datenschutzerklärung</p>
+    <h1>Astro ✨</h1>
+    <p class="tagline">Deine Himmelskarte für die Hosentasche</p>
+    <div class="meta">
+      <p class="date">Zuletzt aktualisiert: 2. Januar 2027</p>
+      <div class="langs">
+        <a class="switch" href="/astro/gizlilik/" hreflang="tr" lang="tr">Türkçe</a>
+        <a class="switch" href="/astro/privacy/" hreflang="en" lang="en">English</a>
+        <a class="switch" href="/astro/privacy-es/" hreflang="es" lang="es">Español</a>
+        <a class="switch" href="/astro/privacy-pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="switch" href="/astro/privacy-ru/" hreflang="ru" lang="ru">Русский</a>
+        <a class="switch" href="/astro/privacy-hi/" hreflang="hi" lang="hi">हिन्दी</a>
+        <a class="switch" href="/astro/privacy-it/" hreflang="it" lang="it">Italiano</a>
+        <a class="switch" href="/astro/privacy-de/" hreflang="de" lang="de" aria-current="page">Deutsch</a>
+        <a class="switch" href="/astro/privacy-fr/" hreflang="fr" lang="fr">Français</a>
+        <a class="switch" href="/astro/privacy-ko/" hreflang="ko" lang="ko">한국어</a>
+        <a class="switch" href="/astro/privacy-ja/" hreflang="ja" lang="ja">日本語</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary">
+      <p><strong>Kurz gesagt:</strong> Die App verlangt kein Konto und sendet uns die eingegebenen Geburtsdaten nicht. Alle Horoskope werden auf deinem Handy berechnet, und was du speicherst, bleibt auf deinem Handy. Orte werden zuerst in einer Liste auf deinem Handy gesucht; nur wenn du auf „Online suchen“ tippst, wird der eingegebene Text an Wikidata gesendet. Die Werbung in der App zeigt Google AdMob; Google verarbeitet dafür einige Geräteinformationen nach seinen eigenen Richtlinien.</p>
+    </div>
+
+    <p>Diese Erklärung beschreibt, welche Informationen die mobile App „Astro“ (die „App“), entwickelt von XanApps (Gökhan Eksan), verwendet und wie.</p>
+
+    <h2>Informationen, die du eingibst</h2>
+    <p>Um ein Geburtshoroskop, eine Synastrie, ein Composit, Transite, ein Solar- oder ein Lunarhoroskop zu berechnen, gibst du Name (freiwillig), Geburtsdatum, Geburtszeit und Geburtsort von einer oder zwei Personen ein, bei Bedarf auch Datum und Ort für den Transit oder die Wiederkehr. Die App verwendet diese Angaben nur zur Berechnung; alle Berechnungen finden auf deinem Gerät statt. Sie werden weder an uns noch an einen unserer Server gesendet.</p>
+
+    <p>Wenn du Daten einer anderen Person eingibst (zum Beispiel deines Partners, deiner Partnerin oder von Freunden), achte bitte darauf, dass sie damit einverstanden ist.</p>
+
+    <h2>Auf deinem Gerät gespeicherte Informationen</h2>
+    <p>Folgendes wird nur im Speicher deines Geräts abgelegt und weder an uns noch an einen anderen Server gesendet:</p>
+
+    <ul>
+      <li>Horoskope, die du speicherst: Namen, Geburtsdaten und Einstellungen</li>
+      <li>Personen, die du hinzufügst: Namen und Geburtsdaten</li>
+      <li>Dein Tagebuch: gewählte Stimmungen und geschriebene Notizen</li>
+      <li>Deine Einstellungen: wer auf der Tagesseite gezeigt wird, Mitteilungen, Töne, Sortierung und Sprache</li>
+    </ul>
+    <p>Solange du keine Person und kein Horoskop speicherst, werden die Angaben im Formular nicht gespeichert. Gespeicherte Personen, Horoskope und Tagebucheinträge kannst du jederzeit in der App löschen; beim Löschen der App werden alle diese Informationen entfernt. Ist die Sicherungsfunktion deines Handys aktiv (zum Beispiel die automatische Android-Sicherung in deinem Google-Konto), können diese Informationen in der Sicherung enthalten sein; sie wird von Google oder Apple gemäß deinem Konto und deinen Einstellungen erstellt.</p>
+
+    <h2>Fragen an Orbi (Astro Talk)</h2>
+    <p>Die Fragen, die du Orbi schreibst, werden auf deinem Handy mit den eigenen Texten und Berechnungen der App beantwortet. Sie werden weder an uns noch an einen KI-Dienst gesendet, und das Gespräch wird gelöscht, wenn die App geschlossen wird.</p>
+
+    <h2>Mitteilungen</h2>
+    <p>In Versionen mit Mitteilungen sind diese standardmäßig ausgeschaltet. Wenn du sie einschaltest, werden sie auf deinem Handy geplant; dafür werden keine Informationen an einen Server gesendet. Du kannst sie jederzeit ausschalten.</p>
+
+    <h2>Sicherungsdatei</h2>
+    <p>In den Einstellungen kannst du eine Datei mit deinen Personen, Horoskopen und deinem Tagebuch erstellen. Sie wird nur dort gespeichert, wo du es auswählst, und nicht an uns gesendet. Da sie Geburtsdaten und deine Notizen enthält, bewahre sie bitte an einem vertrauenswürdigen Ort auf.</p>
+
+    <h2>Ortssuche (Wikidata)</h2>
+    <p>Wenn du einen Geburtsort eingibst, wird er zuerst in einer Liste gesucht, die in der App enthalten und auf deinem Handy gespeichert ist; diese Suche geht nicht ins Internet. Steht der Ort nicht in der Liste und tippst du auf <strong>„Online suchen“</strong>, sendet die App den eingegebenen Text und die App-Sprache an den Dienst Wikidata der Wikimedia Foundation. Technisch bedingt erreicht dabei auch deine IP-Adresse diesen Dienst. Name, Geburtsdatum, Geburtszeit und gespeicherte Horoskope werden nicht gesendet. Den Dienst betreibt die Wikimedia Foundation nach ihrer eigenen <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">Datenschutzrichtlinie</a>.</p>
+
+    <h2>Ein Horoskop teilen</h2>
+    <p>Wenn du auf „Teilen“ tippst, wird auf deinem Handy ein Bild des Horoskops erstellt und nur an die App übergeben, die du im Teilen-Menü auswählst (zum Beispiel einen Messenger). Das Bild wird nicht an uns gesendet.</p>
+
+    <h2>Sprachauswahl</h2>
+    <p>Beim ersten Start prüft die App direkt auf dem Handy die Sprach- und Regionseinstellungen, um die passende Sprache zu wählen. Diese Information wird nirgendwohin gesendet.</p>
+
+    <h2>Wenn du uns schreibst</h2>
+    <p>Die Feedback-Funktion in den Einstellungen öffnet deine E-Mail-App. Wenn du die Nachricht sendest, erhalten wir deine E-Mail-Adresse, deine Nachricht sowie App-Version, Handymodell und Sprache, die du vor dem Senden sehen kannst. Wir verwenden sie nur, um dir zu antworten und das Problem zu lösen.</p>
+
+    <h2>Informationen, die wir nicht erheben</h2>
+    <p>Die App verlangt kein Konto. Sie greift nicht auf deinen Standort (GPS), deine Kontakte, Fotos, Kamera oder dein Mikrofon zu. Wir haben kein eigenes Analyse- oder Trackingsystem.</p>
+
+    <h2>Werbung (Google AdMob)</h2>
+    <p>Die App ist kostenlos und kann beim Berechnen eines Horoskops über Googles Werbedienst AdMob eine ganzseitige Anzeige zeigen. Um Werbung anzuzeigen und zu messen, kann Google Folgendes erheben und verarbeiten:</p>
+
+    <ul>
+      <li>Die Werbe-ID deines Geräts (Android-Werbe-ID oder, wenn du es erlaubst, die IDFA unter iOS)</li>
+      <li>IP-Adresse und ungefährer Standort (Land/Stadt, aus der IP-Adresse abgeleitet)</li>
+      <li>Technische Angaben wie Gerätemodell, Betriebssystem und Sprache</li>
+      <li>Deine Interaktionen mit Anzeigen (Einblendungen und Klicks)</li>
+    </ul>
+    <p>Deine Geburtsdaten und Horoskope werden nicht an Google weitergegeben. Werbedaten verarbeitet Google direkt nach eigenen Richtlinien; uns erreichen keine Informationen, die dich persönlich identifizieren. Einzelheiten findest du in der <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzerklärung von Google</a> und unter <a href="https://policies.google.com/technologies/partner-sites?hl=de" target="_blank" rel="noopener">wie Google Informationen von Websites oder Apps verwendet, die seine Dienste nutzen</a>.</p>
+
+    <h2>Einwilligung und Tracking-Erlaubnis</h2>
+    <ul>
+      <li><strong>Europäischer Wirtschaftsraum, Vereinigtes Königreich und Schweiz:</strong> Nutzern in diesen Regionen wird über Googles Einwilligungstool ein Formular für personalisierte Werbung gezeigt. Ohne Einwilligung wird nur nicht personalisierte Werbung angezeigt. Du kannst deine Wahl später in den Einstellungen der App unter „Datenschutzoptionen für Werbung“ ändern.</li>
+      <li><strong>Vereinigte Staaten:</strong> In US-Bundesstaaten mit Verbraucherdatenschutzgesetzen (etwa Kalifornien) kannst du dem Verkauf oder der Weitergabe deiner personenbezogenen Daten für gezielte Werbung über Googles Datenschutzhinweis widersprechen, den du jederzeit in den Einstellungen der App unter „Datenschutzoptionen für Werbung“ öffnen kannst.</li>
+      <li><strong>iOS:</strong> Die App bittet um Apples Erlaubnis zur „App-Tracking-Transparenz“, um auf die Werbe-ID zuzugreifen. Auch wenn du ablehnst, kannst du die App vollständig nutzen; die Werbung ist dann weniger personalisiert.</li>
+      <li><strong>Android:</strong> Deine Werbe-ID kannst du in den Einstellungen deines Handys unter Google &gt; Werbung (oder Datenschutz &gt; Werbung) zurücksetzen oder löschen.</li>
+    </ul>
+    <h2>Kinder</h2>
+    <p>Die App richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine Informationen von dieser Altersgruppe.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Du hast Rechte nach den Datenschutzgesetzen, etwa der EU-Datenschutz-Grundverordnung (DSGVO), soweit sie gilt. Da wir deine personenbezogenen Daten nicht speichern, kannst du die Informationen auf deinem Gerät entfernen, indem du deine gespeicherten Daten oder die App löschst. Für Anfragen zu Werbedaten kannst du Googles Datenschutztools nutzen oder uns kontaktieren.</p>
+
+    <h2>Änderungen</h2>
+    <p>Wir können diese Erklärung gelegentlich aktualisieren. Die aktuelle Fassung steht immer auf dieser Seite, und das Datum oben ändert sich.</p>
+
+    <h2>Kontakt</h2>
+    <p>Für Fragen und Anliegen: <a href="mailto:gexan8@gmail.com">gexan8@gmail.com</a><br>Entwickler: XanApps (Gökhan Eksan) – <a href="https://xanapps.com" target="_blank" rel="noopener">xanapps.com</a></p>
+
+  </main>
+
+  <footer>© 2027 XanApps</footer>
+</div>
+</body>
+</html>
